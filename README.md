@@ -1,4 +1,4 @@
-![Biology with AI agents: Anthropic x Adaptyv, Arc Virtual Cell Challenge, Virtual Embryo Challenge](assets/banner.png)
+![rpinho/biology: Computational Biology, Protein Design & Genomics](assets/social_preview.png)
 
 # ai-biology
 
