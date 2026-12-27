@@ -10,7 +10,7 @@ My PhD was on the evolution of gene regulatory networks, in Marcus Feldman's lab
 
 Every result in one file, with its claim or bug report, checks and verdict copied from the result folders: [PAPER.md](PAPER.md).
 
-Sister hubs: [math](https://github.com/rpinho/math) · [physics](https://github.com/rpinho/physics) · [space](https://github.com/rpinho/space) · [earth](https://github.com/rpinho/earth) · [history](https://github.com/rpinho/history) · [science](https://github.com/rpinho/science) · [aliens](https://github.com/rpinho/aliens)
+Sister hubs: [math](https://github.com/rpinho/math) · [lean](https://github.com/rpinho/lean) · [physics](https://github.com/rpinho/physics) · [space](https://github.com/rpinho/space) · [earth](https://github.com/rpinho/earth) · [history](https://github.com/rpinho/history) · [science](https://github.com/rpinho/science) · [oss](https://github.com/rpinho/oss) · [aliens](https://github.com/rpinho/aliens)
 
 ## Why it's laid out like this
 
@@ -35,6 +35,8 @@ So each result here ships with what you need to rerun it and a separate referee'
 | [cc233-replication](https://github.com/rpinho/cc233-replication) | Independent injection-calibrated test of Claude Conjecture #233: do sleep slow waves shift MRI phase? | Open replication |
 | [carlisle-rct-audit-2026](https://github.com/rpinho/carlisle-rct-audit-2026) | Pre-registered aggregate-only baseline-randomization audit of 5,613 2024-2026 PMC Open Access RCTs (5-round blind refereed). | Blind-refereed |
 | [rct-arithmetic-consistency-audit-2026](https://github.com/rpinho/rct-arithmetic-consistency-audit-2026) | Automated arithmetic consistency audit of 31,545 2024-2026 PMC Open Access randomized trials; aggregates only. | Zenodo [`10.5281/zenodo.25244664`](https://doi.org/10.5281/zenodo.25244664) |
+| [marine-sediment-petase-candidates](https://github.com/rpinho/marine-sediment-petase-candidates) | Four candidate PETase/cutinase-family hydrolases in MGnify marine-sediment metagenomes. Criteria pre-registered; controls recover 276/278 known plastic enzymes with 0/1,332 decoys. Candidates only, not assayed, not peer-reviewed. | Zenodo [`10.5281/zenodo.25108261`](https://doi.org/10.5281/zenodo.25108261) |
+| [sea-giants-forecast-2026](https://github.com/rpinho/sea-giants-forecast-2026) | How many giant (>2 m) sea animals are still undescribed? Scoring Paxton (1998) and Solow & Smith (2005) against 1996-2026 descriptions. Pre-registered, blind-refereed. | Zenodo [`10.5281/zenodo.25134223`](https://doi.org/10.5281/zenodo.25134223) |
 
 ## Tools and older work
 
