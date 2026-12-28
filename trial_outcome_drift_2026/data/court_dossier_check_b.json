@@ -1,0 +1,2742 @@
+[
+  {
+    "nct_id": "NCT02477826",
+    "pmid": "38383458",
+    "pmcid": "PMC10880244",
+    "pub_year": 2024,
+    "journal": "",
+    "doi": "10.1186/s12967-023-04705-3",
+    "article_title": "A community challenge to predict clinical outcomes after immune checkpoint blockade in non-small cell lung cancer.",
+    "ctgov_study_first_post": "2015-06-23",
+    "ctgov_primary_completion": "2024-10-25",
+    "ctgov_last_update_post": "2025-10-30",
+    "ctgov_sponsor": "Bristol-Myers Squibb",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 2,
+    "ctgov_primary_measures": [
+      "Progression-Free Survival Per BICR",
+      "Overall Survival"
+    ],
+    "ctgov_primary_timeframes": [
+      "From randomization untill disease progression or death, whichever occurs first (up to approximately 481 weeks)",
+      "From randomization untill death or last follow up whichever occurs first (up to approximately 481 weeks)"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "Top-performing models were validated in the nivolumab + ipilimumab arms of CheckMate 227 in patients with any level of PD-L1 expression, as these arms were part of the successful primary end points of that trial.",
+      "Contributing teams used training datasets from other tumor types (melanoma or HNSCC), and the top-performing models in CheckMate 026 were validated in CheckMate 227 with different primary end points."
+    ]
+  },
+  {
+    "nct_id": "NCT02947347",
+    "pmid": "42317205",
+    "pmcid": "PMC13274548",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1002/hem3.70400",
+    "article_title": "Phase 3 PERSPECTIVE study: Ibrutinib with rituximab for initial treatment of patients with follicular lymphoma.",
+    "ctgov_study_first_post": "2016-10-27",
+    "ctgov_primary_completion": "2024-02-21",
+    "ctgov_last_update_post": "2026-03-17",
+    "ctgov_sponsor": "Pharmacyclics LLC.",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Progression-Free Survival (PFS) as Assessed by Investigator"
+    ],
+    "ctgov_primary_timeframes": [
+      "Primary Analysis cut-off; median overall follow-up of 53.75 months"
+    ],
+    "best_secondary_match": "Overall Response Rate (ORR) as Assessed by Investigator",
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "Primary Analysis cut-off; median overall follow-up of 53.75 months",
+      "ctgov_tfs": [
+        [
+          75,
+          "month",
+          2250
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          24,
+          "month",
+          720
+        ],
+        [
+          30,
+          "month",
+          900
+        ],
+        [
+          34,
+          "month",
+          1020
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "The primary endpoint was investigator\u2010assessed progression\u2010free survival (PFS).",
+      "Single\u2010agent ibrutinib has shown activity in patients with relapsed/refractory follicular lymphoma with ORRs of 21%\u201338%. 16, 17 Additionally, the combination of ibrutinib with rituximab showed promising activity with durable responses in patients with previously untreated follicular lymphoma in Phase 2 studies. 18, 19 With a median follow\u2010up of 34 months in the Phase 2 PCYC\u20101125 study, ibrutinib + rituximab provided an ORR of 85% and a complete response rate of 40%. 18 PFS and overall survival (OS) rates at 30 months were 67% and 97%, respectively. 18 More recently, in the randomized Phase 2 SAKK 35/14 study, ibrutinib + rituximab showed no statistically significant improvement in the primary endpoint of complete remission rate at 24 months after randomization compared with placebo + rituximab, but PFS was significantly improved (3\u2010year PFS, 45% vs. 36%) and OS was favorable in both arms, supporting the ongoing use of rituximab as a therapeutic partner in clinical trials of novel combinations. 19 Promising activity was also recently reported with the BTK inhibitor acalabrutinib in combination with rituximab in a small number of patients with previously untreated follicular lymphoma in a Phase 1b/2 study. 20 Additionally, the BTK inhibitor zanubrutinib currently is approved in Europe and has US Food and Drug Administration (FDA) accelerated approval in combination with obinutuzumab for relapsed/refractory follicular lymphoma after \u22652 lines of systemic therapy based on results from the ROSEWOOD study. 21\nHere, we report primary analysis results from the multinational, randomized, double\u2010blind, Phase 3 PERSPECTIVE study comparing ibrutinib + rituximab versus placebo + rituximab in patients with previously untreated follicular lymphoma requiring treatment per Groupe d'Etude des Lymphomes Folliculaires (GELF) criteria who were not eligible for chemoimmunotherapy due to age and/or comorbidities.",
+      "The primary endpoint was PFS (time from randomization until disease progression or death from any cause, whichever occurred first), assessed by investigators according to Lugano 2014 criteria, 25 with an independent review committee (IRC) assessment for sensitivity analysis.",
+      "The sample size was calculated based on the primary endpoint of PFS.",
+      "If the primary endpoint comparison of PFS demonstrated a statistically significant difference between arms, then secondary endpoints to be tested hierarchically were ORR, followed by OS, then IRR."
+    ]
+  },
+  {
+    "nct_id": "NCT03088540",
+    "pmid": "40991883",
+    "pmcid": "PMC12487655",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1200/po-25-00177",
+    "article_title": "Clinical Interchangeability of PD-L1 Immunohistochemistry Assays in First-Line Non-Small Cell Lung Cancer Management With Cemiplimab.",
+    "ctgov_study_first_post": "2017-03-23",
+    "ctgov_primary_completion": "2025-04-18",
+    "ctgov_last_update_post": "2026-11-12",
+    "ctgov_sponsor": "Regeneron Pharmaceuticals",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 2,
+    "ctgov_primary_measures": [
+      "Overall Survival (OS)",
+      "Progression-free Survival (PFS) Per Blinded IRC"
+    ],
+    "ctgov_primary_timeframes": [
+      "Up to 94 months",
+      "Up to 94 months"
+    ],
+    "best_secondary_match": "Number of Participants With Anti-Cemiplimab Antibodies (ADA)",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary end points of the EMPOWER-Lung 1 study were OS and PFS, 6 relevant to the efficacy of cemiplimab monotherapy versus platinum-doublet chemotherapy."
+    ]
+  },
+  {
+    "nct_id": "NCT03512418",
+    "pmid": "41627697",
+    "pmcid": "PMC12974493",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1007/s10461-026-05049-x",
+    "article_title": "PrEPSteps: A Pilot Randomized Controlled Trial to Assess the Feasibility and Acceptability of a Digital Pill-Based PrEP Adherence Intervention in Men Who Have Sex with Men with Substance Use Disorder.",
+    "ctgov_study_first_post": "2018-04-30",
+    "ctgov_primary_completion": "2024-04-10",
+    "ctgov_last_update_post": "2025-09-17",
+    "ctgov_sponsor": "Brigham and Women's Hospital",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Feasibility of the Adherence Intervention Qualitative and Quantitive Questionnaire"
+    ],
+    "ctgov_primary_timeframes": [
+      "three month study visit"
+    ],
+    "best_secondary_match": "Potential of PrEPsteps to Improve Adherence",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "Primary outcomes were feasibility and acceptability of DPS + PrEPSteps."
+    ]
+  },
+  {
+    "nct_id": "NCT03556839",
+    "pmid": "40968753",
+    "pmcid": "PMC12636115",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.3802/jgo.2025.36.e116",
+    "article_title": "Atezolizumab, bevacizumab, and platinum chemotherapy in cervical cancer: results of Japanese population from BEATcc.",
+    "ctgov_study_first_post": "2018-06-14",
+    "ctgov_primary_completion": "2025-08-31",
+    "ctgov_last_update_post": "2026-04-21",
+    "ctgov_sponsor": "Grupo Espa\u00f1ol de Investigaci\u00f3n en C\u00e1ncer de Ovario",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 2,
+    "ctgov_primary_measures": [
+      "Progression-free survival",
+      "Overall survival"
+    ],
+    "ctgov_primary_timeframes": [
+      "48 months",
+      "48 months"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "An open-label design was deemed suitable as OS, a metric not subject to investigator bias, was a primary endpoint prior to the protocol amendment (on August 27, 2021) with PFS.",
+      "The dual primary endpoints were investigator-assessed (using RECIST 1.1) PFS and OS.",
+      "Sensitivity analysis was conducted to support the primary endpoints.",
+      "Subgroup analyses were performed for both primary endpoints based on prespecified stratification factors and additional baseline characteristics (age, race or ethnicity, ECOG performance status, disease status).",
+      "Another potential limitation is the absence of a placebo in the control group, which might introduce investigator bias for PFS; however, it does not impact OS, 1 of the 2 primary endpoints of this trial, demonstrating a strong HR and the superiority of the experimental arm."
+    ]
+  },
+  {
+    "nct_id": "NCT03692065",
+    "pmid": "42361291",
+    "pmcid": "PMC13593204",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1093/ehjcvp/pvag046",
+    "article_title": "API-CAT investigators' decisions on anticoagulation following extended treatment for cancer-associated thrombosis.",
+    "ctgov_study_first_post": "2018-10-02",
+    "ctgov_primary_completion": "2024-09-06",
+    "ctgov_last_update_post": "2025-02-06",
+    "ctgov_sponsor": "Assistance Publique - H\u00f4pitaux de Paris",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "The incidence of an an adjudicated composite endpoint"
+    ],
+    "ctgov_primary_timeframes": [
+      "During the treatment period (12 months)"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary endpoint of this analysis was the investigator\u2019s anticoagulant treatment decision following study treatment discontinuation, possibly occurring at the end of the planned follow-up or earlier during follow-up."
+    ]
+  },
+  {
+    "nct_id": "NCT03704922",
+    "pmid": "40608427",
+    "pmcid": "PMC12404753",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1172/jci192920",
+    "article_title": "Blood-storage duration affects hematological and metabolic profiles in patients with sickle cell disease receiving transfusions.",
+    "ctgov_study_first_post": "2018-10-15",
+    "ctgov_primary_completion": "2024-01-11",
+    "ctgov_last_update_post": "2024-11-19",
+    "ctgov_sponsor": "University of North Carolina, Chapel Hill",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Proportion of Biochemically Old Red Cell Units"
+    ],
+    "ctgov_primary_timeframes": [
+      "through third transfusion, an average of 18 weeks"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary outcomes included post-transfusion hemoglobin and RBC count increments, metabolic markers of oxidative stress, iron metabolism, inflammation, and renal function."
+    ]
+  },
+  {
+    "nct_id": "NCT03819153",
+    "pmid": "38914124",
+    "pmcid": "PMC11485243",
+    "pub_year": 2024,
+    "journal": "",
+    "doi": "10.1038/s41591-024-03133-0",
+    "article_title": "Effects of semaglutide with and without concomitant SGLT2 inhibitor use in participants with type 2 diabetes and chronic kidney disease in the FLOW trial.",
+    "ctgov_study_first_post": "2019-01-28",
+    "ctgov_primary_completion": "2024-01-09",
+    "ctgov_last_update_post": "2025-03-20",
+    "ctgov_sponsor": "Novo Nordisk A/S",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Number of Participants From Time of Randomization to First Occurrence of Onset of Persistent \u226550% Reduction in eGFR(CKD-EPI); Onset of Persistent eGFR(CKD-EPI) <15mL/Min/1.73m^2; Initiation of Chronic Renal Replacement Therapy; Renal Death; CV Death"
+    ],
+    "ctgov_primary_timeframes": [
+      "From Week 0 up to Week 234"
+    ],
+    "best_secondary_match": "Number of Participants From Time of Randomization to Occurrence of CV Death",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary outcome was a composite of kidney failure, \u226550% estimated glomerular filtration rate reduction, kidney death or CV death.",
+      "The risk of the primary outcome was 24% lower in all participants treated with semaglutide versus placebo (95% confidence interval: 34%, 12%).",
+      "The primary outcome occurred in 41/277 (semaglutide) versus 38/273 (placebo) participants on SGLT2i at baseline (hazard ratio 1.07; 95% confidence interval: 0.69, 1.67; P = 0.755) and in 290/1,490 versus 372/1,493 participants not taking SGLT2i at baseline (hazard ratio 0.73; 0.63, 0.85; P < 0.001; P interaction 0.109).",
+      "The incidence of the primary outcome in subgroups with or without SGLT2i use at baseline is displayed in Fig. 1a.",
+      "During a median follow-up of 3.4 years, in the subgroup reporting use of SGLT2i at baseline, there were 41/277 (14.8%) primary outcomes with semaglutide versus 38/273 (13.9%) in participants with placebo (hazard ratio (HR) 1.07; 95% confidence interval (CI): 0.69, 1.67; P = 0.755; Supplementary Table 2)."
+    ]
+  },
+  {
+    "nct_id": "NCT03914326",
+    "pmid": "40156843",
+    "pmcid": "PMC12144549",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1161/circulationaha.125.074545",
+    "article_title": "Oral Semaglutide and Cardiovascular Outcomes in People With Type 2 Diabetes, According to SGLT2i Use: Prespecified Analyses of the SOUL Randomized Trial.",
+    "ctgov_study_first_post": "2019-04-16",
+    "ctgov_primary_completion": "2024-08-23",
+    "ctgov_last_update_post": "2025-12-11",
+    "ctgov_sponsor": "Novo Nordisk A/S",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Number of Participants From Randomization to First Occurrence of a Major Adverse Cardiovascular Event (MACE), a Composite Endpoint Consisting of: Cardiovascular (CV) Death/Non-fatal Myocardial Infarction/Non-fatal Stroke"
+    ],
+    "ctgov_primary_timeframes": [
+      "From randomisation (week 0) up to week 265"
+    ],
+    "best_secondary_match": "Number of Participants From Randomization to Time of Occurrence of CV Death",
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "From randomisation (week 0) up to week 265",
+      "ctgov_tfs": [
+        [
+          0,
+          "week",
+          0
+        ],
+        [
+          265,
+          "week",
+          1855
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          9,
+          "month",
+          270
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "The primary outcome was time to first major adverse cardiovascular event, defined as cardiovascular death, nonfatal myocardial infarction, or nonfatal stroke.",
+      "RESULTS: Over a mean follow-up of 47.5\u00b110.9 months, the risk of the primary outcome in the overall trial population was 14% lower for oral semaglutide versus placebo (hazard ratio, 0.86; 95% CI, 0.77\u20130.96).",
+      "In those taking SGLT2i at baseline, there were 143 of 1296 (semaglutide) versus 158 of 1300 (placebo) primary outcome events (hazard ratio, 0.89; 95% CI, 0.71\u20131.11); and 436 of 3529 versus 510 of 3525, respectively, in participants not taking SGLT2i at baseline (hazard ratio, 0.84; 95% CI, 0.74\u20130.95; P -interaction, 0.66).",
+      "This prespecified analysis of the largest data set of combined use of GLP-1 receptor agonists and SGLT2i in a cardiovascular outcomes trial to date explored the effects of oral semaglutide use on top of SGLT2i on the trial primary outcome of major adverse cardiovascular events and safety.",
+      "The primary efficacy outcome was time to first occurrence of major adverse cardiovascular events (MACE)."
+    ]
+  },
+  {
+    "nct_id": "NCT03918915",
+    "pmid": "41870844",
+    "pmcid": "PMC13176443",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1007/s40123-026-01341-0",
+    "article_title": "STudy of Atropine to Reduce (STAR) Myopia Progression in Children: 24-Month Results of a Randomized, Double-Masked, Vehicle-Controlled Trial of Atropine Sulfate 0.01% and 0.03.",
+    "ctgov_study_first_post": "2019-04-18",
+    "ctgov_primary_completion": "2024-05-02",
+    "ctgov_last_update_post": "2026-07-30",
+    "ctgov_sponsor": "Sydnexis, Inc.",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Myopic Progression <-0.75 D (Diopters)"
+    ],
+    "ctgov_primary_timeframes": [
+      "Month 36"
+    ],
+    "best_secondary_match": "Mean Annual Myopic Progression",
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "Month 36",
+      "ctgov_tfs": [
+        [
+          36,
+          "month",
+          1080
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          24,
+          "month",
+          720
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "The primary endpoint was mean annual progression rate (APR) of myopia, measured by cycloplegic autorefraction, through month 24.",
+      "For the EMA-mandated primary endpoint, group sample sizes of 280 per treatment arm achieved greater than 90% power to detect a reduction of 0.18 D or more in the APR between atropine sulfate and vehicle, assuming a common standard deviation (SD) of 0.60 D.",
+      "Group sample sizes of 280 in each treatment arm were assigned to achieve at least 90% power to detect a difference in the percentage of participants with myopic progression (\u2212 0.75 D or worse) of 15% or greater between the atropine sulfate arms and vehicle (US Food and Drug Administration-related primary endpoint).",
+      "A hierarchical gate-keeping procedure controlled type I error for both the 0.01% and 0.03% concentrations via a truncated Hochberg test, with truncation parameter \u0264 = 0.8, starting with the primary endpoint (APR) followed by secondary endpoints, including APR for Fast Progressor Subgroups 1 and 2.",
+      "Fig. 2 Primary efficacy outcome."
+    ]
+  },
+  {
+    "nct_id": "NCT04026412",
+    "pmid": "42129521",
+    "pmcid": "PMC13400306",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1038/s43018-026-01161-y",
+    "article_title": "Nivolumab plus chemoradiotherapy followed by nivolumab with or without ipilimumab for untreated locally advanced stage III NSCLC: a randomized phase 3 trial.",
+    "ctgov_study_first_post": "2019-07-19",
+    "ctgov_primary_completion": "2024-03-22",
+    "ctgov_last_update_post": "2025-07-24",
+    "ctgov_sponsor": "Bristol-Myers Squibb",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Arm A Vs Arm C - Progression-Free Survival (PFS) by RECIST 1.1 Per Blinded Independent Central Review (BICR)"
+    ],
+    "ctgov_primary_timeframes": [
+      "From randomization untill disease progression or death, whichever occurs first (up to approximately 53 months)"
+    ],
+    "best_secondary_match": "Arm B Vs Arm C and Arm A Vs Arm B- Progression-Free Survival (Irrespective of Subsequent Therapy) by RECIST 1.1 Per Blinded Independent Central Review (BICR)",
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "From randomization untill disease progression or death, whichever occurs first (up to approximately 53 months)",
+      "ctgov_tfs": [
+        [
+          53,
+          "month",
+          1590
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          5,
+          "month",
+          150
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "The primary endpoint was progression-free survival (PFS) in arm A versus arm C and secondary endpoints included overall survival (OS), PFS in arm B versus arm C, response rates and safety.",
+      "At a median follow-up of 30.5 months, there was no statistically significant difference in the primary endpoint of PFS in the nivolumab plus ipilimumab arm versus durvalumab arm (hazard ratio (HR): 0.95, 96% confidence interval (CI): 0.77\u20131.19; P = 0.65).",
+      "There was no statistically significant difference observed in the primary endpoint of PFS by blinded independent central review (BICR) between the nivolumab plus ipilimumab and durvalumab arms.",
+      "OS, a key secondary endpoint subject to hierarchical statistical testing, was not formally tested per protocol, as the primary endpoint of PFS did not reach statistical significance.",
+      "Because the study\u2019s primary endpoint was not statistically significant (P = 0.6460), no formal or further testing of symptom deterioration based on NSCLC-SAQ was performed per the statistical design."
+    ]
+  },
+  {
+    "nct_id": "NCT04039607",
+    "pmid": "38038862",
+    "pmcid": "PMC10891185",
+    "pub_year": 2024,
+    "journal": "",
+    "doi": "10.1007/s10637-023-01416-w",
+    "article_title": "Phase I/II trial of BMS-986,205 and nivolumab as first line therapy in hepatocellular carcinoma.",
+    "ctgov_study_first_post": "2019-07-31",
+    "ctgov_primary_completion": "2026-07-09",
+    "ctgov_last_update_post": "2026-08-25",
+    "ctgov_sponsor": "Bristol-Myers Squibb",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Overall Survival (OS)"
+    ],
+    "ctgov_primary_timeframes": [
+      "Up to 4 years"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "Up to 4 years",
+      "ctgov_tfs": [
+        [
+          4,
+          "year",
+          1460
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          14,
+          "day",
+          14
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "For the Phase I dose-escalation portion, the primary endpoint was to determine the safety profile of BMS-986,205 in two dose levels (50 mg and 100 mg) with fixed-dose nivolumab 240mg/m 2 IV every 14 days.",
+      "However, in the confirmatory randomized Phase III ECHO-301/KEYNOTE-252 trial, combination epacadostat and pembrolizumab failed to meet its primary endpoint of improved PFS compared to pembrolizumab monotherapy in patients with advanced melanoma [33]."
+    ]
+  },
+  {
+    "nct_id": "NCT04084080",
+    "pmid": "43183201",
+    "pmcid": "PMC13871302",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1056/nejmoa2606549",
+    "article_title": "Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease.",
+    "ctgov_study_first_post": "2019-09-10",
+    "ctgov_primary_completion": "2026-05-11",
+    "ctgov_last_update_post": "2026-11-10",
+    "ctgov_sponsor": "University of Pittsburgh",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B2_SECONDARY_MATCHES_BETTER"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Episodes of clinical worsening"
+    ],
+    "ctgov_primary_timeframes": [
+      "13 months"
+    ],
+    "best_secondary_match": "Total number of acute health care encounters",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary endpoint was the annualized rate of sickle cell disease-related, unplanned clinical encounters and death.",
+      "Exchange transfusion reduced the primary endpoint, 2.09 versus 3.45 events per-person-year (rate ratio, 0.66; 95% confidence interval [CI], 0.44 to 1.00; P=0.049); the hazard ratio for risk of first event was 0.61 (95% CI, 0.41 to 0.89).",
+      "CONCLUSIONS Among high-risk adults with sickle cell disease, chronic exchange transfusion reduced the primary endpoint of clinical events and death.",
+      "The primary endpoint was the annualized rate of non-elective, SCD-related, acute health care encounters or death over 13 months.",
+      "The primary endpoint and all count outcomes were analyzed using a negative-binomial regression model with an offset term for length of observed follow-up per patient, the assigned intervention (fixed-effect), and site (random-effect)."
+    ]
+  },
+  {
+    "nct_id": "NCT04089566",
+    "pmid": "41634391",
+    "pmcid": "PMC13004686",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1038/s41591-025-04193-6",
+    "article_title": "High-dose nusinersen for spinal muscular atrophy: a phase 3 randomized trial.",
+    "ctgov_study_first_post": "2019-09-13",
+    "ctgov_primary_completion": "2024-02-21",
+    "ctgov_last_update_post": "2025-06-05",
+    "ctgov_sponsor": "Biogen",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP",
+      "B2_SECONDARY_MATCHES_BETTER"
+    ],
+    "ctgov_primary_count": 23,
+    "ctgov_primary_measures": [
+      "Part B Infantile-onset SMA: Change From Baseline in CHOP-INTEND Total Score for 50/28mg Nusinersen Versus CS3B Matched Sham Control Group",
+      "Parts A and C: Number of Participants With Treatment-Emergent Adverse Events (TEAEs) and Serious Adverse Events (TESAEs)",
+      "Parts A and C: Number of Participants With Shifts From Baseline in Clinical Laboratory Parameters (Blood Chemistry Parameters)",
+      "Parts A and C: Number of Participants With Shifts From Baseline in Clinical Laboratory Parameters (Hematology Parameters)",
+      "Parts A and C: Number of Participants With Shifts From Baseline in Urinalysis",
+      "Parts A and C: Number of Participants With Shifts From Baseline in Cerebrospinal Fluid (CSF) Parameters",
+      "Parts A and C: Number of Participants With Shifts From Baseline in Electrocardiograms (ECGs)",
+      "Parts A and C: Number of Participants With Abnormalities in Vital Sign Parameters",
+      "Parts A and C: Change From Baseline in Growth Parameters (Body Height)",
+      "Part C: Change From Baseline in Growth Parameters (Head Circumference)",
+      "Part C: Change From Baseline in Growth Parameters (Chest Circumference)",
+      "Part C: Change From Baseline in Growth Parameters (Arm Circumference)",
+      "Parts A and C: Change From Baseline in Growth Parameters (Ulnar Length)",
+      "Parts A and C: Change From Baseline in Growth Parameters (Weight for Age Percentile)",
+      "Part C: Change From Baseline in Growth Parameters (Weight for Length Ratio)",
+      "Part C: Change From Baseline in Growth Parameters (Head-to-Chest Circumference Ratio)",
+      "Parts A and C: Number of Participants With Shifts From Baseline in Coagulation Parameters (Activated Partial Thromboplastin Time (aPTT))",
+      "Parts A and C: Number of Participants With Shifts From Baseline in Coagulation Parameters (Prothrombin Time (PT))",
+      "Parts A and C: Number of Participants With Shifts From Baseline in Coagulation Parameters (International Normalized Ratio (INR))",
+      "Parts A and C: Change From Baseline in Urine Total Protein",
+      "Parts A and C: Number of Participants With Neurological Examination Abnormalities Reported as AEs",
+      "Parts A and C: Percentage of Participants With a Postbaseline Platelet Count Below the Lower Limit of Normal on at Least 2 Consecutive Measurements",
+      "Parts A and C: Percentage of Participants With a Postbaseline Corrected QT Interval Using Fridericia's Formula (QTcF) of > 500 Millisecond (Msec) and an Increase From Baseline to Any Postbaseline Timepoint in QTcF of > 60 Msec"
+    ],
+    "ctgov_primary_timeframes": [
+      "Baseline, Day 183",
+      "Part A: From the first dose of the study drug up to Day 389, Part C: From the first dose of the study drug up to Day 361",
+      "Parts A and C: Baseline up to Day 302",
+      "Parts A and C: Baseline up to Day 302",
+      "Parts A and C: Baseline up to Day 302",
+      "Part A: Baseline up to Day 269, Part C: Baseline up to Day 241",
+      "Parts A and C: Baseline up to Day 302",
+      "Parts A and C: Baseline up to Day 302",
+      "Parts A and C: Baseline, Day 302",
+      "Baseline, Day 302",
+      "Baseline, Day 302",
+      "Baseline, Day 302",
+      "Parts A and C: Baseline, Day 302",
+      "Parts A and C: Baseline, Day 302",
+      "Baseline, Day 302",
+      "Baseline, Day 302",
+      "Parts A and C: Baseline up to Day 269",
+      "Parts A and C: Baseline up to Day 269",
+      "Parts A and C: Baseline up to Day 269",
+      "Parts A and C: Baseline, Day 302",
+      "Parts A and C: Baseline up to Day 302",
+      "Parts A and C: Baseline up to Day 302",
+      "Parts A and C: Baseline up to Day 302"
+    ],
+    "best_secondary_match": "Part C: Change From Baseline in CHOP-INTEND Total Score",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary endpoint (Part B infantile-onset participants) was a 6-month change in the Children\u2019s Hospital of Philadelphia Infant Test of Neuromuscular Disorders (CHOP-INTEND) total score comparing 50/28 mg with matched ENDEAR participants (n = 20) who received sham.",
+      "DEVOTE met its primary endpoint: at day 183, the CHOP-INTEND total score significantly improved (+15.1 points) in those who received 50/28 mg nusinersen and worsened (\u221211.1 points) in matched ENDEAR participants who received sham (difference, 26.19 (95% confidence interval = 20.7 to 31.74); statistical testing was performed using the joint-rank test where the difference in ranks was 26.06 (95% confidence interval = 17.9 to 34.2; P < 0.0001).",
+      "For the primary endpoint, assessed in the Part B cohort with infantile-onset SMA, the 50/28 mg group experienced a statistically significant improvement in CHOP-INTEND at day 183 compared with the ENDEAR matched sham group, accounting for death using the joint-rank test (difference in ranks was 26.06 (95% confidence interval (CI) = 17.9 to 34.2); P < 0.0001).",
+      "Fig. 2 Part B cohort with infantile-onset SMA: CHOP-INTEND (primary endpoint), NfL levels and EFS. a, The primary analysis was performed using ranking based on the CHOP-INTEND score at day 183 or day of death and fitting an ANCOVA model adjusting for disease duration and baseline CHOP-INTEND to determine the difference in ranks via the joint-rank test.",
+      "The primary analysis was performed using ranking based on the CHOP-INTEND score at day 183 or day of death and fitting an ANCOVA model to determine the difference in ranks. b Primary endpoint. c The statistical test was a joint-rank test. d The statistical test was an ANCOVA + MI. e Results shown are from MI and an ANCOVA model with adjustment for participants\u2019 disease duration, baseline HINE-2 score and baseline CHOP-INTEND score. f HINE-2 responders were defined as a participants who demonstrated at least a two-point increase in their ability to kick (or increase to the maximal score on that category (touching toes)), or a one-point increase in the motor milestones category of head control, rolling, sitting, crawling, standing or walking, and demonstrated improvement in more categories than worsening across the seven motor milestone categories (with the exclusion of voluntary grasp). g MI was performed based on log-transformed plasma NfL."
+    ]
+  },
+  {
+    "nct_id": "NCT04138706",
+    "pmid": "41758514",
+    "pmcid": "PMC12949445",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1001/jamanetworkopen.2025.60495",
+    "article_title": "Initial Vancomycin Taper for the Prevention of Recurrent Clostridioides difficile Infection: A Randomized Clinical Trial.",
+    "ctgov_study_first_post": "2019-10-24",
+    "ctgov_primary_completion": "2024-10-04",
+    "ctgov_last_update_post": "2025-12-10",
+    "ctgov_sponsor": "McGill University Health Centre/Research Institute of the McGill University Health Centre",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "CDI recurrence"
+    ],
+    "ctgov_primary_timeframes": [
+      "Within 56 days of initial vancomycin treatment start date"
+    ],
+    "best_secondary_match": "Use of off-study vancomycin secondary prophylaxis up to day 90",
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "Within 56 days of initial vancomycin treatment start date",
+      "ctgov_tfs": [
+        [
+          56,
+          "day",
+          56
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          1,
+          "day",
+          1
+        ],
+        [
+          3,
+          "day",
+          3
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "The primary outcome was rCDI between days 15 and 56, with day 1 being the first day that vancomycin treatment of the qualifying episode of CDI began.",
+      "As potential modifiers of the primary outcome, we also recorded receipt of off-study antibiotics and receipt of vancomycin secondary prophylaxis.",
+      "Patients were evaluated on days 28 and 56 (\u00b13 days) for the primary outcome.",
+      "The data safety and monitoring committee (DSMC) met 2 times after enrollment of the first patient to assess the safety and efficacy of the vancomycin taper as compared with the placebo taper regarding the primary outcome, based on prespecified thresholds in the statistical analysis plan (Supplement 1)."
+    ]
+  },
+  {
+    "nct_id": "NCT04149210",
+    "pmid": "40737343",
+    "pmcid": "PMC12331057",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1371/journal.pntd.0013152",
+    "article_title": "Outcomes of posterior lamellar tarsal rotation vs bilamellar tarsal rotation for trachomatous trichiasis.",
+    "ctgov_study_first_post": "2019-11-04",
+    "ctgov_primary_completion": "2024-11-30",
+    "ctgov_last_update_post": "2026-03-24",
+    "ctgov_sponsor": "Massachusetts Eye and Ear Infirmary",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Incidence of Postoperative TT by One Year, as Determined by Trained Study Team Members"
+    ],
+    "ctgov_primary_timeframes": [
+      "12 months"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "Participants are followed through one year for the primary outcome of PTT."
+    ]
+  },
+  {
+    "nct_id": "NCT04180488",
+    "pmid": "39066978",
+    "pmcid": "PMC11393262",
+    "pub_year": 2024,
+    "journal": "",
+    "doi": "10.1007/s13555-024-01231-y",
+    "article_title": "Dupilumab Reduces Urticaria Activity, Itch, and Hives in Patients with Chronic Spontaneous Urticaria Regardless of Baseline Serum Immunoglobulin E Levels.",
+    "ctgov_study_first_post": "2019-11-27",
+    "ctgov_primary_completion": "2024-08-01",
+    "ctgov_last_update_post": "2025-08-20",
+    "ctgov_sponsor": "Sanofi",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Change From Baseline in Weekly Itch Severity Score at Week 24"
+    ],
+    "ctgov_primary_timeframes": [
+      "Baseline (Day 1) and Week 24"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The analyses were based on the same imputed dataset using worst observation carried forward/multiple imputation that was used in the primary analysis of the primary endpoint of LIBERTY-CSU CUPID Study A.",
+      "Analysis was based on the same imputed dataset using worst\u2010observation carried forward/multiple imputation from the primary analysis of the primary endpoint."
+    ]
+  },
+  {
+    "nct_id": "NCT04182204",
+    "pmid": "42407012",
+    "pmcid": "PMC13528845",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1200/jco-25-02849",
+    "article_title": "Polatuzumab Vedotin Plus Rituximab, Gemcitabine, and Oxaliplatin in Relapsed or Refractory Diffuse Large B-Cell Lymphoma: Results From the Phase III, Randomized POLARGO Trial.",
+    "ctgov_study_first_post": "2019-12-02",
+    "ctgov_primary_completion": "2024-11-29",
+    "ctgov_last_update_post": "2025-12-22",
+    "ctgov_sponsor": "Hoffmann-La Roche",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 3,
+    "ctgov_primary_measures": [
+      "Stage 1: Number of Participants With Adverse Events (AEs)",
+      "Stage 1: Number of Participants With Peripheral Neuropathy (PN)",
+      "Stage 2: Overall Survival (OS)"
+    ],
+    "ctgov_primary_timeframes": [
+      "From treatment initiation until 90 days after the last dose of study drug or initiation of non-protocol-specified anti-lymphoma treatment (NALT) (Up to approximately 8.3 months)",
+      "From treatment initiation until 90 days after the last dose of study drug or initiation of NALT (Up to approximately 8.3 months)",
+      "From randomization to death (Up to approximately 34 months)"
+    ],
+    "best_secondary_match": "Stage 1 and Stage 2: Progression-free Survival (PFS)",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary end point was overall survival (OS).",
+      "The primary end point was OS in the intention-to-treat (ITT) population.",
+      "The primary end point was met with a statistically significant 40% reduction in the risk of death in the Pola-R-GemOx arm versus the R-GemOx arm (hazard ratio [HR], 0.60 [95% CI, 0.43 to 0.83]; P value =.0017; Fig 2 A), leading to a median OS of 19.5 months (95% CI, 13.3 to not estimable) versus 12.5 months (95% CI, 8.9 to 15.8)."
+    ]
+  },
+  {
+    "nct_id": "NCT04457297",
+    "pmid": "42260101",
+    "pmcid": "PMC13375530",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1038/s41591-026-04428-0",
+    "article_title": "Post-adjuvant chemotherapy in ctDNA-positive patients with resected colorectal cancer: a randomized phase 3 trial.",
+    "ctgov_study_first_post": "2020-07-07",
+    "ctgov_primary_completion": "2024-07-18",
+    "ctgov_last_update_post": "2026-01-21",
+    "ctgov_sponsor": "National Cancer Center Hospital East",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Disease-free Survival 1 (DFS1)"
+    ],
+    "ctgov_primary_timeframes": [
+      "Up to 3 years"
+    ],
+    "best_secondary_match": "Disease-free Survival 2 (DFS2)",
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "Up to 3 years",
+      "ctgov_tfs": [
+        [
+          3,
+          "year",
+          1095
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          30,
+          "month",
+          900
+        ],
+        [
+          55,
+          "month",
+          1650
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "The primary endpoint was investigator-assessed disease-free survival (DFS).",
+      "Median DFS was 9.30 months with FTD/TPI and 5.55 months with placebo (hazard ratio = 0.79, 95% confidence interval: 0.60\u20131.05, P = 0.107), and the primary endpoint was not met.",
+      "Thus, the trial did not meet its protocol-defined primary endpoint of improving investigator-assessed DFS at a two-sided \u03b1 level of 0.05, and all subsequent analyses are exploratory, including subgroup analyses and the post hoc blinded central radiology review.",
+      "To assess the robustness of the primary endpoint to potential interobserver variability, we performed a post hoc, independent, blinded central radiological review of baseline and follow-up imaging in 242 of 243 patients.",
+      "Notably, this exploratory sensitivity analysis yielded an HR similar in magnitude to the protocol-defined primary analysis and does not alter the overall conclusion that ALTAIR did not meet its primary endpoint in the ITT population."
+    ]
+  },
+  {
+    "nct_id": "NCT04557085",
+    "pmid": "41428177",
+    "pmcid": "PMC12909318",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1007/s12325-025-03432-z",
+    "article_title": "Efficacy and Safety of Adjunctive Cenobamate in Chinese Participants with Focal Seizure.",
+    "ctgov_study_first_post": "2020-09-21",
+    "ctgov_primary_completion": "2024-02-16",
+    "ctgov_last_update_post": "2026-06-03",
+    "ctgov_sponsor": "SK Life Science, Inc.",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Percent change from baseline in seizure frequency (seizure rate per 28-day interval) of all simple partial motor, complex partial, or secondarily generalized seizures during the Maintenance Phase."
+    ],
+    "ctgov_primary_timeframes": [
+      "per 28 days during 6 week maintenance phase"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "Median percent change in 28-day seizure frequency from baseline was analyzed using an analysis of covariance (ANCOVA) model fitted to the ranked values of the primary efficacy outcome, with treatment group and country as fixed effects and ranked baseline seizure rate as covariate."
+    ]
+  },
+  {
+    "nct_id": "NCT04662710",
+    "pmid": "40448579",
+    "pmcid": "PMC12288889",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1200/jco-25-00748",
+    "article_title": "Lenvatinib Plus Pembrolizumab and Chemotherapy Versus Chemotherapy in Advanced Metastatic Gastroesophageal Adenocarcinoma: The Phase III, Randomized LEAP-015 Study.",
+    "ctgov_study_first_post": "2020-12-10",
+    "ctgov_primary_completion": "2024-10-29",
+    "ctgov_last_update_post": "2026-04-28",
+    "ctgov_sponsor": "Merck Sharp & Dohme LLC",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 7,
+    "ctgov_primary_measures": [
+      "Part 1: Number of Participants With Dose Limiting Toxicities (DLTs)",
+      "Part 1: Number of Participants With Adverse Events (AEs)",
+      "Part 1: Number of Participants Who Discontinued Study Treatment Due to an AE",
+      "Part 2: Overall Survival (OS) in Participants With Programmed Cell Death Ligand 1 (PD-L1) Combined Positive Score (CPS) \u22651",
+      "Part 2: OS in All Participants",
+      "Part 2: Progression-Free Survival (PFS) Per Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST 1.1) as Assessed by Blinded Independent Central Review (BICR) in Participants With PD-L1 CPS \u22651",
+      "Part 2: PFS Per RECIST 1.1 as Assessed by BICR in All Participants"
+    ],
+    "ctgov_primary_timeframes": [
+      "Up to ~21 days",
+      "Up to ~44 months",
+      "Up to ~29 months",
+      "Up to ~41 months",
+      "Up to ~41 months",
+      "Up to ~29 months",
+      "Up to ~29 months"
+    ],
+    "best_secondary_match": "Part 2: Objective Response Rate (ORR) Per RECIST 1.1 as Assessed by BICR in Participants With PD-L1 CPS \u22651",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "Dual primary end points were progression-free survival (PFS) and overall survival (OS) in participants with PD-L1 combined positive score (CPS) \u22651 and all participants.",
+      "Dual primary end points were PFS (time from random assignment to disease progression or death from any cause, whichever occurred first) and OS (time from random assignment to death from any cause)."
+    ]
+  },
+  {
+    "nct_id": "NCT04673357",
+    "pmid": "41843763",
+    "pmcid": "PMC13017028",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1093/ecco-jcc/jjag011",
+    "article_title": "Ustekinumab therapy for moderately to severely active pediatric Crohn's disease: UNITI Jr study safety and efficacy results in patients weighing at least 40\u00a0kg.",
+    "ctgov_study_first_post": "2020-12-17",
+    "ctgov_primary_completion": "2024-11-28",
+    "ctgov_last_update_post": "2026-07-30",
+    "ctgov_sponsor": "Janssen Research & Development, LLC",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP",
+      "B2_SECONDARY_MATCHES_BETTER"
+    ],
+    "ctgov_primary_count": 10,
+    "ctgov_primary_measures": [
+      "Global Outcome Measure: Percentage of Participants With Clinical Remission at Induction Week 8 (Week I-8)",
+      "US-specific Outcome Measure: Percentage of Participants With Clinical Remission at Maintenance Week 44",
+      "Global and US-specific Outcome Measures: Number of Participants With Treatment-emergent Adverse Events (TEAEs)",
+      "Global and US-specific Outcome Measures: Number of Participants With Treatment-emergent Serious Adverse Events (TESAEs)",
+      "Global and US-specific Outcome Measures: Number of Participants With AEs Leading to Discontinuation of Study Intervention",
+      "Global and US-specific Outcome Measures: Number of Participants With AEs of Special Interest (AESI)",
+      "Global and US-specific Outcome Measures: Number of Participants With Abnormalities in Clinical Laboratory Parameters: Hematology",
+      "Global and US-specific Outcome Measures: Number of Participants With Abnormalities in Clinical Laboratory Parameters: Chemistry",
+      "Global and US-specific Outcome Measures: Number of Participants With Reactions Temporally Associated With Intravenous (IV) Infusion (Induction Period) and Subcutaneous (SC) Injection-Site Reactions (Maintenance Period)",
+      "Global and US-specific Outcome Measures: Serum Ustekinumab Concentrations"
+    ],
+    "ctgov_primary_timeframes": [
+      "Induction Week 8 (Week I-8)",
+      "Maintenance Week 44 (Study Week 52)",
+      "Induction Period: From induction Week 0 up to induction Week 8; Maintenance Period: From Maintenance Week 0 (Study Week 8) up to Maintenance Week 44 (Study Week 52)",
+      "Induction Period: From induction Week 0 up to induction Week 8; Maintenance Period: From Maintenance Week 0 (Study Week 8) up to Maintenance Week 44 (Study Week 52)",
+      "Induction Period: From induction Week 0 up to induction Week 8; Maintenance Period: From Maintenance Week 0 (Study Week 8) up to Maintenance Week 40 (Study Week 48)",
+      "Induction Period: From induction Week 0 up to induction Week 8; Maintenance Period: From Maintenance Week 0 (Study Week 8) up to Maintenance Week 44 (Study Week 52)",
+      "Induction Period: From induction Week 0 up to induction Week 8; Maintenance Period: From Maintenance Week 0 (Study Week 8) up to Maintenance Week 44 (Study Week 52)",
+      "Induction Period: From induction Week 0 up to induction Week 8; Maintenance Period: From Maintenance Week 0 (Study Week 8) up to Maintenance Week 44 (Study Week 52)",
+      "Induction Period: From induction Week 0 up to induction Week 8; Maintenance Period: From Maintenance Week 0 (Study Week 8) up to Maintenance Week 44 (Study Week 52)",
+      "Induction Period: Week 0 (Pre-infusion), Week I-0 (1-hour post infusion), Week I-3, Week I-6, and Week I-8; Maintenance Period: Week M-4, Week M-8, Week M-12, Week M-16, Week M-24, Week M-32, Week M-36 and Week M-44"
+    ],
+    "best_secondary_match": "Global Outcome Measure: Percentage of Participants With Clinical Response at Induction Week 8",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary endpoint was clinical remission at Week 8.",
+      "The global primary endpoints were clinical remission at Week 8, and safety and PK of ustekinumab.",
+      "The PCDAI is a validated, clinician-reported, multi-item measure of disease activity designed for use in children with CD and was the primary endpoint for assessing disease activity response to ustekinumab. 7, 8 Clinical remission was defined as a PCDAI score \u226410 and clinical response was defined as a reduction from baseline in PCDAI score \u226512.5 points with a total PCDAI score not more than 30.",
+      "The primary endpoint, clinical remission at Week 8, was achieved by 25 of 48 patients (52.1%; 95% CI: 38.3%, 65.5%) (Figure 2).",
+      "All sensitivity and supplementary analyses for the primary outcome had identical results as the main analysis due to lack of intercurrent events and completeness of the PCDAI data."
+    ]
+  },
+  {
+    "nct_id": "NCT04733742",
+    "pmid": "39435713",
+    "pmcid": "PMC11935713",
+    "pub_year": 2024,
+    "journal": "",
+    "doi": "10.1161/jaha.124.036765",
+    "article_title": "Efficacy and Safety of Intravenous Tenecteplase Before Endovascular Thrombectomy for Acute Ischemic Stroke: The Multicenter, Randomized, BRIDGE-TNK Trial Protocol.",
+    "ctgov_study_first_post": "2021-02-02",
+    "ctgov_primary_completion": "2024-12-16",
+    "ctgov_last_update_post": "2025-04-03",
+    "ctgov_sponsor": "Xinqiao Hospital of Chongqing",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B2_SECONDARY_MATCHES_BETTER"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Proportion of patients functionally independent (mRS score 0 to 2) at 90 days"
+    ],
+    "ctgov_primary_timeframes": [
+      "90 days"
+    ],
+    "best_secondary_match": "modified Rankin scale score",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary outcome is the proportion of patients achieving functional independence, defined as a score of 0 to 2 on the modified Rankin Scale, at 90 days.",
+      "After the endovascular procedure, all enrolled patients in both groups will receive treatment as per the current American or Chinese stroke guidelines. 1, 2\nThe primary end point is patients with functional independence (defined as a score of 0\u20132 on the mRS) at 90 \u00b1 14 days after randomization.",
+      "For the primary outcome and other binary outcomes, differences between the 2 arms will be analyzed with the use of modified Poisson regression with robust error estimation. 18 Analysis of the European Quality Five\u2010Dimension Five\u2010Level scale score and mRS shift (the full range of the mRS is considered) will be performed using linear regression and ordinal logistic regression, respectively.",
+      "Secondary analyses will be analyzed for the same primary outcome in the following subgroups: by age (using median age threshold), sex, time to randomization, stroke pathogenesis (cardioembolic versus large\u2010artery atherosclerosis versus unknown), site of arterial occlusion, baseline Alberta Stroke Program Early Computed Tomography Score, and patients receiving angioplasty or stenting.",
+      "Functional independence is the primary end point of BRIDGE\u2010TNK and is a widely accepted end point in this population."
+    ]
+  },
+  {
+    "nct_id": "NCT04770220",
+    "pmid": "41015981",
+    "pmcid": "PMC12572085",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1007/s40265-025-02250-5",
+    "article_title": "Clinical Efficacy, Safety and Imaging Effects of Oral Valiltramiprosate in APOE\u03b54/\u03b54 Homozygotes with Early Alzheimer's Disease: Results of the Phase III, Randomized, Double-Blind, Placebo-Controlled, 78-Week APOLLOE4 Trial.",
+    "ctgov_study_first_post": "2021-02-25",
+    "ctgov_primary_completion": "2024-05-29",
+    "ctgov_last_update_post": "2026-09-29",
+    "ctgov_sponsor": "Alzheon Inc.",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B2_SECONDARY_MATCHES_BETTER"
+    ],
+    "ctgov_primary_count": 2,
+    "ctgov_primary_measures": [
+      "Primary Cognitive Efficacy Endpoint (ADAS-Cog13)",
+      "Incidence, Nature, and Severity of Treatment Emergent Adverse Events (TEAE)"
+    ],
+    "ctgov_primary_timeframes": [
+      "Baseline to Week 78",
+      "Entire study: approximately 82 weeks. (first dose of study drug until end of Safety Follow-up Visit at 28 +/- 7 days after the last dose (ie, 78-week treatment period plus 4-weeks follow-up after last dose up to total of 82 weeks)"
+    ],
+    "best_secondary_match": "Key Secondary Endpoint (A-IADL-W)",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary outcome was AD Assessment Scale\u2014Cognitive Subscale (ADAS-Cog13); the key secondary outcomes were CDR\u2014Sum of Boxes (CDR-SB) and Amsterdam\u2014Instrumental Activities of Daily Living (IADL), and a secondary outcome was Disability Assessment for Dementia (DAD).",
+      "The study was designed to detect a statistically significant difference in the change from baseline (CBL) between the placebo and active arms on the primary clinical outcome, ADAS-Cog13, at a 2-sided \u03b1 = 0.05 at 78 weeks.",
+      "Since the primary clinical outcome did not achieve significance (p < 0.05), all subsequent p -values for the clinical scores are considered nominal, and were not adjusted for multiplicity testing.",
+      "For the DAD, a drug effect of 4 points was considered clinically meaningful in the phase III AD trials of the anti-amyloid antibody bapineuzumab, where DAD was a co-primary outcome [44]."
+    ]
+  },
+  {
+    "nct_id": "NCT04885530",
+    "pmid": "39422912",
+    "pmcid": "PMC11581631",
+    "pub_year": 2024,
+    "journal": "",
+    "doi": "10.1001/jamanetworkopen.2024.39332",
+    "article_title": "Time to Sustained Recovery Among Outpatients With COVID-19 Receiving Montelukast vs Placebo: The ACTIV-6 Randomized Clinical Trial.",
+    "ctgov_study_first_post": "2021-05-13",
+    "ctgov_primary_completion": "2024-04-29",
+    "ctgov_last_update_post": "2025-11-17",
+    "ctgov_sponsor": "Susanna Naggie, MD",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Total Number of Participants Randomized Within Each Appendix"
+    ],
+    "ctgov_primary_timeframes": [
+      "Up to approximately 2 years 10 months"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "Up to approximately 2 years 10 months",
+      "ctgov_tfs": [
+        [
+          2,
+          "year",
+          730
+        ],
+        [
+          10,
+          "month",
+          300
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          28,
+          "day",
+          28
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "The primary outcome was time to sustained recovery within 28 days, defined as the time from receipt of drug to the third of 3 consecutive days without COVID-19 symptoms. 10, 12 Participants who died within the follow-up period were deemed to have not recovered.",
+      "The planned primary end point analysis was a bayesian proportional hazards model.",
+      "The study was designed to have 80% power to detect an HR of 1.2 in the primary end point from a total sample size of 1200 participants, with planned interim analyses at 300, 600, and 900 participants.",
+      "The model for the primary end point included the following variables: randomization assignment, age, sex, duration of symptoms prior to study drug or placebo receipt, calendar time, vaccination status, geographic location, call center indicator, and baseline symptom severity.",
+      "The proportional hazards assumption of the primary end point was evaluated by generating visual diagnostics, such as log-log plots and plots of time-dependent regression coefficients, for each model variable."
+    ]
+  },
+  {
+    "nct_id": "NCT04939649",
+    "pmid": "41123905",
+    "pmcid": "PMC12547681",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1001/jamapsychiatry.2025.3019",
+    "article_title": "Serial Ketamine Infusions as Adjunctive Therapy to Inpatient Care for Depression: The KARMA-Dep 2 Randomized Clinical Trial.",
+    "ctgov_study_first_post": "2021-06-25",
+    "ctgov_primary_completion": "2024-04-18",
+    "ctgov_last_update_post": "2025-02-13",
+    "ctgov_sponsor": "University of Dublin, Trinity College",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Montgomery Asberg Depression Rating Scale-10 item version (MADRS)"
+    ],
+    "ctgov_primary_timeframes": [
+      "28 weeks"
+    ],
+    "best_secondary_match": "The Brief Psychiatric Rating Scale (BPRS)",
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "28 weeks",
+      "ctgov_tfs": [
+        [
+          28,
+          "week",
+          196
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          24,
+          "hour",
+          1.0
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "Findings In this randomized clinical trial, there was no statistically significant difference in the primary outcome, end-of-treatment Montgomery-\u00c5sberg Depression Rating Scale score, between the ketamine and midazolam groups.",
+      "The primary outcome was change in MADRS score (range 0-60, with higher scores indicating worse depression) from baseline (ie, 40 minutes before the first infusion) to end of treatment (ie, 24 hours after the final infusion).",
+      "For reference, a between-group minimum clinically important difference on the MADRS is estimated at 7 to 9 points. 32\nThe primary end point, for which there were no missing data, was analyzed using a general linear model with robust variance estimation to compare MADRS scores at the end of the trial between treatment arms, with baseline MADRS score as a covariate.",
+      "Adjusting for baseline score, there was no statistically significant difference in the primary outcome, end-of-treatment MADRS scores, favoring ketamine (n = 32) over midazolam (n = 30) (adjusted mean difference, \u22123.16; 95% CI, \u22128.54 to 2.22; P =.25; Cohen d, \u22120.29) (Figure 2 A)."
+    ]
+  },
+  {
+    "nct_id": "NCT04966702",
+    "pmid": "40140904",
+    "pmcid": "PMC11948683",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1186/s40249-025-01290-z",
+    "article_title": "Collateral benefits of ivermectin mass drug administration designed for malaria against headlice in Mopeia, Mozambique: a cluster randomised controlled trial.",
+    "ctgov_study_first_post": "2021-07-19",
+    "ctgov_primary_completion": "2024-04-15",
+    "ctgov_last_update_post": "2025-03-14",
+    "ctgov_sponsor": "Barcelona Institute for Global Health",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 2,
+    "ctgov_primary_measures": [
+      "To determine the safety (in humans) and efficacy of ivermectin MDA, administered to humans, or humans and livestock simultaneously (only in Mozambique) for the prevention of malaria.",
+      "To determine the safety (in humans) and efficacy of ivermectin MDA, administered to humans, or humans and livestock simultaneously (only in Mozambique) for the prevention of malaria."
+    ],
+    "ctgov_primary_timeframes": [
+      "6 months",
+      "6 months"
+    ],
+    "best_secondary_match": "To assess the impact of ivermectin MDA at the proposed regimen on the prevalence of selected ectoparasitic NTDs (efficacy on NTDs and acceptability).",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary outcome was headlice prevalence at 3 months."
+    ]
+  },
+  {
+    "nct_id": "NCT05066997",
+    "pmid": "42564608",
+    "pmcid": "PMC13445531",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1016/j.eclinm.2026.104091",
+    "article_title": "Safety and efficacy of topical OCS-01 ophthalmic suspension for the treatment of diabetic macular oedema: stage 1 of a multicentre, double-blind, randomised, vehicle-controlled phase 2/3 trial.",
+    "ctgov_study_first_post": "2021-10-04",
+    "ctgov_primary_completion": "2026-04-10",
+    "ctgov_last_update_post": "2026-05-05",
+    "ctgov_sponsor": "Oculis",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Mean Change in BCVA (Best Corrected Visual Acuity)"
+    ],
+    "ctgov_primary_timeframes": [
+      "Week 52"
+    ],
+    "best_secondary_match": "Percentage of Participants with a 3-line or Greater Gain in BCVA",
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "Week 52",
+      "ctgov_tfs": [
+        [
+          52,
+          "week",
+          364
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          6,
+          "week",
+          42
+        ],
+        [
+          12,
+          "week",
+          84
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "The primary endpoint was change from baseline to Week 6 in ETDRS letter score in the Intent-to-Treat Set (all randomised patients).",
+      "Three sensitivity analyses were performed for the primary endpoint, assuming all missing data to be MAR, all to be MNAR, or using observed data only with no imputation of missing values.",
+      "The three sensitivity analyses for the primary endpoint, assessing the impact of missing data showed similar results to the primary endpoint (Supplementary Table S1 in the Supplementary Appendix).",
+      "The improvement relative to Vehicle in visual acuity was demonstrated by the primary endpoint, change from baseline to Week 6 in BCVA ETDRS letter score, and secondary endpoints of proportion of patients with 15 letters or greater gain from baseline in BCVA ETDRS letters at Weeks 6 and 12, change in BCVA from baseline to Week 12, and AUC of BCVA ETDRS letters changes from baseline across post-baseline visits up to Weeks 6 and 12."
+    ]
+  },
+  {
+    "nct_id": "NCT05069974",
+    "pmid": "38211601",
+    "pmcid": "PMC10954560",
+    "pub_year": 2024,
+    "journal": "",
+    "doi": "10.1016/s1473-3099(23)00683-7",
+    "article_title": "Oral linezolid compared with benzathine penicillin G for treatment of early syphilis in adults (Trep-AB Study) in Spain: a prospective, open-label, non-inferiority, randomised controlled trial.",
+    "ctgov_study_first_post": "2021-10-06",
+    "ctgov_primary_completion": "2026-04-15",
+    "ctgov_last_update_post": "2026-07-29",
+    "ctgov_sponsor": "Fundaci\u00f3n FLS de Lucha Contra el Sida, las Enfermedades Infecciosas y la Promoci\u00f3n de la Salud y la Ciencia",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B2_SECONDARY_MATCHES_BETTER"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Proportion of participants achieving overall treatment success"
+    ],
+    "ctgov_primary_timeframes": [
+      "at week 48"
+    ],
+    "best_secondary_match": "Proportion of patients with adequate serological response (serological cure, week 48).",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary endpoint was treatment response, assessed using a composite endpoint that included clinical response, serological response, and absence of relapse.",
+      "The primary efficacy endpoint was treatment response, assessed using a composite endpoint that included clinical cure, serological cure, and absence of relapse.",
+      "To meet the definition of cure the participant had to meet all three components of the primary endpoint.",
+      "Cases of clinical recurrence in which MLST and WGS could not provide results (ie, untypeable strains caused by low DNA quantity in the swab) were considered a relapse for the primary endpoint analysis.",
+      "Secondary endpoints were the individual components of the primary endpoint, comprising clinical cure, serological cure, and abscence of relapse."
+    ]
+  },
+  {
+    "nct_id": "NCT05070260",
+    "pmid": "38885234",
+    "pmcid": "PMC11182546",
+    "pub_year": 2024,
+    "journal": "",
+    "doi": "10.1371/journal.pone.0302897",
+    "article_title": "Targeting GPVI with glenzocimab in COVID-19 patients: Results from a randomized clinical trial.",
+    "ctgov_study_first_post": "2021-10-07",
+    "ctgov_primary_completion": "2024-04-30",
+    "ctgov_last_update_post": "2024-07-03",
+    "ctgov_sponsor": "Acticor Biotech",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP",
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Binary Poor Outcome on the mRS defined by a score of 4-6 (versions 0-3)"
+    ],
+    "ctgov_primary_timeframes": [
+      "Day 90"
+    ],
+    "best_secondary_match": "Neurological Status Change as assessed by NIHSS value compared to pre-IVT value",
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "Day 90",
+      "ctgov_tfs": [
+        [
+          90,
+          "day",
+          90
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          4,
+          "day",
+          4
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "Primary efficacy endpoint was clinical progression at Day 4.",
+      "The primary efficacy outcome was preventing the progression of clinical respiratory status from moderate to severe ARDS at Day 4 when glenzocimab was added to SOC, using a composite failure endpoint comprising at least one of the following at D4: 1) RR \u2265 30/min; 2) SpO 2 decrease, provided there was no change to the type of oxygenation/ventilation system, with ventilator failure defined as an increase in oxygenation/ventilation needs regardless of SpO 2; 3) PaO 2 /FiO 2 \u2264100mmHg, or 4) death occurring on or before D4.",
+      "The primary endpoint analysis was defined as the difference in the degree of progression between treatment arms with its corresponding asymptotic 95% Wald confidence interval (95%CI) and p-value (chi-square test).",
+      "Forrest Plot representing the Primary Efficacy Endpoint and its Components at Day 4 in the FAS (with primary method to handle missing data).",
+      "Based on the primary efficacy endpoint, glenzocimab failed to prevent clinical progression in this study."
+    ]
+  },
+  {
+    "nct_id": "NCT05089656",
+    "pmid": "41360993",
+    "pmcid": "PMC12920101",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1038/s41591-025-04103-w",
+    "article_title": "Intrathecal onasemnogene abeparvovec in treatment-naive patients with spinal muscular atrophy: a phase 3, randomized controlled trial.",
+    "ctgov_study_first_post": "2021-10-22",
+    "ctgov_primary_completion": "2024-11-12",
+    "ctgov_last_update_post": "2026-01-13",
+    "ctgov_sponsor": "Novartis Pharmaceuticals",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Change From Baseline at the End of Period 1 in the Hammersmith Functional Motor Scale Expanded - Total Score - in the \u2265 2 to < 18 Years Age Group"
+    ],
+    "ctgov_primary_timeframes": [
+      "Baseline, Week 52 (or Week 48)"
+    ],
+    "best_secondary_match": "Change From Baseline in HFMSE Total Score at the End of Follow-up Period 1 in Treated Patients Compared to Sham Controls in the \u2265 2 to < 5 Years Age Group",
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "Baseline, Week 52 (or Week 48)",
+      "ctgov_tfs": [
+        [
+          18,
+          "year",
+          6570
+        ],
+        [
+          48,
+          "week",
+          336
+        ],
+        [
+          52,
+          "week",
+          364
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          5,
+          "year",
+          1825
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "Primary efficacy endpoint was change from baseline in Hammersmith Functional Motor Scale-Expanded (HFMSE) score.",
+      "The primary endpoint was met: patients treated with OAV101 IT demonstrated a significant increase in HFMSE score compared with sham (least squares mean difference, 1.88 (95% confidence interval: 0.51\u22123.25); P = 0.0074).",
+      "At the end of Follow-Up Period 1, the study met its primary efficacy endpoint, demonstrating a 2.39-point improvement in HFMSE score for the OAV101 IT group versus 0.51 points for the sham group (least squares mean (LSM) difference, 1.88 (95% confidence interval: 0.51\u22123.25); P = 0.0074) (Figs. 2 and 3).",
+      "The primary endpoint was assessed using the initial \u03b1 level of 0.01, as no \u03b1 carryover occurred from the secondary endpoints in the 2 to <5 years age subgroup.",
+      "The primary efficacy endpoint was analyzed using a mixed model with repeated measurements, with the observed change from baseline in HFMSE score at all post-baseline visits (through the end of Follow-Up Period 1) as the dependent variable."
+    ]
+  },
+  {
+    "nct_id": "NCT05099029",
+    "pmid": "41680199",
+    "pmcid": "PMC13009275",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1038/s41541-026-01396-x",
+    "article_title": "A randomised trial of a bioreactor-produced EV-A71 vaccine for endemic control in children.",
+    "ctgov_study_first_post": "2021-10-29",
+    "ctgov_primary_completion": "2024-07-31",
+    "ctgov_last_update_post": "2026-09-11",
+    "ctgov_sponsor": "Enimmune Corporation",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B2_SECONDARY_MATCHES_BETTER"
+    ],
+    "ctgov_primary_count": 2,
+    "ctgov_primary_measures": [
+      "The incidence rate of Hand, Foot and Mouth disease caused by EV71 after the second vaccination.",
+      "Serum neutralizing antibody titers (NT) induced by the EV71 vaccine"
+    ],
+    "ctgov_primary_timeframes": [
+      "From 28 days after the second vaccination to two year",
+      "28 days after the second vaccination"
+    ],
+    "best_secondary_match": "The incidence rate of the severe complications and hospitalization of EV71 associated HFMD/HA disease after the second vaccination.",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "A total of 4011 children aged 2\u201371 months were randomized 3:2 to vaccine or placebo; the primary endpoint was laboratory-confirmed EV-A71-associated HFMD/herpangina, evaluated from 28 days after dose two over a follow-up of 1 to 2 years (median, 490 days).",
+      "Seventy confirmed cases occurred in the placebo group (68 from Vietnam and 2 from Taiwan), while a single case occurred in the vaccine group, in a 3.5-month-old infant from Vietnam who meeting the primary efficacy endpoint criteria.",
+      "The primary efficacy endpoint was the incidence of laboratory-confirmed EV71-associated HFMD/herpangina occurring from the 28th day after the second vaccination through the end of the follow-up period."
+    ]
+  },
+  {
+    "nct_id": "NCT05142722",
+    "pmid": "41109840",
+    "pmcid": "PMC12811769",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1016/j.tjpad.2025.100394",
+    "article_title": "Effect of obicetrapib, a potent cholesteryl ester transfer protein inhibitor, on p-tau217 levels in patients with cardiovascular disease.",
+    "ctgov_study_first_post": "2021-12-03",
+    "ctgov_primary_completion": "2024-09-26",
+    "ctgov_last_update_post": "2025-09-19",
+    "ctgov_sponsor": "NewAmsterdam Pharma",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP",
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Percent Change in Low-Density Lipoprotein Cholesterol (LDL-C) From Baseline to Day 84 [PUC]"
+    ],
+    "ctgov_primary_timeframes": [
+      "84 Days"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "84 Days",
+      "ctgov_tfs": [
+        [
+          84,
+          "day",
+          84
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          12,
+          "month",
+          360
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "The primary outcome measure for this substudy was the change in plasma p-tau217 concentration from baseline to 12 months."
+    ]
+  },
+  {
+    "nct_id": "NCT05168813",
+    "pmid": "39902315",
+    "pmcid": "PMC11788791",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1016/j.eclinm.2024.103054",
+    "article_title": "Hybrid versus vaccine immunity of mRNA-1273 among people living with HIV in East and Southern Africa: a prospective cohort analysis from the multicentre CoVPN 3008 (Ubuntu) study.",
+    "ctgov_study_first_post": "2021-12-23",
+    "ctgov_primary_completion": "2024-04-19",
+    "ctgov_last_update_post": "2026-04-21",
+    "ctgov_sponsor": "COVID-19 Prevention Network",
+    "ctgov_sponsor_class": "NETWORK",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 14,
+    "ctgov_primary_measures": [
+      "Part A: Number of Participants With a First Occurrence of CDC-defined COVID-19 Starting 1 Day After Month 0 Dose Until Month 6 Dose in FAS Cohort Between Analysis Group 1 (AG1) and Analysis Group 2-1 (AG2-1)",
+      "Part A: Number of Participants With a First Occurrence of COVE-defined COVID-19 Starting 1 Day After Month 0 Dose Until Month 6 Dose in FAS Cohort Between Analysis Group 1 (AG1) and Analysis Group 2-1 (AG2-1",
+      "Part A: Number of Participants With a First Occurrence of COVE-based Severe COVID-19 Starting 1 Day After Month 0 Dose Until Month 6 Dose in FAS Between Analysis Group 1 (AG1) and Analysis Group 2-1 (AG2-1)",
+      "Part B: Number of Participants With a First Occurrence of CDC-based COVID-19 Starting 14 Days After Month 6 Dose Until End of Follow up in RM6 Cohort Between Month 6 Monovalent and Bivalent Boost Groups",
+      "Part B: Number of Participants With a First Occurrence of COVE-based COVID-19 Starting 14 Days After Month 6 Dose Until End of Follow up in RM6 Cohort Between Month 6 Monovalent and Bivalent Boost Group",
+      "Part B: Number of Participants With a First Occurrence of COVE-based Severe COVID-19 Starting 14 Days After Month 6 Dose Until End of Follow up in RM6 Cohort Between Month 6 Monovalent and Bivalent Groups",
+      "Part A: Number of Participants With Solicited Adverse Events in the Safety Subset",
+      "Part B: Number of Participants With Solicited Adverse Events in the Safety Subset",
+      "Part A: Number of Participants With Unsolicited Adverse Events in the Safety Subset",
+      "Part B: Number of Participants With Unsolicited Adverse Events in the Safety Subset",
+      "Part A: Number of Participants With Serious Adverse Events (SAEs)",
+      "Part B: Number of Participants With Serious Adverse Events (SAEs)",
+      "Part A: Number of Participants With Adverse Events of Special Interest (AESIs)",
+      "Part B: Number of Participants With Adverse Events of Special Interest (AESIs)"
+    ],
+    "ctgov_primary_timeframes": [
+      "1 day after Month 1 dose until Month 6 dose",
+      "1 day after Month 0 dose until Month 6 dose",
+      "1 day after Month 0 dose until Month 6 dose",
+      "14 days after Month 6 dose until end of follow up (up to 18 months)",
+      "14 days after Month 6 dose until end of follow up (up to 18 months)",
+      "14 days after Month 6 dose until end of follow up (up to 18 months)",
+      "Up to 7 days following Month 0 vaccination (all Study Groups) and up to 7 days following Month 1 vaccination (Study Groups 1 and 3)",
+      "Up to 7 days following Month 6 vaccination",
+      "Up to 28 days following Month 0 vaccination (all Study Groups) and up to 28 days following Month 1 vaccination (Study Groups 1 and 3)",
+      "Up to 28 days following Month 6 vaccination",
+      "Up to Month 6",
+      "Day of Month 6 vaccination up to Month 18",
+      "Up to Month 6",
+      "Day of Month 6 vaccination up to Month 18"
+    ],
+    "best_secondary_match": "Part A: Number of Participants With First COVE-based Severe COVID-19 Occurrence From 1 Day After Month 0 Dose to Month 6 Dose in FAS Cohort, Comparing Baseline SARS-CoV-2 Negative vs Positive, Regardless of HI",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary endpoints were the first occurrence of COVID-19 or severe COVID-19 with onset at least 1 day after the enrolment vaccination until the month 6 visit among PLWH (Table S2)."
+    ]
+  },
+  {
+    "nct_id": "NCT05202262",
+    "pmid": "42741605",
+    "pmcid": "PMC13573227",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1183/23120541.01817-2025",
+    "article_title": "Budesonide/formoterol fumarate dihydrate &lt;i&gt;versus&lt;/i&gt; budesonide with a novel suspension technology for uncontrolled asthma: phase 3 VATHOS study.",
+    "ctgov_study_first_post": "2022-01-21",
+    "ctgov_primary_completion": "2025-02-26",
+    "ctgov_last_update_post": "2026-01-28",
+    "ctgov_sponsor": "AstraZeneca",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B2_SECONDARY_MATCHES_BETTER"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Change From Baseline in Forced Expiratory Volume in 1 Second (FEV1) Area Under the Curve 0 to 3 Hours (AUC0-3) at Week 24"
+    ],
+    "ctgov_primary_timeframes": [
+      "At Week 24"
+    ],
+    "best_secondary_match": "Change From Baseline in Morning Pre-dose Trough FEV1 at Week 24",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "Primary end-points were change from baseline in FEV 1 area under the curve from 0 to 3 h (AUC 0\u20133) at week 24 for the US regional approach and change from baseline in morning pre-dose (trough) FEV 1 over 24 weeks in the Europe/RoW regional approach or over 12\u201324 weeks for the Japan regional approach."
+    ]
+  },
+  {
+    "nct_id": "NCT05217680",
+    "pmid": "40750915",
+    "pmcid": "PMC12315349",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1186/s40942-025-00719-9",
+    "article_title": "One-year results of visual response following intravitreal novel anti-VEGF injection for diabetic macular edema in a Latino population.",
+    "ctgov_study_first_post": "2022-02-01",
+    "ctgov_primary_completion": "2025-08-18",
+    "ctgov_last_update_post": "2026-10-14",
+    "ctgov_sponsor": "Laboratorios Sophia S.A de C.V.",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Best Corrected Visual Acuity"
+    ],
+    "ctgov_primary_timeframes": [
+      "Day 30\u00b13 (Visit 2), Day 60\u00b13 (Visit 3), Day 90\u00b13 (Visit 4), Day 120\u00b13 (Visit 5), Day 150\u00b13 (Visit 6), Day 180\u00b13 (Visit 7), Day 210\u00b13 (Visit 8), Day 240\u00b13 (Visit 9), Day 270\u00b13 (Visit 10), Day 300\u00b13 (Visit 11), Day 330\u00b13 (Visit 12), Day 360\u00b13 (Final Visit)"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "Based on these factors, the primary outcomes assessed at 48 weeks included the mean change from baseline in BCVA and from baseline in CMT over time."
+    ]
+  },
+  {
+    "nct_id": "NCT05263388",
+    "pmid": "40633120",
+    "pmcid": "PMC12408897",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1093/humrep/deaf119",
+    "article_title": "Ovarian stimulation with follitropin delta for in vitro fertilization: a multicentre, randomized, assessor-blind comparison with follitropin alfa using conventional dosing regimens (ADAPT-1 trial).",
+    "ctgov_study_first_post": "2022-03-02",
+    "ctgov_primary_completion": "2024-04-16",
+    "ctgov_last_update_post": "2025-04-02",
+    "ctgov_sponsor": "Ferring Pharmaceuticals",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Number of Oocytes Retrieved"
+    ],
+    "ctgov_primary_timeframes": [
+      "On day of oocyte retrieval (Up to 22 days after start of stimulation)"
+    ],
+    "best_secondary_match": "Serum Concentrations of Estradiol at End-of-stimulation",
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "On day of oocyte retrieval (Up to 22 days after start of stimulation)",
+      "ctgov_tfs": [
+        [
+          22,
+          "day",
+          22
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          1,
+          "day",
+          1
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "The primary endpoint was the number of oocytes retrieved; mean difference between treatment groups was estimated using a negative binomial regression model (treatment and serum AMH level as factors).",
+      "The primary endpoint was the number of oocytes retrieved, and secondary endpoints included ovarian response (follicular development, endocrine profile, and oocyte quality).",
+      "The primary endpoint, number of oocytes retrieved, was compared between follitropin delta and follitropin alfa using a negative binomial regression model with treatment and serum AMH level at stimulation Day 1 (AMH <15 pmol/l, AMH \u226515 pmol/l, or missing) as factors.",
+      "Secondary ovarian response endpoints were compared between treatments using the same negative binomial regression model as for the primary endpoint.",
+      "Number of oocytes retrieved (primary endpoint; full analysis set)."
+    ]
+  },
+  {
+    "nct_id": "NCT05330975",
+    "pmid": "40988124",
+    "pmcid": "PMC13131948",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1093/cid/ciaf515",
+    "article_title": "Safety, Tolerability, and Immunogenicity of Revaccination With mRNA-1345, an mRNA Vaccine Against Respiratory Syncytial Virus, Administered 12 Months Following a Primary Dose in Adults Aged \u226550 Years.",
+    "ctgov_study_first_post": "2022-04-15",
+    "ctgov_primary_completion": "2024-11-08",
+    "ctgov_last_update_post": "2025-12-30",
+    "ctgov_sponsor": "ModernaTX, Inc.",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 20,
+    "ctgov_primary_measures": [
+      "Part A: Number of Participants With Solicited Local and Systemic Adverse Reactions (ARs) Within 7 Days After Day 1 Injection",
+      "Part A: Number of Participants With Unsolicited Adverse Events (AEs) After Day 1 Injection",
+      "Part A: Number of Participants With Medically Attended AEs (MAAEs), SAEs, Adverse Events of Special Interest (AESIs), and AEs Leading to Withdrawal",
+      "Part A: Geometric Mean Titer (GMT) of Serum Respiratory Syncytial Virus Subtype A (RSV-A) Neutralizing Antibodies (NAbs) at Day 29",
+      "Part A: Percentage of Participants With Seroresponse in RSV-A NAbs at Day 29",
+      "Part A: GMT of Serum Anti-hemagglutination (HA) Ab Level, as Measured by Hemagglutination Inhibition (HAI) Assay for Influenza at Day 29",
+      "Part B: Number of Participants With Solicited Local and Systemic ARs Within 7 Days After Day 1 Injection",
+      "Part B: Number of Participants With Solicited Local and Systemic ARs Within 7 Days After Day 29 Injection",
+      "Part B: Number of Participants With Unsolicited AEs After Day 1 Injection",
+      "Part B: Number of Participants With Unsolicited AEs After Day 29 Injection",
+      "Part B: Number of Participants With MAAEs, SAEs, AESIs, and AEs Leading to Withdrawal",
+      "Part B: GMT of Serum RSV-A at Day 29",
+      "Part B: Percentage of Participants With Seroresponse for RSV-A Neutralizing Abs From Baseline to Day 29",
+      "Part B: Geometric Mean Concentration (GMC) of Serum Ab Level, as Measured by Neutralization Assay for SARS-Cov-2 at Day 29",
+      "Part B: Percentage of Participants With Seroresponse for SARS-Cov-2 NAbs From Baseline to Day 29",
+      "Part C: Number of Participants With Solicited Local and Systemic Within 7 Days After Revaccination Day 1",
+      "Part C: Number of Participants With Unsolicited AEs Within 28 Days After Revaccination Day 1",
+      "Part C: Number of Participants With MAAEs",
+      "Part C: Number of Participants With SAEs, AESIs, and AEs Leading to Withdrawal",
+      "Part C: GMT of Serum RSV-A and RSV-B NAbs mRNA-1345 Revaccination Day 29 Compared to Primary Vaccination Day 29"
+    ],
+    "ctgov_primary_timeframes": [
+      "Within 7 days after Day 1 injection",
+      "Day 1 through Day 28 (28 days after Day 1 injection)",
+      "Day 1 through Day 181 (end of Study Part A)",
+      "Day 29",
+      "Day 29",
+      "Day 29",
+      "Within 7 days after Day 1 injection",
+      "Within 7 days after Day 29 injection",
+      "Day 1 through Day 28 (28 days after Day 1 injection)",
+      "Day 29 through Day 57 (28 days after Day 29 injection)",
+      "Day 1 through Day 211",
+      "Day 29",
+      "Baseline to Day 29",
+      "Day 29",
+      "Baseline to Day 29",
+      "Within 7 days after Day 1 revaccination",
+      "Revaccination Day 1 through Day 28 (28 days after revaccination Day 1)",
+      "Revaccination Day 1 through Day 181",
+      "Revaccination Day 1 through Day 361",
+      "Primary Vaccination Day 29 to Revaccination Day 29"
+    ],
+    "best_secondary_match": "Part C: GMT of Serum RSV-A and RSV-B NAbs at Revaccination Day 361",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The coprimary endpoints for RSV-A and RSV-B were based on the comparison of GMT at revaccination Day 29 and primary vaccination Day 29.",
+      "Noninferiority of the immune response to RSV-A and RSV-B antigens after revaccination compared to after primary vaccination was demonstrated for both coprimary endpoints, as the LB of the 2-sided 95% CI of the GMR exceeded 0.667."
+    ]
+  },
+  {
+    "nct_id": "NCT05375461",
+    "pmid": "41413016",
+    "pmcid": "PMC12714862",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1038/s41392-025-02475-6",
+    "article_title": "Novel CDK2/4/6 inhibitor culmerciclib (TQB3616) plus fulvestrant in previously treated, HR-positive, HER2-negative advanced breast cancer: a randomized, double-blind, phase 3 trial.",
+    "ctgov_study_first_post": "2022-05-16",
+    "ctgov_primary_completion": "2024-01-16",
+    "ctgov_last_update_post": "2026-04-08",
+    "ctgov_sponsor": "Chia Tai Tianqing Pharmaceutical Group Co., Ltd.",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Progression-free survival (PFS)"
+    ],
+    "ctgov_primary_timeframes": [
+      "Baseline up to 24 months"
+    ],
+    "best_secondary_match": "Progression-free survival (PFS) by Independent Review Committee",
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "Baseline up to 24 months",
+      "ctgov_tfs": [
+        [
+          24,
+          "month",
+          720
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          5,
+          "month",
+          150
+        ],
+        [
+          6,
+          "month",
+          180
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "At this prespecified interim analysis, culmerciclib plus fulvestrant extended the median investigator-assessed progression-free survival (PFS) significantly, the primary endpoint, as compared with placebo plus fulvestrant (16.6 months, 95% CI 13.8 to not evaluable versus 7.5 months, 95% CI 5.3 to 11.0; hazard ratio 0.36, 95% CI 0.26\u20130.51; stratified log rank test P < 0.001).",
+      "In conclusion, this randomized clinical trial met its primary outcome.",
+      "These results confirm the study\u2019s successful achievement of its primary endpoint.",
+      "The primary endpoint was investigator-confirmed PFS, which was calculated from the date of randomization to disease progression or death of any cause, whichever occurred earlier.",
+      "The number of patients required for this trial was based on the primary end point of investigator-assessed PFS and was calculated with the use of a predefined stratified log-rank test."
+    ]
+  },
+  {
+    "nct_id": "NCT05440383",
+    "pmid": "42406777",
+    "pmcid": "PMC13550677",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1093/humrep/deag106",
+    "article_title": "Linzagolix versus leuprorelin in Japanese women with uterine leiomyomas: a phase 3, randomized, active-controlled, non-inferiority trial.",
+    "ctgov_study_first_post": "2022-06-30",
+    "ctgov_primary_completion": "2024-08-21",
+    "ctgov_last_update_post": "2025-03-14",
+    "ctgov_sponsor": "Kissei Pharmaceutical Co., Ltd.",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP",
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Proportion of subjects with a total PBAC score of less than 10 from Week 6 to 12 after beginning of study drug administration"
+    ],
+    "ctgov_primary_timeframes": [
+      "Up to 12 weeks"
+    ],
+    "best_secondary_match": "Proportion of subjects with a total PBAC score of less than 10 during 6 weeks before end of study drug administration",
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "Up to 12 weeks",
+      "ctgov_tfs": [
+        [
+          6,
+          "week",
+          42
+        ],
+        [
+          12,
+          "week",
+          84
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          24,
+          "week",
+          168
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "The primary endpoint was the proportion of patients with a total PBAC score <10 from Weeks 6 to 12 of the treatment period (non-inferiority margin, \u221215%).",
+      "WIDER IMPLICATIONS OF THE FINDINGS This phase 3 study met its primary endpoint, and demonstrated the 24-week efficacy, safety, and pharmacodynamic effects of linzagolix in Japanese women with symptomatic uterine leiomyomas.",
+      "The primary endpoint was the proportion of patients with a total PBAC score <10 from Weeks 6 to 12 of the treatment period.",
+      "A sample size of 264 patients (n = 132 per treatment group) was estimated to provide 90% power to demonstrate the non-inferiority of linzagolix versus leuprorelin for the primary endpoint.",
+      "To test the robustness of the results for the primary efficacy endpoint, supplementary analyses were performed in the per-protocol set, defined as all patients in the full analysis set who met the study eligibility criteria; remained in the study at Week 12 of the treatment period; demonstrated \u226575% compliance to study treatment and had \u226575% of daily PBAC scores recorded up to Week 12 of the treatment period; and received no prohibited concomitant treatments before Week 12 of the treatment period."
+    ]
+  },
+  {
+    "nct_id": "NCT05470998",
+    "pmid": "40526198",
+    "pmcid": "PMC12378478",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1007/s40272-025-00701-w",
+    "article_title": "Clinical Study to Evaluate the Possible Efficacy and Safety of L-Arginine in Children with Sickle Cell Disease and Increased Tricuspid Regurgitant Jet Velocity: a Randomized Controlled Trial.",
+    "ctgov_study_first_post": "2022-07-22",
+    "ctgov_primary_completion": "2024-10-01",
+    "ctgov_last_update_post": "2026-01-22",
+    "ctgov_sponsor": "Tanta University",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "change in tricuspid regurgitant jet velocity (TRJV) detected by Color Doppler Echocardiography"
+    ],
+    "ctgov_primary_timeframes": [
+      "3 months"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary endpoint was the change in TRJV after 3 months of treatment in comparison with baseline."
+    ]
+  },
+  {
+    "nct_id": "NCT05566639",
+    "pmid": "40174609",
+    "pmcid": "PMC11970786",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1080/21645515.2025.2484088",
+    "article_title": "An mRNA-based seasonal influenza vaccine in adults: Results of two phase 3 randomized clinical trials and correlate of protection analysis of hemagglutination inhibition titers.",
+    "ctgov_study_first_post": "2022-10-04",
+    "ctgov_primary_completion": "2024-01-05",
+    "ctgov_last_update_post": "2025-01-16",
+    "ctgov_sponsor": "ModernaTX, Inc.",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 4,
+    "ctgov_primary_measures": [
+      "Number of Participants With Solicited Local and Systemic Reactogenicity Adverse Reactions (ARs)",
+      "Number of Participants With Unsolicited Adverse Events (AEs)",
+      "Number of Participants With Serious Adverse Events (SAEs), AEs of Special Interest (AESIs), Medically Attended AEs (MAAEs), and AEs Leading to Discontinuation",
+      "Number of Participants With First Episode of RT-PCR-Confirmed Protocol-Defined Influenza-Like Illness (ILI) Caused by Any Seasonal Influenza A or B Virus Strains Regardless of Antigenic Match to Strains Selected for the Seasonal Vaccine"
+    ],
+    "ctgov_primary_timeframes": [
+      "7 days post-vaccination",
+      "Up to 28 days post-vaccination",
+      "Day 1 through Day 361 (Month 12)",
+      "14 days post-vaccination through Day 181 (Month 6)"
+    ],
+    "best_secondary_match": "Percentage of Participants Reaching Seroconversion at Day 29, as Measured by HAI Assay for Vaccine-matched Influenza A and B Strains",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "To assess the primary efficacy endpoint in P302, a Cox proportional hazards regression model was used to estimate the hazard ratio (HR), with vaccine group as a fixed effect and baseline stratification factors as strata variables; rVE was estimated using 100% \u00d7 (1 \u2212 HR) along with the two-sided 95% CI and one-sided p -value for testing H 0 1: rVE \u2264\u221210%."
+    ]
+  },
+  {
+    "nct_id": "NCT05576818",
+    "pmid": "40434674",
+    "pmcid": "PMC12354120",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1007/s10787-025-01752-8",
+    "article_title": "Randomized controlled trial evaluating synbiotic supplementation as an adjuvant therapy in the treatment of Parkinson's disease.",
+    "ctgov_study_first_post": "2022-10-13",
+    "ctgov_primary_completion": "2024-11-15",
+    "ctgov_last_update_post": "2026-12-15",
+    "ctgov_sponsor": "Tanta University",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "The change in MDS-Unified Parkinson's Disease Rating Scale."
+    ],
+    "ctgov_primary_timeframes": [
+      "3 months"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary outcome in our study was the improvement from baseline scores of each part individually."
+    ]
+  },
+  {
+    "nct_id": "NCT05583526",
+    "pmid": "42171987",
+    "pmcid": "PMC13280265",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1007/s13555-026-01724-y",
+    "article_title": "Description of the Tranquillo Phase 3 Clinical Trial Designs/Study Protocols to Assess Ritlecitinib in Adults and Adolescents with Nonsegmental Vitiligo.",
+    "ctgov_study_first_post": "2022-10-17",
+    "ctgov_primary_completion": "2026-02-05",
+    "ctgov_last_update_post": "2026-02-27",
+    "ctgov_sponsor": "Pfizer",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP",
+      "B2_SECONDARY_MATCHES_BETTER"
+    ],
+    "ctgov_primary_count": 3,
+    "ctgov_primary_measures": [
+      "US only Co-Primary Endpoints: Response based on Facial Vitiligo Area Scoring Index 75 (F-VASI75) at Week 52 and T-VASI50 at Week 52",
+      "Global (Other than US): Response based on Facial Vitiligo Area Scoring Index 75 (F-VASI75) at Week 52",
+      "Incidence of Treatment Emergent Adverse Events (TEAEs), Serious Adverse Events (SAEs), Adverse Events (AEs), leading to discontinuation, and clinically significant laboratory abnormalities"
+    ],
+    "ctgov_primary_timeframes": [
+      "Week 52",
+      "Week 52",
+      "Baseline through Week 52"
+    ],
+    "best_secondary_match": "Global (Other than US): Percentage change from baseline (% CFB) in F-VASI at 24, 36, and 52 weeks",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "Planned Outcomes Tranquillo\u2019s primary efficacy endpoint is the proportion of participants achieving \u2265 75% improvement in F-VASI from baseline (F-VASI75) at Week 52; T-VASI50 at Week 52 is a coprimary efficacy endpoint in the US and a key secondary endpoint globally (other than US).",
+      "Tranquillo LTE\u2019s primary endpoint is safety.",
+      "Tranquillo 2\u2019s primary efficacy endpoint is F-VASI75 at Week 52; T-VASI50 at Week 52 is a coprimary efficacy endpoint in the US and a key secondary endpoint globally (other than US).",
+      "In the US, F-VASI75 and T-VASI50 at Week 52 are co-primary endpoints, while F-VASI75 at Week 52 is the primary endpoint and T-VASI50 at Week 52 is a key secondary endpoint for Global (other than US) study sites.",
+      "In the US, the coprimary efficacy endpoints are the comparison of the proportions of participants achieving F-VASI75 at Week 52 and the proportion of participants achieving T-VASI50 at Week 52 among those receiving ritlecitinib 50 mg QD and those receiving placebo (Table 3)."
+    ]
+  },
+  {
+    "nct_id": "NCT05625932",
+    "pmid": "41249955",
+    "pmcid": "PMC12621363",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1186/s12885-025-14620-z",
+    "article_title": "Tinzaparin for the prevention of thromboembolic events in ambulatory patients with metastatic colorectal cancer receiving first line treatment: a randomised, clinical trial design.",
+    "ctgov_study_first_post": "2022-11-23",
+    "ctgov_primary_completion": "2025-06-04",
+    "ctgov_last_update_post": "2025-08-22",
+    "ctgov_sponsor": "Galician Research Group on Digestive Tumors",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Incidence of any VTE"
+    ],
+    "ctgov_primary_timeframes": [
+      "Throughout the study period, approximately 6 months per patient"
+    ],
+    "best_secondary_match": "Incidence of incidentally diagnosed PE or proximal DVT",
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "Throughout the study period, approximately 6 months per patient",
+      "ctgov_tfs": [
+        [
+          6,
+          "month",
+          180
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          4,
+          "month",
+          120
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "The primary efficacy endpoints will include the cumulative incidence of any venous thromboembolism (VTE) event (symptomatic or incidental) including symptomatic central venous catheter VTE.",
+      "The primary efficacy endpoints will be the cumulative incidence of any VTE event (symptomatic pulmonary thromboembolism, symptomatic lower-limb deep vein thromboembolism [DVT], symptomatic upper extremity DVT, incidentally diagnosed pulmonary embolism [PE] including subsegmental PE or proximal DVT, symptomatic central venous catheter [CVC] thromboembolism, incidentally or symptomatic visceral vein thrombosis and VTE-related deaths), during a period of 4 months.",
+      "We will perform a time to event analysis of the primary efficacy outcome occurring while the patient is taken tinzaparin or no prophylaxis."
+    ]
+  },
+  {
+    "nct_id": "NCT05680155",
+    "pmid": "41501026",
+    "pmcid": "PMC12881390",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1038/s41467-025-68165-7",
+    "article_title": "Efficacy and safety of cAMP signalling-biased GLP-1 analogue ecnoglutide monotherapy versus placebo in patients with type 2 diabetes (EECOH-1): a multi-centre, randomised, double-blind, placebo-controlled, phase 3 trial.",
+    "ctgov_study_first_post": "2023-01-11",
+    "ctgov_primary_completion": "2024-06-12",
+    "ctgov_last_update_post": "2025-09-10",
+    "ctgov_sponsor": "Hangzhou Sciwind Biosciences Co., Ltd.",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B2_SECONDARY_MATCHES_BETTER"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Change from baseline in HbA1c"
+    ],
+    "ctgov_primary_timeframes": [
+      "Baseline, Week 24"
+    ],
+    "best_secondary_match": "Change from baseline in fasting plasma glucose (FPG)",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary endpoint was change in glycated haemoglobin (HbA 1c) from baseline at week 24.",
+      "The primary endpoint was met, and both doses of ecnoglutide significantly reduced HbA 1c more than placebo for both primary and secondary efficacy estimands.",
+      "Table 2 Efficacy measures at week 24 (full analysis set) Ecnoglutide 1.2 mg (N = 71) Ecnoglutide 0.6 mg (N = 69) Placebo (N = 71) LSM change from baseline (95% CI) ETD vs placebo (95% CI) p value LSM change from baseline (95% CI) ETD vs placebo (95% CI) p value LSM change from baseline (95% CI) HbA 1c (%) \u22122.43 (\u22122.65 to \u22122.20) \u22121.56 (\u22121.87 to \u22121.24) <0.0001 \u22121.96 (\u22122.18 to \u22121.73) \u22121.09 (\u22121.40 to \u22120.77) 0.0003 \u22120.87 (\u22121.09 to \u22120.65) HbA 1c (mmol/mol) \u221250.0 (\u221252.44 to \u221247.59) \u221217.01 (\u221220.43 to \u221213.57) <0.0001 \u221244.89 (\u221247.34 to \u221242.43) \u221211.88 (\u221215.32 to \u22128.44) 0.0003 \u221233.01 (\u221235.42 to \u221230.59) Fasting plasma glucose (mmol/L) \u22123.32 (\u22123.68 to \u22122.97) \u22122.11 (\u22122.61 to \u22121.62) <0.0001 \u22122.89 (\u22123.24 to \u22122.53) \u22121.68 (\u22122.17 to \u22121.18) <0.0001 \u22121.21 (\u22121.56 to \u22120.86) 2h-postprandial plasma glucose (mmol/L) \u22127.42 (\u22128.17 to \u22126.67) \u22125.61 (\u22126.66 to \u22124.56) <0.0001 \u22125.95 (\u22126.69 to \u22125.21) \u22124.14 (\u22125.18 to \u22123.10) <0.0001 \u22121.81 (\u22122.54 to \u22121.08) 7-Point SMBG (mmol/L) Mean Glucose \u22123.99 (\u22124.43 to \u22123.54) \u22122.81 (\u22123.45 to \u22122.17) <0.0001 \u22123.36 (\u22123.81 to \u22122.91) \u22122.18 (\u22122.82 to \u22121.55) <0.0001 \u22121.18 (\u22121.63 to \u22120.72) Postprandial glucose excursion \u22121.58 (\u22121.91 to \u22121.24) \u22121.03 (\u22121.50 to \u22120.55) <0.0001 \u22121.38 (\u22121.72 to \u22121.04) \u22120.83 (\u22121.31 to \u22120.35) 0.0008 \u22120.55 (\u22120.89 to \u22120.21) Bodyweight (kg) \u22123.21 (\u22123.84 to \u22122.58) \u22121.76 (\u22122.65 to \u22120.87) 0.0001 \u22123.04 (\u22123.68 to \u22122.40) \u22121.59 (\u22122.48 to \u22120.69) 0.0005 \u22121.45 (\u22122.08 to \u22120.82) Bodyweight (%) \u22124.74 (\u22125.65 to \u22123.82) \u22122.72 (\u22124.01 to \u22121.43) <0.0001 \u22124.51 (\u22125.43 to \u22123.58) \u22122.49 (\u22123.79 to \u22121.20) 0.0002 \u22122.02 (\u22122.92 to \u22121.11) Waist circumference (cm) \u22123.35 (\u22124.13 to \u22122.57) \u22122.15 (\u22123.25 to \u22121.06) 0.0001 \u22122.75 (\u22123.54 to \u22121.97) \u22121.56 (\u22122.66 to \u22120.46) 0.0058 \u22121.19 (\u22121.97 to \u22120.42) Hip circumference (cm) \u22122.96 (\u22123.55 to \u22122.37) \u22121.34 (\u22122.17 to \u22120.50) 0.0018 \u22122.49 (\u22123.09 to \u22121.89) \u22120.87 (\u22121.71 to \u22120.03) 0.0425 \u22121.62 (\u22122.21 to \u22121.03) Notes: P- values for the primary endpoint were obtained by two-sided t -tests based on MMRM, with multiplicity adjusted, and P -values for the secondary endpoints here were obtained by two-sided t -tests based on MMRM, without multiplicity adjusted.",
+      "Efficacy measures at week 24 (full analysis set)\nNotes: P- values for the primary endpoint were obtained by two-sided t -tests based on MMRM, with multiplicity adjusted, and P -values for the secondary endpoints here were obtained by two-sided t -tests based on MMRM, without multiplicity adjusted.",
+      "Prespecified sensitivity analyses all supported the conclusions of the primary analysis for the primary efficacy endpoint, showing similar and significant ETDs with both 0.6 and 1.2 mg ecnoglutide versus placebo (Supplementary Fig. 3)."
+    ]
+  },
+  {
+    "nct_id": "NCT05753670",
+    "pmid": "40220053",
+    "pmcid": "PMC12182465",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1007/s00192-025-06120-2",
+    "article_title": "Effect of Preoperative Tamsulosin on Postoperative Urinary Retention Prevention After Sling Placement: A Randomized Controlled Trial.",
+    "ctgov_study_first_post": "2023-03-03",
+    "ctgov_primary_completion": "2024-05-02",
+    "ctgov_last_update_post": "2025-10-28",
+    "ctgov_sponsor": "Endeavor Health",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Number of Participants With Postoperative Urinary Retention"
+    ],
+    "ctgov_primary_timeframes": [
+      "Immediate postoperative evaluation (1 day)"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "Regarding the primary outcome, there was no difference in diagnosis of POUR between tamsulosin and placebo groups (17.7% vs 19.8%, p = 0.7420; Table 4)."
+    ]
+  },
+  {
+    "nct_id": "NCT05755906",
+    "pmid": "42741620",
+    "pmcid": "PMC13573226",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1183/23120541.01818-2025",
+    "article_title": "Budesonide/formoterol fumarate dihydrate &lt;i&gt;versus&lt;/i&gt; budesonide with a novel suspension technology for uncontrolled asthma: phase 3 LITHOS study.",
+    "ctgov_study_first_post": "2023-03-06",
+    "ctgov_primary_completion": "2024-11-19",
+    "ctgov_last_update_post": "2026-01-28",
+    "ctgov_sponsor": "AstraZeneca",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP",
+      "B2_SECONDARY_MATCHES_BETTER"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Change From Baseline in Forced Expiratory Volume in 1 Second (FEV1) Area Under the Curve 0 to 3 Hours (AUC0-3) at Week 12"
+    ],
+    "ctgov_primary_timeframes": [
+      "At Week 12"
+    ],
+    "best_secondary_match": "Change From Baseline in Morning Pre-dose Trough FEV1 at Week 12",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "At week 12, BFF A 160 demonstrated statistically significantly greater change from baseline in FEV 1 AUC 0\u20133 compared with BD 160 (primary end-point; least squares mean (LSM) difference 200 mL, 95% CI 134\u2013267 mL; p<0.0001; figure 3a; table 2) and in morning pre-dose trough FEV 1 (key secondary end-point; LSM difference 82 mL, 95% CI 20\u2013144 mL; p<0.0096; figure 3b; table 2).",
+      "These findings were further supported in pre-defined subgroup analyses of the primary end-points, which showed consistent effects favouring BFF A 160 across subgroups, including participants with inadequate asthma control despite prior dual ICS/LABA treatment.",
+      "Because post-dose FEV 1 AUC 0\u20133 (the primary end-point in the USA analysis approach) and pre-dose trough FEV 1 (the primary end-point in the EU/ROW approach) may reflect short-term bronchodilator and pharmacodynamic responses rather than indicating long-term disease control, additional outcomes were measured."
+    ]
+  },
+  {
+    "nct_id": "NCT05767346",
+    "pmid": "42307914",
+    "pmcid": "PMC13276672",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1001/jamacardio.2026.1730",
+    "article_title": "Exercise Performance With Aficamten vs Metoprolol in Obstructive Hypertrophic Cardiomyopathy: The MAPLE-HCM Randomized Clinical Trial.",
+    "ctgov_study_first_post": "2023-03-14",
+    "ctgov_primary_completion": "2025-02-28",
+    "ctgov_last_update_post": "2026-06-09",
+    "ctgov_sponsor": "Cytokinetics",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Change in Peak Oxygen Uptake (pVO2) by Cardiopulmonary Exercise Testing (CPET)"
+    ],
+    "ctgov_primary_timeframes": [
+      "Baseline to Week 24"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The sample size calculation for MAPLE-HCM assumed a between-group difference in change from baseline in pVO 2 of 2 mL/kg/min with treatment with aficamten vs metoprolol, a common SD in pVO 2 of 3 mL/kg/min, and 10% missing data for the primary end point."
+    ]
+  },
+  {
+    "nct_id": "NCT05934526",
+    "pmid": "40788460",
+    "pmcid": "PMC12474731",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1007/s12325-025-03297-2",
+    "article_title": "Seralutinib for the Treatment of Pulmonary Arterial Hypertension in Adults: TORREY Open-Label Extension Study.",
+    "ctgov_study_first_post": "2023-07-07",
+    "ctgov_primary_completion": "2025-11-27",
+    "ctgov_last_update_post": "2026-12-22",
+    "ctgov_sponsor": "Gossamer Bio USA, Inc.",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Change in Distance Achieved on the 6MWT, \u03946MWD, From Baseline to Week 24"
+    ],
+    "ctgov_primary_timeframes": [
+      "Baseline to 24 weeks"
+    ],
+    "best_secondary_match": "Change in Pulmonary Arterial Hypertension-Symptoms and Impact Questionnaire (PAH-SYMPACT\u2122) From Baseline to Week 24",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "TORREY, a phase 2, double-blind, randomized, placebo-controlled study of seralutinib in pulmonary arterial hypertension (PAH), met its primary endpoint, demonstrating a significant reduction in pulmonary vascular resistance (PVR) over placebo after 24 weeks (NCT04456998; EudraCT 2019-002669-37).",
+      "The phase 2 TORREY study met its primary endpoint of significantly reducing pulmonary vascular resistance after 24 weeks of seralutinib treatment compared to placebo and was generally well tolerated It is important to evaluate the risk/benefit of inhaled seralutinib over time.",
+      "The phase 2, multicenter, randomized, double-blind, placebo-controlled TORREY trial met its primary endpoint by significantly decreasing PVR compared to placebo after 24 weeks, with concordance of benefit demonstrated across multiple prespecified subgroups [9]."
+    ]
+  },
+  {
+    "nct_id": "NCT05973006",
+    "pmid": "41117170",
+    "pmcid": "PMC12538530",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1002/jmv.70645",
+    "article_title": "Detection of Anti-SARS-CoV-2 Mucosal Immunoglobulin A in Clinical Saliva Samples After a Dose of Novavax COVID-19 Vaccine.",
+    "ctgov_study_first_post": "2023-08-02",
+    "ctgov_primary_completion": "2024-04-01",
+    "ctgov_last_update_post": "2025-07-15",
+    "ctgov_sponsor": "Novavax",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 5,
+    "ctgov_primary_measures": [
+      "Participants With Solicited Local and Systemic AEs for 7 Days Following Vaccination",
+      "Participants With Unsolicited AEs Through 28 Days After Vaccination",
+      "Participants With (MAAEs) Attributed to Study Vaccine, (AESIs) (PIMMCs), Myocarditis and/or Pericarditis, and Complications Specific to COVID-19), and Serious Adverse Events (SAEs)",
+      "Immunogenicity Index- Neutralizing Antibody (NAb) Expressed as Geometric Mean Titers (GMTs) to the Omicron XBB.1.5 Strain.",
+      "Immunogenicity Index- The Neutralizing Antibody (NAb) Expressed as Geometric Mean Fold Rise (GMFR) to the Omicron XBB.1.5 Strain."
+    ],
+    "ctgov_primary_timeframes": [
+      "Day 7",
+      "Day 28",
+      "Day 180",
+      "Day 0 and Day 28",
+      "Day 28"
+    ],
+    "best_secondary_match": "Serum IgG GMEUs Levels Are Measured to the Ancestral (Wuhan) Strain .",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "Despite the presence of anti\u2010spike IgA in serum and mucosal secretions, IgG remains a primary measure for assessing immunogenicity of COVID\u201019 vaccines and testing for SARS\u2010CoV\u20102 infection [8]."
+    ]
+  },
+  {
+    "nct_id": "NCT05988528",
+    "pmid": "40620467",
+    "pmcid": "PMC12226995",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.2147/dddt.s522755",
+    "article_title": "A Randomized Controlled Pilot Study Evaluating the Safety and Efficacy of Nifuroxazide in Patients with Ulcerative Colitis.",
+    "ctgov_study_first_post": "2023-08-14",
+    "ctgov_primary_completion": "2024-12-20",
+    "ctgov_last_update_post": "2026-10-13",
+    "ctgov_sponsor": "Mostafa Bahaa",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "The primary endpoint is the improvement in health-related quality of life"
+    ],
+    "ctgov_primary_timeframes": [
+      "6 months"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "Primary outcomes: Change in PMS.",
+      "The primary endpoint of the study was the change in the partial Mayo score (PMS) index, which assessed remission and clinical response in mild to moderate patients with UC."
+    ]
+  },
+  {
+    "nct_id": "NCT05988671",
+    "pmid": "40041104",
+    "pmcid": "PMC11876534",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1155/anrp/4976637",
+    "article_title": "Study the Effect of Intraperitoneal Dexamethasone, Dexmedetomidine, and Their Combination on PONV After Laparoscopic Cholecystectomy: A Randomized Triple-Blind Trial.",
+    "ctgov_study_first_post": "2023-08-14",
+    "ctgov_primary_completion": "2024-08-30",
+    "ctgov_last_update_post": "2025-06-18",
+    "ctgov_sponsor": "Al-Azhar University",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "The number of patients suffered from postoperative nausea and vomiting will be recorded in each group."
+    ],
+    "ctgov_primary_timeframes": [
+      "24 hours postoperative"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary outcome was the incidence of nausea during the first 24 h, postoperatively."
+    ]
+  },
+  {
+    "nct_id": "NCT06039449",
+    "pmid": "40410927",
+    "pmcid": "PMC12497959",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1093/cid/ciaf265",
+    "article_title": "Safety and Efficacy of Pemivibart, a Long-Acting Monoclonal Antibody, for Prevention of Symptomatic COVID-19: Interim Results From a Phase 3 Randomized Clinical Trial (CANOPY).",
+    "ctgov_study_first_post": "2023-09-15",
+    "ctgov_primary_completion": "2024-11-19",
+    "ctgov_last_update_post": "2024-12-09",
+    "ctgov_sponsor": "Invivyd, Inc.",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 3,
+    "ctgov_primary_measures": [
+      "Cohort A - Incidence of treatment emergent adverse events",
+      "Cohort A - Ratio of SARS-CoV-2 sVNA titer against a relevant variant following VYD222 administration at Day 28 compared to a prespecified SARS-CoV-2 sVNA titer threshold.",
+      "Cohort B - Incidence of treatment emergent adverse events"
+    ],
+    "ctgov_primary_timeframes": [
+      "Through Month 12",
+      "Day 28",
+      "Through Month 12"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "Safety was a primary end point for both cohorts."
+    ]
+  },
+  {
+    "nct_id": "NCT06060457",
+    "pmid": "42048601",
+    "pmcid": "PMC13128023",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1080/21645515.2026.2649335",
+    "article_title": "Coadministration of mRNA-1345 RSV vaccine with high-dose quadrivalent influenza vaccine in adults aged 65 and older: An observer-blinded, placebo-controlled, randomized, phase 3 trial.",
+    "ctgov_study_first_post": "2023-09-29",
+    "ctgov_primary_completion": "2024-06-07",
+    "ctgov_last_update_post": "2025-07-30",
+    "ctgov_sponsor": "ModernaTX, Inc.",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 7,
+    "ctgov_primary_measures": [
+      "Number of Participants With Solicited Local and Systemic Adverse Reactions (ARs) Within 7 Days After Day 1 Injection",
+      "Number of Participants With Solicited Local and Systemic ARs Within 7 Days After Day 22 Injection",
+      "Number of Participants With Unsolicited Adverse Events (AEs) Up to 21 Days After Day 1 Injection",
+      "Number of Participants With Unsolicited AEs Up to 21 Days After Day 22 Injection",
+      "Number of Participants With Medically Attended Adverse Events (MAAEs), Adverse Events of Special Interest (AESIs), Serious Adverse Events (SAEs), and AEs Leading to Discontinuation",
+      "Geometric Mean Titer (GMT) of Serum Respiratory Syncytial Virus Subtype A (RSV-A) and Respiratory Syncytial Virus Subtype B (RSV-B) Neutralizing Antibodies (nAbs)",
+      "GMT of Serum Anti-Hemagglutination (HA) Ab Level, as Measured by Hemagglutination Inhibition (HAI) Assay"
+    ],
+    "ctgov_primary_timeframes": [
+      "Within 7 days after Day 1 injection",
+      "Within 7 days after Day 22 injection",
+      "Up to 21 days after Day 1 injection",
+      "Up to 21 days after Day 22 injection",
+      "Day 1 through Day 202",
+      "Day 22 (for Arm 1) and Day 43 (for Arm 2)",
+      "Day 22"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "For each coprimary endpoint regarding GMT, the GMR was estimated using an ANCOVA model on the log-transformed titers (see Supplement for additional details).",
+      "The prespecified noninferiority success criteria for immune responses induced by coadministered versus sequentially administered mRNA-1345 and QIV-HD were met for four out of the six coprimary endpoints."
+    ]
+  },
+  {
+    "nct_id": "NCT06067230",
+    "pmid": "41711453",
+    "pmcid": "PMC13189680",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1093/cid/ciag108",
+    "article_title": "Respiratory Syncytial Virus Vaccination in Solid Organ Transplant Recipients: Interim Findings From a Phase 3 Trial of mRNA-1345.",
+    "ctgov_study_first_post": "2023-10-04",
+    "ctgov_primary_completion": "2026-07-24",
+    "ctgov_last_update_post": "2026-08-20",
+    "ctgov_sponsor": "ModernaTX, Inc.",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 6,
+    "ctgov_primary_measures": [
+      "Number of Participants with Solicited Local and Systemic Adverse Reactions (ARs)",
+      "Number of Participants with Unsolicited Adverse Events (AEs)",
+      "Number of Participants With Medically Attended AEs (MAAEs)",
+      "Number of Participants With Serious Adverse Events (SAEs), Adverse Events of Special Interest (AESIs), and AEs Leading to Discontinuation",
+      "Part A: Geometric Mean Titer (GMT) of Serum Respiratory Syncytial Virus Subtype A (RSV-A) and Respiratory Syncytial Virus Subtype B (RSV-B) Neutralizing Antibodies (Abs) at Day 29",
+      "Part B: GMT of Serum RSV-A and RSV-B Neutralizing Abs at Day 85"
+    ],
+    "ctgov_primary_timeframes": [
+      "Day 1 through Day 7 (7 days post injection) for Part A and Day 1 through Day 64 (7 days post second injection) for Part B",
+      "Day 1 through Day 28 (28 days post injection) for Part A and Day 1 through Day 84 (28 days post second injection) for Part B",
+      "Day 1 through Month 6 (for Part A) and Day 1 through Month 9 (for Part B)",
+      "Day 1 through End of Study (Day 730)",
+      "Day 29",
+      "Day 85"
+    ],
+    "best_secondary_match": "Part A: Seroresponse Rate (SRR) of RSV-A and RSV-B Neutralizing Abs on Day 29",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "Primary endpoints were tolerability, safety, and RSV-A/RSV-B neutralizing antibody (nAb) responses on Day 85; secondary endpoints included immunogenicity on Days 29 and 181."
+    ]
+  },
+  {
+    "nct_id": "NCT06140108",
+    "pmid": "41257673",
+    "pmcid": "PMC12628823",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1186/s12905-025-04091-6",
+    "article_title": "Comparative effects of empagliflozin and metformin on metabolic dysfunction in polycystic ovary syndrome, a double blinded randomized control feasibility trial.",
+    "ctgov_study_first_post": "2023-11-18",
+    "ctgov_primary_completion": "2024-05-30",
+    "ctgov_last_update_post": "2025-05-14",
+    "ctgov_sponsor": "SINA Health Education and Welfare Trust",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Irregular menstruations assessment"
+    ],
+    "ctgov_primary_timeframes": [
+      "Six months treatment with either empagliflozin 10mg or metformin 1000mg daily"
+    ],
+    "best_secondary_match": "Lipid profile measured through biochemical test",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary outcome was changes in metabolic parameters and weight after 24 weeks of treatment.",
+      "The primary endpoint was the change from baseline in weight and lipid profile at week 24.",
+      "Table 4 Mixed-effects repeated-measures model parameter estimates for BMI change Primary Outcome Model \u03b2 (95% CI) SE P Fixed Effects Treatment group Drug A Ref Drug B 0.15 (\u22122.18 to 2.50) 1.1 0.894 Time Preintervention Ref Postintervention \u22121.55 (\u22122.86 to \u22120.24) 0.6 0.022 Drug B \u00d7 Postintervention 0.15 (\u22122.11 to 1.8) 1.00 0.877 Age 0.43 (0.26 to 0.61) 0.08 <.001 PA Mild Ref Moderate \u22120.48 (\u22123.82 to 2.85) 1.70 0.777 Sedentary 2.11 (\u22120.34 to 4.56) 1.25 0.091 Random Effects Subject Variance 20.14 (13.63 to 29.77) 4.02 Residual Variance 7.81 (5.47 to 11.14) 1.42\nMixed-effects repeated-measures model parameter estimates for BMI change\nOut of 80 participants, only one from Drug B (Empagliflozin) show UTI adverse effects event whereas overall the safety of both the drugs was satisfactory."
+    ]
+  },
+  {
+    "nct_id": "NCT06155812",
+    "pmid": "42827265",
+    "pmcid": "PMC13633629",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1186/s13054-026-06323-z",
+    "article_title": "Early multimodal vasopressor strategy in septic shock: results of the TRICYCLE randomized controlled trial.",
+    "ctgov_study_first_post": "2023-12-04",
+    "ctgov_primary_completion": "2025-12-31",
+    "ctgov_last_update_post": "2026-03-31",
+    "ctgov_sponsor": "University Medical Centre Maribor",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Rate of change in renin levels"
+    ],
+    "ctgov_primary_timeframes": [
+      "72 hours"
+    ],
+    "best_secondary_match": "Compare \u0394 Sequential Organ Failure Assessment (SOFA) score",
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "72 hours",
+      "ctgov_tfs": [
+        [
+          72,
+          "hour",
+          3.0
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          28,
+          "day",
+          28
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "The primary outcome was change in plasma renin concentrations.",
+      "The primary endpoint was the change in plasma renin concentrations within 72 h after inclusion.",
+      "Data were missing for 6 patients in the Tricycle group and 6 patients in the Control group\nAbbreviations: SD standard deviation, IQR interquartile range, BMI body mass index, DVT deep vein thrombosis, PE pulmonary embolism, eGFR estimated glomerular filtration rate, NEE norepinephrine equivalence, RBW real body weight, ACEi angiotensin-converting enzyme inhibitors, ARBs angiotensin II receptor blockers\nTable 2 Prespecified primary, secondary and exploratory outcomes and additional non-prespecified analyses Outcome Tricycle group N = 38 Control group N = 41 P Prespecified primary outcome Renin*, % change per hour (95% CI) \u22122.61 (\u2212 3.09, \u2212 2.11) \u22121.67 (\u2212 2.14, \u2212 1.18) 0.015 Prespecified secondary outcomes Lactate*, % change per hour (95% CI) \u22121.53 (\u2212 1.76, \u2212 1.29) \u22121.01 (\u2212 1.24, \u2212 0.79) 0.006 \u0394SOFA, change from baseline, median (IQR) \u22123 (\u2212 5.3, \u2212 0.75) 0 (\u2212 3.5, 2) 0.018 Prespecified exploratory outcomes RRT \u00b6 during ICU stay, n (%; 95% CI) 8 (21.6%; 11, 37) 11 (27.5%; 16, 43) 0.605 ICU mortality, n (%; 95% CI) 10 (26.3%; 15, 42) 17 (41.5%; 28, 56) 0.235 28-day mortality, n (%; 95% CI) 14 (36.8%; 23, 53) 19 (46.3%; 32, 61) 0.494 Additional non-prespecified analyses NEE dose* (0\u201372 h), % change per hour (95% CI) \u22125.41 (\u2212 5.81, \u2212 4.99) \u22125.19 (\u2212 5.59, \u2212 4.80) 0.47 NEE dose* (0\u201324 h), % change per hour (95% CI) \u22126.87 (\u2212 7.93, \u2212 5.80) \u22123.03 (\u2212 4.08, \u2212 1.97) < 0.0004 eGFR (0\u201372 h), change from baseline, mean (95% CI), mL/min/1.73m 2 19.2 (9.9, 28.4) 8.2 (\u2212 3.5, 19.8) 0.140 * Data availability at scheduled time points is presented in Supplementary Appendix Tables S8 - 10 \u00b6 N = 77; 1 patient in the Tricycle group and 1 in the Control group had preexisting CKD on RRT and were not included in analysis Abbreviations: CI confidence interval, NEE norepinephrine equivalence, eGFR estimated glomerular filtration rate, RRT renal replacement therapy, SOFA sequential organ failure assessment, IQR interquartile range, ICU intensive care unit\nPrespecified primary, secondary and exploratory outcomes and additional non-prespecified analyses\n* Data availability at scheduled time points is presented in Supplementary Appendix Tables S8 - 10\n\u00b6 N = 77; 1 patient in the Tricycle group and 1 in the Control group had preexisting CKD on RRT and were not included in analysis\nAbbreviations: CI confidence interval, NEE norepinephrine equivalence, eGFR estimated glomerular filtration rate, RRT renal replacement therapy, SOFA sequential organ failure assessment, IQR interquartile range, ICU intensive care unit\nRenin significantly declined over time in both groups with the observed decline being 2.61% per hour in the intervention group (95% CI 2.11% to 3.09%) and 1.67% per hour in the control group (95% CI 1.18% to 2.14%), p = 0.015, (Table 2; Fig. 3), corresponding to a computed reduction of 46.9% in the intervention group and 33.2% in the control group over 24 h.",
+      "Second, this trial was not powered for non-primary outcomes and analyses of these outcomes should be considered exploratory and hypothesis-generating.",
+      "Third, the primary endpoint was plasma renin concentration, which is a surrogate biomarker of RAAS activity, rather than a patient-centered clinical outcome."
+    ]
+  },
+  {
+    "nct_id": "NCT06168409",
+    "pmid": "40913594",
+    "pmcid": "PMC12889919",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1681/asn.0000000849",
+    "article_title": "Efficacy and Safety of Baxdrostat in Participants with CKD and Uncontrolled Hypertension: A Randomized, Double-Blind, Placebo-Controlled Trial.",
+    "ctgov_study_first_post": "2023-12-13",
+    "ctgov_primary_completion": "2025-08-17",
+    "ctgov_last_update_post": "2026-08-06",
+    "ctgov_sponsor": "AstraZeneca",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B3_TIMEFRAME_MISMATCH"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Least Square Mean Difference for Change From Baseline in Ambulatory 24-hour Average SBP at Week 12: Treatment Policy Strategy"
+    ],
+    "ctgov_primary_timeframes": [
+      "Baseline to week 12"
+    ],
+    "best_secondary_match": "Change From Baseline in Seated SBP (mmHg) at Week 12",
+    "timeframe_mismatch": {
+      "ctgov_timeframe_raw": "Baseline to week 12",
+      "ctgov_tfs": [
+        [
+          12,
+          "week",
+          84
+        ],
+        [
+          24,
+          "hour",
+          1.0
+        ]
+      ],
+      "pmc_tfs": [
+        [
+          26,
+          "week",
+          182
+        ]
+      ]
+    },
+    "pmc_primary_sentences": [
+      "The primary end point was the change in mean seated office systolic BP from baseline to week 26 in participants receiving baxdrostat (pooled treatment) compared with placebo.",
+      "We calculated the sample size for the study, assuming an early withdrawal rate of 8%, to include approximately 174 participants, sufficient for 90% power for the primary end point assuming a treatment difference of 6 (SD 11) mm Hg between the pooled baxdrostat and placebo groups using a two-sided significance level of 0.05.",
+      "Efficacy analyses for the primary end point, change in systolic BP, were performed in the modified intent-to-treat (mITT) population, defined as all participants in the randomized treatment assignment (intent-to-treat population) who received at least one dose of any study drug.",
+      "LS mean (95% CI) change from baseline to week 26 in seated office systolic BP over time (line plots) in the (A) pooled baxdrostat treatment group (primary outcome), (B) baxdrostat low-dose and high-dose groups (secondary outcome), and (C) compared with placebo (bar graphs; primary and secondary outcomes).",
+      "Vicadrostat has been evaluated for the treatment of patients with CKD in a phase 2 trial. 26 The percentage change in UACR from baseline to week 14 (primary end point) was \u221239% with vicadrostat 10 mg monotherapy and \u221246% with vicadrostat when given on top of empaglifozin (post\u2013second randomization), versus \u22123% and \u221211% with placebo, respectively. 26 Finerenone, a nonsteroidal MRA, has shown placebo-corrected UACR reductions up to 38% 18, 37 and additive reductions in UACR when combined with the SGLT2 inhibitor empagliflozin. 38 Eplerenone has shown mean UACR reductions from baseline up to 33%. 39\nIn this study, placebo-corrected reductions in UACR of 55% were observed with baxdrostat monotherapy."
+    ]
+  },
+  {
+    "nct_id": "NCT06173206",
+    "pmid": "39327613",
+    "pmcid": "PMC11425934",
+    "pub_year": 2024,
+    "journal": "",
+    "doi": "10.1186/s12879-024-09868-y",
+    "article_title": "Parasite clearance and protection from Plasmodium falciparum infection (PCPI): a three-arm, parallel, double-blinded, placebo-controlled, randomised trial of presumptive sulfadoxine-pyrimethamine versus sulfadoxine-pyrimethamine plus amodiaquine versus artesunate monotherapy among asymptomatic children 3-5 years of age in Cameroon.",
+    "ctgov_study_first_post": "2023-12-15",
+    "ctgov_primary_completion": "2024-12-25",
+    "ctgov_last_update_post": "2025-03-12",
+    "ctgov_sponsor": "London School of Hygiene and Tropical Medicine",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 2,
+    "ctgov_primary_measures": [
+      "Parasite clearance",
+      "Protection from infection"
+    ],
+    "ctgov_primary_timeframes": [
+      "28 days (total follow up 63 days post SP dose)",
+      "28 days (total follow up 63 days post SP dose)"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "Table 3 Study primary endpoints 1.",
+      "ACPR at Day 28\nStudy primary endpoints\nStudy secondary endpoints\nData will be collected using REDCap (Research Electronic Data Capture), a Good Clinical Practice (GCP)-compliant web-based application for building and managing online research surveys and databases.",
+      "Most study designs of malaria treatment efficacy have a primary endpoint of parasitaemia (present/absent) measured by slide microscopy at day 28 (4 weeks) with polymerase chain reaction (PCR) correction, an approach also outlined in the new WHO chemoprevention efficacy study (CPES) protocol [30]."
+    ]
+  },
+  {
+    "nct_id": "NCT06178991",
+    "pmid": "42646694",
+    "pmcid": "PMC13517642",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.3390/vaccines14080677",
+    "article_title": "Phase 3 Randomized Study Investigating the Safety, Tolerability, and Immunogenicity of a Combination Modified Messenger RNA Vaccine Against Influenza and COVID-19 in Healthy Adults.",
+    "ctgov_study_first_post": "2023-12-21",
+    "ctgov_primary_completion": "2024-11-26",
+    "ctgov_last_update_post": "2025-12-04",
+    "ctgov_sponsor": "BioNTech SE",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 16,
+    "ctgov_primary_measures": [
+      "Cohort 1: Percentage of Participants With Any Local Reactions for up to 7 Days Following Vaccination in Investigational Vaccine Extremity",
+      "Cohort 2: Percentage of Participants With Any Local Reactions for up to 7 Days Following Vaccination in Investigational Vaccine Extremity",
+      "Cohort 3: Percentage of Participants With Any Local Reactions for up to 7 Days Following Vaccination in Investigational Vaccine Extremity",
+      "Cohort 1: Percentage of Participants With Any Systemic Events for up to 7 Days Following Vaccination",
+      "Cohort 2: Percentage of Participants With Any Systemic Events for up to 7 Days Following Vaccination",
+      "Cohort 3: Percentage of Participants With Any Systemic Events for up to 7 Days Following Vaccination",
+      "Cohort 1: Percentage of Participants Reporting Adverse Events (AEs) From Vaccination Through 4 Weeks After Vaccination",
+      "Cohort 2: Percentage of Participants Reporting AEs From Vaccination Through 4 Weeks After Vaccination",
+      "Cohort 3: Percentage of Participants Reporting AEs From Vaccination Through 4 Weeks After Vaccination",
+      "Cohort 1: Percentage of Participants Reporting SAEs From Vaccination Through 6 Months After Vaccination",
+      "Cohort 2: Percentage of Participants Reporting SAEs From Vaccination Through 6 Months After Vaccination",
+      "Cohort 3: Percentage of Participants Reporting SAEs From Vaccination Through 6 Months After Vaccination",
+      "Cohort 2: Geometric Mean Titer (GMT) and Geometric Mean Ratio (GMR) of Strain-Specific Hemagglutination Inhibition Assay (HAI) Titers at 4 Weeks After Vaccination: Non-inferiority",
+      "Cohort 2: Percentage of Participants and Difference in Percentage of Participants With Strain-Specific HAI Seroconversion at 4 Weeks After Vaccination: Non-inferiority",
+      "Cohort 2: GMT and GMR of Severe Acute Respiratory Syndrome Coronavirus (SARS-CoV-2) Neutralizing Titers at 4 Weeks After Vaccination: Non-inferiority",
+      "Cohort 2: Percentage of Participants and Difference in Percentage of Participants With SARS-CoV-2 Seroresponse at 4 Weeks After Vaccination: Non-inferiority"
+    ],
+    "ctgov_primary_timeframes": [
+      "From Day 1 through Day 7 after Vaccination [Vaccination on Day 1]",
+      "From Day 1 through Day 7 after Vaccination [Vaccination on Day1]",
+      "From Day 1 through Day 7 after Vaccination [Vaccination on Day 1]",
+      "From Day 1 through Day 7 after Vaccination [Vaccination on Day 1]",
+      "From Day 1 through Day 7 after Vaccination [Vaccination on Day 1]",
+      "From Day 1 through Day 7 after Vaccination [Vaccination on Day 1]",
+      "From Vaccination on Day 1 through 4 Weeks after Vaccination",
+      "From Vaccination on Day 1 through 4 Weeks after Vaccination",
+      "From Vaccination on Day 1 through 4 Weeks after Vaccination",
+      "From Vaccination on Day 1 through 6 Months after Vaccination",
+      "From Vaccination on Day 1 through 6 Months after Vaccination",
+      "From Vaccination on Day 1 through 6 Months after Vaccination",
+      "At 4 Weeks after Vaccination",
+      "At 4 Weeks after Vaccination",
+      "At 4 Weeks after Vaccination",
+      "At 4 Weeks after Vaccination"
+    ],
+    "best_secondary_match": "Cohort 3: GMT and GMR of Strain-Specific HAI Titers at 4 Weeks After Vaccination: Non-inferiority",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary safety endpoints were prespecified local reactions at the injection site of the right deltoid (redness, swelling, injection site pain) and systemic events (fever, vomiting, diarrhea, headache, fatigue, chills, new or worsened muscle pain, new or worsened joint pain), the reports and severity of which (as described in Table S1) were collected daily by all participants in an electronic diary within the 7 days after vaccination (or through to symptom resolution for those symptoms that were ongoing).",
+      "Primary safety endpoints also included adverse events (AEs) and serious AEs (SAEs) from vaccination through 4 weeks and 6 months after vaccination, respectively."
+    ]
+  },
+  {
+    "nct_id": "NCT06222320",
+    "pmid": "39691747",
+    "pmcid": "PMC11649495",
+    "pub_year": 2024,
+    "journal": "",
+    "doi": "10.2147/jpr.s500974",
+    "article_title": "Can Kinesiotaping Reduce Pain in Rib Fractures?: A Randomized Prospective Study.",
+    "ctgov_study_first_post": "2024-01-24",
+    "ctgov_primary_completion": "2024-10-01",
+    "ctgov_last_update_post": "2024-10-09",
+    "ctgov_sponsor": "Kastamonu University",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Day 4 Visual Analogue Scale Pain Score"
+    ],
+    "ctgov_primary_timeframes": [
+      "4 days"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary outcome measure of the study is the VAS scores on the 4th day post-trauma in both groups.",
+      "Since the Kinesio tapes were removed after 4 days, this value was determined as the primary outcome variable."
+    ]
+  },
+  {
+    "nct_id": "NCT06276569",
+    "pmid": "41811317",
+    "pmcid": "PMC12980234",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1001/jamanetworkopen.2026.0390",
+    "article_title": "Sivelestat and Incidence of Acute Respiratory Distress Syndrome After Cardiovascular Surgery: A Randomized Clinical Trial.",
+    "ctgov_study_first_post": "2024-02-26",
+    "ctgov_primary_completion": "2025-04-30",
+    "ctgov_last_update_post": "2025-08-06",
+    "ctgov_sponsor": "The Affiliated Nanjing Drum Tower Hospital of Nanjing University Medical School",
+    "ctgov_sponsor_class": "OTHER",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 9,
+    "ctgov_primary_measures": [
+      "Oxygenation index",
+      "Inflammatory index",
+      "Myocardial injury marker",
+      "Acute physiology and chronic health evaluation(APACHE II) socre",
+      "Murray socre",
+      "ICU time",
+      "In-hospital time",
+      "30-day all-cause mortality",
+      "90-day all-cause mortality"
+    ],
+    "ctgov_primary_timeframes": [
+      "postoperative day 1, 3, 5 and 7",
+      "postoperative day 1, 3, 5 and 7",
+      "postoperative day 1, 3, 5 and 7",
+      "postoperative day 1, 3, 5 and 7",
+      "postoperative day 1, 3, 5 and 7",
+      "postoperative 28 days",
+      "postoperative 28 days",
+      "postoperative 30 dayS",
+      "postoperative 90 days"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary outcome is the incidence of postoperative ARDS.",
+      "This study is a randomized clinical trial, with the primary outcome being the incidence of postoperative ARDS after cardiovascular surgery.",
+      "A post hoc calculation indicated that with the final sample size and the observed placebo group event rate, the study\u2019s power for the primary end point was approximately 78%, slightly below the planned 80%.",
+      "A post hoc calculation indicated an achieved power of approximately 78% for the primary end point, which is slightly below the planned 80%."
+    ]
+  },
+  {
+    "nct_id": "NCT06279871",
+    "pmid": "40896462",
+    "pmcid": "PMC12396474",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1016/j.eclinm.2025.103428",
+    "article_title": "Immunogenicity and safety of self-amplifying mRNA COVID-19 vaccine (ARCT-2303), with or without co-administration of seasonal inactivated influenza vaccine in adults: a phase 3, randomised, controlled, observer-blind, multicentre study.",
+    "ctgov_study_first_post": "2024-02-28",
+    "ctgov_primary_completion": "2024-10-09",
+    "ctgov_last_update_post": "2025-12-12",
+    "ctgov_sponsor": "Arcturus Therapeutics, Inc.",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 4,
+    "ctgov_primary_measures": [
+      "Groups 2a and 2b and ARCT-154-J01 Historical Control: Geometric Mean Titers (GMT) of Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Neutralizing Antibody Titers Against Omicron XBB.1.5 Subvariant at Day 29",
+      "Groups 2a and 2b and ARCT-154-J01 Historical Control: Number of Participants With Seroconversion to SARS-CoV-2 Neutralizing Antibody Against Omicron XBB.1.5 Subvariant at Day 29",
+      "Groups 1a and 3a: Adjusted Hemagglutination Inhibition (HI) GMTs Against Influenza Vaccine Strains at Day 29",
+      "Groups 1a and 2a: Adjusted GMTs of SARS-CoV-2 Neutralizing Antibody Against Omicron XBB.1.5 Subvariant at Day 29"
+    ],
+    "ctgov_primary_timeframes": [
+      "Day 29",
+      "Day 29",
+      "Day 29",
+      "Day 29"
+    ],
+    "best_secondary_match": null,
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "A more detailed description of the sample size, including information on adjustments for the four co-primary endpoints, is provided in the Supplementary Material, p.9."
+    ]
+  },
+  {
+    "nct_id": "NCT06325657",
+    "pmid": "41441684",
+    "pmcid": "PMC12737651",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.3390/vaccines13121218",
+    "article_title": "Safety, Tolerability, and Immunogenicity of RSVpreF Vaccine in Pregnant Individuals Living with HIV.",
+    "ctgov_study_first_post": "2024-03-22",
+    "ctgov_primary_completion": "2025-06-11",
+    "ctgov_last_update_post": "2026-07-02",
+    "ctgov_sponsor": "Pfizer",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 17,
+    "ctgov_primary_measures": [
+      "Percentage of Maternal Participants With Prespecified Local Reactions Within 7 Days After Vaccination",
+      "Percentage of Maternal Participants With Prespecified Systemic Events Within 7 Days After Vaccination",
+      "Percentage of Maternal Participants With Adverse Events (AEs) From the Time of Vaccination Through 1 Month After Vaccination",
+      "Percentage of Maternal Participants With Adverse Event of Special Interest (AESIs)",
+      "Percentage of Maternal Participants With SAEs From Vaccination Throughout the Study",
+      "Percentage of Infant Participants With AESIs From Birth Through 6 Months of Age",
+      "Number of Infant Participants With Reported Neonatal Deaths From Birth Through 1 Months of Age",
+      "Number of Infant Participants With Congenital Malformations/Anomalies at Birth",
+      "Number of Infant Participants With Other Neonatal Problems at Birth",
+      "Number of Infant Participants According to Appearance, Pulse, Grimace, Activity, and Respiration (APGAR) Score at 1 Minute After Birth",
+      "Number of Infant Participants According to APGAR Score at 5 Minutes After Birth",
+      "Number of Infant Participants According to APGAR Score at 10 Minutes After Birth",
+      "Number of Infant Participants According to Gestational Age (GA) at Birth",
+      "Number of Infant Participants Requiring Hospitalization at Birth",
+      "Percentage of Infant Participants With AEs From Birth to 1 Month of Age",
+      "Percentage of Infant Participants With SAEs From Birth Through 6 Months of Age",
+      "Percentage of Infant Participants With Newly Diagnosed Chronic Medical Conditions (NDCMCs) From Birth Through 6 Months of Age"
+    ],
+    "ctgov_primary_timeframes": [
+      "From Day 1 to Day 7 after vaccination",
+      "From Day 1 to Day 7 after vaccination",
+      "From vaccination on Day 1 up to 1 month after vaccination",
+      "From vaccination on Day 1 up to 6 months after delivery (up to maximum of 10 months)",
+      "From vaccination on Day 1 up to 6 months after delivery (up to maximum of 10 months)",
+      "From birth up to 6 months of age",
+      "Within 1 Month after birth",
+      "At birth",
+      "At birth",
+      "1 minute after birth",
+      "5 minutes after birth",
+      "10 minutes after birth",
+      "At birth",
+      "From birth until discharge from hospitalization (up to a maximum of 72 hours)",
+      "From birth to 1 month of age",
+      "From birth to 6 months of age",
+      "From birth to 6 months of age"
+    ],
+    "best_secondary_match": "Geometric Mean Fold Rise (GMFR) of NTs for RSV A and RSV B From Before Vaccination to Delivery: Maternal Participants",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "Primary safety endpoints included reactogenicity through 7 days after vaccination (maternal participants), adverse events (AEs) through 1 month after vaccination (maternal participants) or birth (infants), and serious AEs (SAEs) throughout the study (maternal participants) or through 6 months after birth (infants).",
+      "Safety assessments were the primary endpoints in maternal and infant participants."
+    ]
+  },
+  {
+    "nct_id": "NCT06340854",
+    "pmid": "42168822",
+    "pmcid": "PMC13448849",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1111/dom.70813",
+    "article_title": "Simplified Switching to Once-Weekly Insulin Icodec Without an Initial One-Time Additional Dose Versus Once-Daily Insulin Glargine U100 in Basal Insulin-Treated Type 2 Diabetes (ONWARDS 10): A Randomised Controlled Trial.",
+    "ctgov_study_first_post": "2024-04-02",
+    "ctgov_primary_completion": "2025-05-08",
+    "ctgov_last_update_post": "2026-08-11",
+    "ctgov_sponsor": "Novo Nordisk A/S",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP",
+      "B2_SECONDARY_MATCHES_BETTER"
+    ],
+    "ctgov_primary_count": 1,
+    "ctgov_primary_measures": [
+      "Change in Glycated Haemoglobin (HbA1c)"
+    ],
+    "ctgov_primary_timeframes": [
+      "Week 0, Week 26"
+    ],
+    "best_secondary_match": "Number of Clinically Significant Hypoglycaemic Episodes (Level 2) (<3.0 mmol/L (54 mg/dL), Confirmed by BG Meter) or Severe Hypoglycaemic Episodes (Level 3)",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "Primary endpoint was change in HbA 1c from baseline to week 26 (non\u2010inferiority margin: 0.3%\u2010points); secondary endpoints included change in time in range (TIR; 70\u2013180 mg/dL [3.9\u201310.0 mmol/L]) from baseline (weeks \u22124 to 0) to weeks 22\u201326, and number of combined clinically significant or severe hypoglycaemic episodes (weeks 0\u201331).",
+      "The primary endpoint was absolute change in HbA 1c from baseline (week 0) to week 26.",
+      "The primary endpoint was analysed using an analysis of covariance (ANCOVA) model with randomised treatment and region as fixed factors, and baseline HbA 1c as a covariate.",
+      "A tipping point sensitivity analysis for the primary endpoint confirmed the robustness of the non\u2010inferiority findings for all missing data assumptions explored (Figure S3).",
+      "Figure S3: Tipping point analysis for primary endpoint."
+    ]
+  },
+  {
+    "nct_id": "NCT06473519",
+    "pmid": "41660362",
+    "pmcid": "PMC12876666",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1016/j.eclinm.2026.103767",
+    "article_title": "Safety and immunogenicity of bivalent RSVpreF vaccine formulated in a multidose vial in healthy female participants in the USA: a multicentre, randomised, open-label, noninferiority phase 3 study.",
+    "ctgov_study_first_post": "2024-06-25",
+    "ctgov_primary_completion": "2024-09-20",
+    "ctgov_last_update_post": "2025-09-25",
+    "ctgov_sponsor": "Pfizer",
+    "ctgov_sponsor_class": "INDUSTRY",
+    "drift_flags": [
+      "B1_LOW_PRIMARY_OVERLAP"
+    ],
+    "ctgov_primary_count": 6,
+    "ctgov_primary_measures": [
+      "Geometric Mean Titer (GMT) of Serum Neutralizing Titers (NTs) for Respiratory Syncytial Virus Subgroup A (RSV A) and Respiratory Syncytial Virus Subgroup B (RSV B) Before Vaccination",
+      "GMT and Geometric Mean Ratio (GMR) of Serum NTs for RSV A and RSV B at 1 Month After Vaccination",
+      "Percentage of Participants With Local Reactions Within 7 Days After Vaccination",
+      "Percentage of Participants With Systemic Events Within 7 Days After Vaccination",
+      "Percentage of Participants With Adverse Events (AEs) Within 1 Month After Vaccination",
+      "Percentage of Participants With SAEs Throughout the Study"
+    ],
+    "ctgov_primary_timeframes": [
+      "Before vaccination on Day 1",
+      "1 month after Vaccination on Day 1",
+      "Day 1 through Day 7 after Vaccination",
+      "Day 1 through Day 7 after Vaccination",
+      "Within 1 Month after Vaccination",
+      "Within 42 to 49 days after Vaccination on Day 1 (maximum up to 1.6 months)"
+    ],
+    "best_secondary_match": "Percentage of Participants Achieving Seroresponse for RSV A and RSV B of Serum NTs at 1 Month After Vaccination",
+    "timeframe_mismatch": null,
+    "pmc_primary_sentences": [
+      "The primary outcomes were demonstration of noninferior immunogenicity of RSVpreF MDV compared with RSVpreF SDV at 1 month after vaccination and safety profile comparisons."
+    ]
+  }
+]

@@ -30,6 +30,7 @@ So each result here ships with what you need to rerun it and a separate referee'
 
 | Repo | What it is | Status / DOI |
 |---|---|---|
+| [trial_outcome_drift_2026](trial_outcome_drift_2026/) | Cross-lab refereed ClinicalTrials.gov v2 vs. PubMed Central arithmetic & primary-outcome audit of 293 open-access 2024-2026 Phase 3 RCTs (from N = 2,138 census): 8 unanimous bulletproof discrepancies (6 arithmetic/CI impossibilities, 2 primary-outcome substitutions; Opus 5.6 + GPT-6.3 Astra). | Zenodo [`10.5281/zenodo.25702912`](https://doi.org/10.5281/zenodo.25702912) |
 | [pdb_insilico_audit_2026](pdb_insilico_audit_2026/) | Global wwPDB validation audit of 43,501 released 2022-2026 RCSB PDB depositions comparing in-silico-seeded (84.6% AlphaFold) vs. experimental-template-seeded X-ray and cryo-EM structures (3/3 unanimous cross-lab refereed ACCEPT). | Zenodo [`10.5281/zenodo.25702404`](https://doi.org/10.5281/zenodo.25702404) |
 | [tick-trans-splicing-c297](https://github.com/rpinho/tick-trans-splicing-c297) | Colony-matched DNA vs. Iso-Seq RNA verification of inter-chromosomal BTB-ZF trans-splicing in *Ixodes scapularis* and 12-species chelicerate phylogeny. | Zenodo [`10.5281/zenodo.25672403`](https://doi.org/10.5281/zenodo.25672403) |
 | [MC38-Check](https://github.com/rpinho/MC38-Check) | Independent audit on the MC38 cell line testing Claude Conjecture #290. | Open audit |

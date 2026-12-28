@@ -3,3 +3,9 @@
 __pycache__/
 *.py[cod]
 *.pyc
+
+trial_outcome_drift_2026/raw_sources/pmc_xml/
+trial_outcome_drift_2026/raw_sources/
+trial_outcome_drift_2026/data/ctgov_census_2024_2026.json
+trial_outcome_drift_2026/data/cohort_linked_oa.json
+trial_outcome_drift_2026/data/forensics_raw_candidates.json

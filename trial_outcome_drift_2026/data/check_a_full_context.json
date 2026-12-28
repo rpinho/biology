@@ -1,0 +1,442 @@
+[
+  {
+    "nct_id": "NCT03055377",
+    "pmid": "39910268",
+    "pmcid": "PMC11914066",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1038/s41386-025-02061-y",
+    "article_title": "N-acetylcysteine for youth cannabis use disorder: randomized controlled trial main findings.",
+    "flags": [
+      {
+        "type": "A2_EST_OUTSIDE_CI",
+        "metric": "RR",
+        "est": 0.81,
+        "ci_low": 0.86,
+        "ci_high": 0.91,
+        "match": "RR = 0.81 95% CI: 0.86, 0.91",
+        "context": "d participant self-rated on 1 (\u201cnot\u201d) to 10 (\u201cextremely\u201d) scale.\nHigher baseline cannabis use days (RR = 0.81 95% CI: 0.86, 0.91; p = 0.002) as well as daily cannabis use (yes/no) were both negatively associated with abstinence during treatment (RR"
+      }
+    ],
+    "table_contexts": {}
+  },
+  {
+    "nct_id": "NCT03485417",
+    "pmid": "42656845",
+    "pmcid": "PMC13506957",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.3389/fphar.2026.1892182",
+    "article_title": "Comparative efficacy of aripiprazole and paliperidone to treatment-as-usual in managing stimulant-induced psychosis: a 24-month randomized controlled trial.",
+    "flags": [
+      {
+        "type": "A1_TABLE_CELL_FRACTION_PCT",
+        "table": "TABLE 3",
+        "caption": "Pairwise comparisons of clinical responder rates (%) as defined by CGI-S, CGI-I and BPRS-24 across treatment groups at both primary (12-mont",
+        "row_label": "\u200b",
+        "cell": "15/24 (71.43%)",
+        "k": 15,
+        "n": 24,
+        "reported_pct": 71.43,
+        "calc_pct": 62.5,
+        "abs_diff_pp": 8.93
+      }
+    ],
+    "table_contexts": {
+      "TABLE 3": {
+        "caption": "Pairwise comparisons of clinical responder rates (%) as defined by CGI-S, CGI-I and BPRS-24 across treatment groups at both primary (12-month) and secondary (24-month) endpoints.",
+        "thead": [
+          [
+            "Outcome",
+            "Endpoint/Treatment group",
+            "Responder rate",
+            "Contrast",
+            "Chi-square",
+            "p-value"
+          ]
+        ],
+        "matched_rows": [
+          [
+            "\u200b",
+            "Aripiprazole",
+            "15/24 (71.43%)",
+            "Aripiprazole - TAU",
+            "10.76",
+            "0.001 *"
+          ]
+        ],
+        "footnote": "CGI-S, Clinical Global Impression-Severity; CGI-I, Clinical Global Impression-Improvement; BPRS-24, Brief Psychiatric Rating Scale\u201324, items; TAU, Treatment-as-usual. Bold value represents statistically significant results with p-value < 0.05. *indicates statistically significant results after Bonferroni correction (adjusted \u03b1 = 0.0167)."
+      }
+    }
+  },
+  {
+    "nct_id": "NCT03635788",
+    "pmid": "41707171",
+    "pmcid": "PMC12919640",
+    "pub_year": 2026,
+    "journal": "",
+    "doi": "10.1056/nejmoa2508228",
+    "article_title": "Cabotegravir plus Rilpivirine for Persons with HIV and Adherence Challenges.",
+    "flags": [
+      {
+        "type": "A1_TABLE_CELL_FRACTION_PCT",
+        "table": "Table 1",
+        "caption": "Step 1 and Step 2 demographics by Treatment arm and Total",
+        "row_label": "",
+        "cell": "186/405 (41%)",
+        "k": 186,
+        "n": 405,
+        "reported_pct": 41.0,
+        "calc_pct": 45.926,
+        "abs_diff_pp": 4.926
+      },
+      {
+        "type": "A1_TABLE_CELL_FRACTION_PCT",
+        "table": "Table 1",
+        "caption": "Step 1 and Step 2 demographics by Treatment arm and Total",
+        "row_label": "",
+        "cell": "75/148 (49%)",
+        "k": 75,
+        "n": 148,
+        "reported_pct": 49.0,
+        "calc_pct": 50.676,
+        "abs_diff_pp": 1.676
+      },
+      {
+        "type": "A1_TABLE_CELL_FRACTION_PCT",
+        "table": "Table 1",
+        "caption": "Step 1 and Step 2 demographics by Treatment arm and Total",
+        "row_label": "",
+        "cell": "71/147 (46%)",
+        "k": 71,
+        "n": 147,
+        "reported_pct": 46.0,
+        "calc_pct": 48.299,
+        "abs_diff_pp": 2.299
+      }
+    ],
+    "table_contexts": {
+      "Table 1": {
+        "caption": "Step 1 and Step 2 demographics by Treatment arm and Total",
+        "thead": [
+          [
+            "Characteristic",
+            "Step 1",
+            "",
+            "Step 2"
+          ],
+          [
+            "",
+            "LAI",
+            "SOC",
+            "Step 2 Overall"
+          ],
+          [
+            "",
+            "",
+            "(N=453)",
+            "",
+            "(N=152)",
+            "(N=154)",
+            "(N=306)"
+          ]
+        ],
+        "matched_rows": [
+          [
+            "",
+            "\u22652 drugs",
+            "186/405 (41%)",
+            "",
+            "75/148 (49%)",
+            "71/147 (46%)",
+            "146/295 (48%)"
+          ]
+        ],
+        "footnote": "LAI Long-Acting Injectable; SOC Standard of Care; BMI Body Mass Index; AUDIT-C Alcohol Use Disorders Identification Test-C; PCP phencyclidine"
+      }
+    }
+  },
+  {
+    "nct_id": "NCT04336189",
+    "pmid": "40966190",
+    "pmcid": "PMC12445490",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1371/journal.pmed.1004582",
+    "article_title": "Dihydroartemisinin-piperaquine plus sulfadoxine-pyrimethamine versus either drug alone for intermittent preventive treatment of malaria in pregnancy: A double-blind, randomized, controlled phase 3 trial from Uganda.",
+    "flags": [
+      {
+        "type": "A2_INVERTED_CI",
+        "metric": "RR",
+        "est": 2.35,
+        "ci_low": 1.34,
+        "ci_high": 0.1,
+        "match": "RR 2.35 [95% CI 1.34\u20130.10], p = 0.0026",
+        "context": "ove malaria-related outcomes and was associated with higher risks of parasitemia (1.4% versus 0.6%; RR 2.35 [95% CI 1.34\u20130.10], p = 0.0026) during pregnancy and any evidence of placental malaria by histopathology (50.1% versus 40.8%; RR 1.23 [95% CI 1.10\u20131.3"
+      }
+    ],
+    "table_contexts": {}
+  },
+  {
+    "nct_id": "NCT04966702",
+    "pmid": "40140904",
+    "pmcid": "PMC11948683",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1186/s40249-025-01290-z",
+    "article_title": "Collateral benefits of ivermectin mass drug administration designed for malaria against headlice in Mopeia, Mozambique: a cluster randomised controlled trial.",
+    "flags": [
+      {
+        "type": "A1_INLINE_FRACTION_PCT",
+        "k": 78,
+        "n": 307,
+        "reported_pct": 50.6,
+        "calc_pct": 25.407,
+        "abs_diff_pp": 25.193,
+        "match": "78/307 (50.6%)",
+        "context": "x rank Rank 1 a 56/307 (18.2%) 27/344 (7.8%) 42/346 (12.1%) Rank 2 62/307 (20.2%) 101/344 (29.4%) 97/346 (28.0%) Rank 3 78/307 (50.6%) 79/344 (23.0%) 81/346 (23.4%) Rank 4 46/307 (15.0%) 65/344 (18.6%) 82/346 (23.7%) Rank 5 65/307 (21.2%) 72/344 (20.9%) "
+      },
+      {
+        "type": "A1_TABLE_CELL_FRACTION_PCT",
+        "table": "Table 1",
+        "caption": "Baseline sociodemographic characteristics of the study population in the treated and untreated population in each study arm",
+        "row_label": "Rank 3",
+        "cell": "78/307 (50.6%)",
+        "k": 78,
+        "n": 307,
+        "reported_pct": 50.6,
+        "calc_pct": 25.407,
+        "abs_diff_pp": 25.193
+      }
+    ],
+    "table_contexts": {
+      "Table 1": {
+        "caption": "Baseline sociodemographic characteristics of the study population in the treated and untreated population in each study arm",
+        "thead": [
+          [
+            "Variable",
+            "Humans",
+            "Humans and livestock",
+            "Control"
+          ]
+        ],
+        "matched_rows": [
+          [
+            "Rank 3",
+            "78/307 (50.6%)",
+            "79/344 (23.0%)",
+            "81/346 (23.4%)"
+          ]
+        ],
+        "footnote": "a Wealthiest SD standard deviation, IQR interquartile range"
+      }
+    }
+  },
+  {
+    "nct_id": "NCT06242132",
+    "pmid": "40220202",
+    "pmcid": "PMC12089640",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1007/s40120-025-00739-5",
+    "article_title": "CILO-CLOP Trial: Cilostazol Versus Clopidogrel in Acute Moderate and Moderate-to-Severe Ischemic Stroke: A Randomized Controlled Multicenter Trial.",
+    "flags": [
+      {
+        "type": "A2_TABLE_CELL_EST_OUTSIDE_CI",
+        "table": "Table 4",
+        "caption": "Per-protocol analysis of efficacy and safety outcomes in all patients",
+        "row_label": "Hemorrhagic infarction (HI) type 1 and 2",
+        "cell": "0.69 (0.72\u20131.24)",
+        "est": 0.69,
+        "ci_low": 0.72,
+        "ci_high": 1.24
+      },
+      {
+        "type": "A2_TABLE_CELL_EST_OUTSIDE_CI",
+        "table": "Table 4",
+        "caption": "Per-protocol analysis of efficacy and safety outcomes in all patients",
+        "row_label": "Parenchymal hematoma (PH) type 1 and 2",
+        "cell": "0.22 (0.31\u20130.78)",
+        "est": 0.22,
+        "ci_low": 0.31,
+        "ci_high": 0.78
+      }
+    ],
+    "table_contexts": {
+      "Table 4": {
+        "caption": "Per-protocol analysis of efficacy and safety outcomes in all patients",
+        "thead": [
+          [
+            "Efficacy outcomes",
+            "Cilostazol group ( n = 423)",
+            "Clopidogrel group ( n = 426)",
+            "Hazard ratio (95% CI)",
+            "P -value"
+          ]
+        ],
+        "matched_rows": [
+          [
+            "Hemorrhagic infarction (HI) type 1 and 2",
+            "3.0 (0.7%)",
+            "4.0 (0.9%)",
+            "0.69 (0.72\u20131.24)",
+            "0.29"
+          ],
+          [
+            "Parenchymal hematoma (PH) type 1 and 2",
+            "1.0 (0.2%)",
+            "6.0 (1.4%)",
+            "0.22 (0.31\u20130.78)",
+            "0.02**"
+          ]
+        ],
+        "footnote": "Incidence of recurrent stroke, composite event outcome, unfavorable outcome, hemorrhagic complications, and non-hemorrhagic complications determined by Kaplan\u2013Meier estimates of the percentage of patients with events at 90 days CI confidence interval; MI myocardial infarction; mRS modified Rankin scale **Statistically significant at P < 0.05 for primary efficacy and primary safety outcomes; statistically significant at adjusted P < 0.013 for secondary efficacy outcomes; statistically significant at adjusted P < 0.03 for secondary safety outcomes"
+      }
+    }
+  },
+  {
+    "nct_id": "NCT06242145",
+    "pmid": "40232632",
+    "pmcid": "PMC12267345",
+    "pub_year": 2025,
+    "journal": "",
+    "doi": "10.1007/s10072-025-08107-9",
+    "article_title": "Cilostazole versus clopidogrel in acute large-vessel moderate and moderate-to-severe ischemic stroke: a randomized controlled trial.",
+    "flags": [
+      {
+        "type": "A2_TABLE_CELL_EST_OUTSIDE_CI",
+        "table": "Table 2",
+        "caption": "Analysis of efficacy and safety outcomes in all patients",
+        "row_label": "Composite of new stroke, MI, death",
+        "cell": "0.41 (0.43\u20131.1)",
+        "est": 0.41,
+        "ci_low": 0.43,
+        "ci_high": 1.1
+      },
+      {
+        "type": "A2_TABLE_CELL_EST_OUTSIDE_CI",
+        "table": "Table 2",
+        "caption": "Analysis of efficacy and safety outcomes in all patients",
+        "row_label": "New ischemic stroke",
+        "cell": "0.21 (0.51\u20131.09)",
+        "est": 0.21,
+        "ci_low": 0.51,
+        "ci_high": 1.09
+      },
+      {
+        "type": "A2_TABLE_CELL_EST_OUTSIDE_CI",
+        "table": "Table 2",
+        "caption": "Analysis of efficacy and safety outcomes in all patients",
+        "row_label": "Hemorrhagic transformation of infarction",
+        "cell": "0.27 (0.31- 0.84)",
+        "est": 0.27,
+        "ci_low": 0.31,
+        "ci_high": 0.84
+      },
+      {
+        "type": "A2_TABLE_CELL_EST_OUTSIDE_CI",
+        "table": "Table 2",
+        "caption": "Analysis of efficacy and safety outcomes in all patients",
+        "row_label": "Parenchymal hematoma (PH) type 1 and 2",
+        "cell": "0.22 (0.34\u20130.71)",
+        "est": 0.22,
+        "ci_low": 0.34,
+        "ci_high": 0.71
+      },
+      {
+        "type": "A2_TABLE_CELL_EST_OUTSIDE_CI",
+        "table": "Table 3",
+        "caption": "Analysis of efficacy and safety outcomes in hypertensive patients",
+        "row_label": "New ischemic stroke",
+        "cell": "0.33 (0.54\u20131.07)",
+        "est": 0.33,
+        "ci_low": 0.54,
+        "ci_high": 1.07
+      },
+      {
+        "type": "A2_TABLE_CELL_EST_OUTSIDE_CI",
+        "table": "Table 3",
+        "caption": "Analysis of efficacy and safety outcomes in hypertensive patients",
+        "row_label": "Parenchymal hematoma (PH) type 1 and 2",
+        "cell": "0.31 (0.38\u20130.83)",
+        "est": 0.31,
+        "ci_low": 0.38,
+        "ci_high": 0.83
+      }
+    ],
+    "table_contexts": {
+      "Table 2": {
+        "caption": "Analysis of efficacy and safety outcomes in all patients",
+        "thead": [
+          [
+            "Efficacy outcomes",
+            "Cilostazol group ( n = 290)",
+            "Clopidogrel group ( n = 290)",
+            "Hazard ratio (95% CI)",
+            "P -value"
+          ]
+        ],
+        "matched_rows": [
+          [
+            "Composite of new stroke, MI, death",
+            "40.0 (13.8%)",
+            "54.0 (18.6%)",
+            "0.41 (0.43\u20131.1)",
+            "0.09"
+          ],
+          [
+            "New ischemic stroke",
+            "26.0 (9.0%)",
+            "36.0 (12.4%)",
+            "0.21 (0.51\u20131.09)",
+            "0.08"
+          ],
+          [
+            "Hemorrhagic transformation of infarction",
+            "3.0 (1.0%)",
+            "7.0 (2.4%)",
+            "0.27 (0.31- 0.84)",
+            "0.006**"
+          ],
+          [
+            "Parenchymal hematoma (PH) type 1 and 2",
+            "1.0 (0.3%)",
+            "4.0 (1.4%)",
+            "0.22 (0.34\u20130.71)",
+            "0.009**"
+          ]
+        ],
+        "footnote": "\u00a7 : Primary efficacy outcome, \u2225: Secondary efficacy outcomes, \u00b6: Primary safety outcome, \u2020\u2020: Secondary safety outcomes, NIHSS: national institute of health stroke scale, mRS: modified Rankin scale, CI: confidence interval ** : Statistically significant at P -value < 0.05 for primary efficacy and primary safety outcomes, Statistically significant at adjusted P -value < 0.017 for secondary efficacy outcomes, and Statistically significant at adjusted P -value < 0.03 for secondary safety outcomes The incidences of recurrent stroke, composite events outcomes, unfavourable outcome, hhemorrhagic comp"
+      },
+      "Table 3": {
+        "caption": "Analysis of efficacy and safety outcomes in hypertensive patients",
+        "thead": [
+          [
+            "Efficacy outcomes",
+            "Cilostazol group ( N = 203)",
+            "Clopidogrel group ( N = 207)",
+            "Hazard ratio (95% CI)",
+            "P -value"
+          ]
+        ],
+        "matched_rows": [
+          [
+            "New ischemic stroke",
+            "19.0 (9.4%)",
+            "27.0 (13%)",
+            "0.33 (0.54\u20131.07)",
+            "0.07"
+          ],
+          [
+            "Parenchymal hematoma (PH) type 1 and 2",
+            "1.0 (0.5%)",
+            "3.0 (1.4%)",
+            "0.31 (0.38\u20130.83)",
+            "0.008**"
+          ]
+        ],
+        "footnote": "\u00a7 : Primary efficacy outcome, \u2225: Secondary efficacy outcomes, \u00b6: Primary safety outcome, \u2020\u2020: Secondary safety outcomes, NIHSS: national institute of health stroke scale, mRS: modified Rankin scale, CI: confidence interval ** : Statistically significant at P -value < 0.05 for primary efficacy and primary safety outcomes, Statistically significant at adjusted P -value < 0.017 for secondary efficacy outcomes, and Statistically significant at adjusted P -value < 0.03 for secondary safety outcomes The incidences of recurrent stroke, composite events outcomes, unfavourable outcome, hhemorrhagic comp"
+      }
+    }
+  }
+]
