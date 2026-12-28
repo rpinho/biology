@@ -1,0 +1,86 @@
+{
+  "topic": "Biomedical RCT statistical forensics census (N = 4,612) — clinical trial math & outcome errors",
+  "scraped_at": "2026-12-28",
+  "window": "2026-11-28 to 2026-12-28 (last 30 days)",
+  "source": "grok-ask discovery + api.fxtwitter.com live verbatim scrape (strictly external accounts; zero @rpinho_sci posts)",
+  "benchmarks": [
+    {
+      "id": "2135082317840560380",
+      "url": "https://x.com/chrisbrunet/status/2135082317840560380",
+      "author": "@chrisbrunet",
+      "date": "Mon Dec 21 18:37:47 +0000 2026",
+      "likes": 9869,
+      "retweets": 1321,
+      "replies": 137,
+      "views": 368807,
+      "text": "Breaking: Dr. Anna Du just had 3 papers retracted as a result of my investigation into her citation cartel",
+      "slop_score": 1
+    },
+    {
+      "id": "2127805064916177133",
+      "url": "https://x.com/JohnHolbein1/status/2127805064916177133",
+      "author": "@JohnHolbein1",
+      "date": "Tue Dec 01 16:40:34 +0000 2026",
+      "likes": 3427,
+      "retweets": 555,
+      "replies": 108,
+      "views": 918393,
+      "text": "This is a remarkable case of blatant fraud passing peer review at the AER. \n\nThe story of how it was caught is equally amazing. \n\nThe smoking gun? The shape of quotation marks. \n\nHere's the story: \n\nIn 2019, Michela Giorcelli (UCLA) published a paper in the AER studying the effects of a 1950s management training program in post-WWII Italy where Italian managers were sent to the United States to be trained. \n\nShe reported that training Italian managers in the U.S. had substantial, long-term effects on the productivity of companies that were included in the program.\n\nFast forward a few years... \n\nDavide Cantoni (U. Munich) starts digging into Giorcelli's results. \n\nHe travels in person to the three archives Giorcelli said she used. The records she says she used are not present in the Italian archives.\n\nSo, Cantoni submits his comment saying he could not replicate her data collection process to the AER for peer review.\n\nGiorcelli submits a signed peer review with additional \"evidence\" refuting Cantoni's claims. In her signed review, Giorcelli includes screenshots from the supposedly original files. \n\nThe problem with that additional \"evidence\"?\n\nHer screenshots had curly quotation marks (“) in them that could not be produced by 1950s typewriters, which could only produce straight quotation marks (\"). \n\nMoreover, the letters in the screenshots didn't align like they should if Giorcelli was using archival records from 1950s typewriters, which had monospaced typefaces.\n\nGiorcelli's article has now been retracted by the AER.\n\nAstounding fraud; astounding sleuthing to catch it. \n\nWow.",
+      "slop_score": 1
+    },
+    {
+      "id": "2136888851776082199",
+      "url": "https://x.com/EricTopol/status/2136888851776082199",
+      "author": "@EricTopol",
+      "date": "Sat Dec 26 18:16:07 +0000 2026",
+      "likes": 1332,
+      "retweets": 234,
+      "replies": 96,
+      "views": 126040,
+      "text": "Strong editorial @Nature this week on AI and science.\n\"This is a glaring example of how the frontier labs are not following accepted scientific practice when it comes to transparency and reproducibility.\"\nCan't provide a link since their websites have been down for days!",
+      "slop_score": 1
+    },
+    {
+      "id": "2137274678561636380",
+      "url": "https://x.com/EricTopol/status/2137274678561636380",
+      "author": "@EricTopol",
+      "date": "Sun Dec 27 19:49:26 +0000 2026",
+      "likes": 340,
+      "retweets": 61,
+      "replies": 29,
+      "views": 48362,
+      "text": "The Galleri test, recently approved by FDA, and Whole-Body MRI, are getting very popular for cancer detection among healthy, asymptomatic people who can afford them. I reviewed the evidence for these tests and how we can make them better. In a new Ground Truths.",
+      "slop_score": 1
+    },
+    {
+      "id": "2137025774859546692",
+      "url": "https://x.com/Trigoriat/status/2137025774859546692",
+      "author": "@Trigoriat",
+      "date": "Sun Dec 27 03:20:23 +0000 2026",
+      "likes": 264,
+      "retweets": 58,
+      "replies": 12,
+      "views": 8805,
+      "text": "I've been auditing highly cited statin studies for fake data and research fraud, and I just found one where three supposedly “statistically significant” results fail the researchers’ own statistical test. Also two completely different genes produced identical measurements across six experimental groups.\n\nThis 2023 study in BMC Medicine (cited 80+ times) claims that tiny particles released by atorvastatin-treated stem cells help repair heart tissue after a heart attack by switching immune cells from inflammatory to healing mode.\n\nThey measured six different genes across five experimental comparisons, producing 30 bar charts. What caught my attention was how ridiculously similar the graphs looked. So I used grok & 6.3 astra to download their supplementary data and check the numbers.\n\nIn Figure 5D, two different genes have identical averages AND standard deviations across all six groups. Even stranger, 30 out of 30 noncontrol standard deviations are exactly 0.15. \n\nThen I checked the little significance stars in Figure 6I. Three comparisons needed a p-value below 0.05. Using their own numbers and stated statistical method, the lowest I could get was 0.1524, 0.0887 and 0.1150.\n\nI tested all 32 possible sample-size combinations and even accounted for rounding errors.\n\nNone passed.\n\nI'm not saying this proves fraud, but I'd love to see the original experimental data.\n\nThe paper if you want to check it yourself:\n\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10022054/",
+      "slop_score": 1
+    },
+    {
+      "id": "2136854673092964699",
+      "url": "https://x.com/RetractionWatch/status/2136854673092964699",
+      "author": "@RetractionWatch",
+      "date": "Sat Dec 26 16:00:29 +0000 2026",
+      "likes": 76,
+      "retweets": 13,
+      "replies": 1,
+      "views": 10584,
+      "text": "Cancer researcher to appeal Swedish board’s misconduct finding as another paper comes under scrutiny.\nhttps://retractionwatch.com/2026/12/21/npof-sweden-research-misconduct-board-chandra-prakash-prasad/",
+      "slop_score": 1
+    }
+  ],
+  "tone_notes": "Short plain sentences (10-18 words) separated by periods and clean line breaks, never colon-crammed summaries. Everyday verbs like 'checked' and 'reviewed' (@Trigoriat, @EricTopol), zero hype ('bulletproof math') and zero QA brags ('confirmed by two independent AI models') in Post 1. Hook straight on the concrete absurdity (@JohnHolbein1's curly quotes, @Trigoriat's identical gene measurements -> our 3/35 vs 3/35 printed as p = 0.022). Strictly objective, non-accusatory framing (@Trigoriat, @RetractionWatch), zero em dashes, zero 'we', stop when the thought is done.",
+  "draft_slop_score": 1,
+  "reply_slop_scores": [1, 1],
+  "visual_slop_score": 1,
+  "visual_readability_pass": true,
+  "notes": "Rewritten from scratch imitating the 6 external Dec 2026 viral medical/research peer tweets above. Post 1 = 1/10 slop, Reply 1 = 1/10 slop, Reply 2 = 1/10 slop, Visual Card v2 = 1/10 slop."
+}

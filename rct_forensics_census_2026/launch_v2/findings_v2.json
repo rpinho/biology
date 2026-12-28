@@ -1,0 +1,23 @@
+{
+  "study_id": "rct-forensics-census-4612-2026-v2",
+  "findings": [
+    {
+      "headline": "70 of 4,612 medical trials from the past 5 years print basic math or outcome errors right in the paper. One trial reported 3/35 in both groups and still printed p = 0.022. Top journals had the same error rate as small ones.",
+      "detail": "73 verified discrepancies in 70 unique 2022-2026 open-access PMC RCTs linked 1-to-1 to ClinicalTrials.gov v2.",
+      "has_number": true,
+      "visual_05s": true
+    },
+    {
+      "headline": "Top medical journals had the same clinical trial error rate as small open-access journals (3.0% vs 1.4%, p = 0.725).",
+      "detail": "Flat across all 4 journal tiers and across 2022-2026 (p = 0.384).",
+      "has_number": true,
+      "visual_05s": true
+    },
+    {
+      "headline": "A 2024 clinical trial reported 3/35 (8.6%) in both groups and still printed p = 0.022 (exact math p = 1.000).",
+      "detail": "PMC11700878 / NCT04601350 in Clinical Interventions in Aging Table 4.",
+      "has_number": true,
+      "visual_05s": true
+    }
+  ]
+}

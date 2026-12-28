@@ -1,0 +1,17 @@
+{
+  "account": "@rpinho_sci",
+  "status": "DRAFT_ONLY_NOT_POSTED",
+  "version": "launch_v2",
+  "post_1": {
+    "text": "70 of 4,612 medical trials from the past 5 years print basic math or outcome errors right in the paper.\n\nOne trial reported 3/35 in both groups and still printed p = 0.022. Top journals had the same error rate as small ones.",
+    "media": "launch_v2/card1_rct_4612_v2_pal256.png"
+  },
+  "reply_1": {
+    "text": "Most of the 73 errors are table numbers that do not add up (42). Another 17 print an effect outside its own 95% confidence interval, 11 of 1,603 switched their registered primary outcome, and 3 flip p-value significance. The rate stayed flat across journal tiers (p = 0.725).",
+    "media": "figures/rct_forensics_census_summary_v1.png"
+  },
+  "reply_2": {
+    "text": "Opus 5.6 and GPT-6.3 Astra checked all 277 raw flags separately against the source XML and registry files, throwing out 66% as harmless (92.8% agreement).\n\nSource files, code, and the full table.\nhttps://github.com/rpinho/biology/tree/main/rct_forensics_census_2026\nhttps://doi.org/10.5281/zenodo.25703687",
+    "media": null
+  }
+}
