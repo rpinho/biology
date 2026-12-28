@@ -1,0 +1,26 @@
+{
+  "fetched_utc": "2026-12-28T00:53:55.916285+00:00",
+  "elapsed_sec": 13.07,
+  "query_counts": {
+    "X-RAY DIFFRACTION|in silico model": {
+      "returned": 4928,
+      "total_count": 4928
+    },
+    "X-RAY DIFFRACTION|experimental model": {
+      "returned": 32186,
+      "total_count": 32186
+    },
+    "ELECTRON MICROSCOPY|in silico model": {
+      "returned": 1983,
+      "total_count": 1983
+    },
+    "ELECTRON MICROSCOPY|experimental model": {
+      "returned": 4986,
+      "total_count": 4986
+    }
+  },
+  "unique_ids_requested": 43501,
+  "entries_written": 43501,
+  "raw_jsonl": "data/rcsb_census_2022_2026.jsonl",
+  "sha256": "fa05738536b6a0821269a6701c1fd879cbcf05385e460c95ab654809a9d446b9"
+}
