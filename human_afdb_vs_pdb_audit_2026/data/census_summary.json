@@ -1,0 +1,661 @@
+{
+  "version": "v2_ref_seq_mapped_court_revised",
+  "promoted_primary_fallbacks": 6,
+  "afdb_model_created_dates_all": {
+    "2022-06-01": 42,
+    "2025-08-01": 2051
+  },
+  "afdb_model_created_dates_primary": {
+    "2022-06-01": 23,
+    "2025-08-01": 812
+  },
+  "cohort_primary_uniprot": {
+    "label": "Non-redundant 1-per-UniProt human proteins (v2 ref-mapped)",
+    "n_total": 835,
+    "n_with_plddt90_core": 800,
+    "median_rmsd_plddt70": 0.869,
+    "iqr_rmsd_plddt70": [
+      0.585,
+      1.35
+    ],
+    "median_tm_plddt70": 0.9781,
+    "median_lddt_plddt70": 0.968,
+    "rmsd_plddt70_gt3_count": 56,
+    "rmsd_plddt70_gt3_pct": 6.71,
+    "median_rmsd_plddt90": 0.566,
+    "iqr_rmsd_plddt90": [
+      0.43,
+      0.867
+    ],
+    "median_tm_plddt90": 0.9865,
+    "median_lddt_plddt90": 0.9828,
+    "rmsd_plddt90_gt3_count": 32,
+    "rmsd_plddt90_gt3_pct": 4.0,
+    "rmsd_plddt90_gt3_wilson95": [
+      2.85,
+      5.59
+    ],
+    "rmsd_plddt90_gt3_pdb_boot95": [
+      2.61,
+      5.63
+    ],
+    "rmsd_plddt90_gt3_uniprot_boot95": [
+      2.62,
+      5.38
+    ],
+    "rmsd_plddt90_gt5_count": 24,
+    "rmsd_plddt90_gt5_pct": 3.0,
+    "pae_clustering_sensitivity": {
+      "avg_5A_primary": {
+        "n_evaluable": 796,
+        "gt3_count": 10,
+        "gt3_pct": 1.26,
+        "wilson95": [
+          0.68,
+          2.3
+        ],
+        "pdb_cluster_boot95": [
+          0.5,
+          2.13
+        ],
+        "uniprot_cluster_boot95": [
+          0.5,
+          2.14
+        ]
+      },
+      "avg_3A": {
+        "n_evaluable": 766,
+        "gt3_count": 9,
+        "gt3_pct": 1.17,
+        "wilson95": [
+          0.62,
+          2.22
+        ],
+        "pdb_cluster_boot95": [
+          0.49,
+          2.01
+        ],
+        "uniprot_cluster_boot95": [
+          0.52,
+          1.96
+        ]
+      },
+      "avg_7A": {
+        "n_evaluable": 798,
+        "gt3_count": 15,
+        "gt3_pct": 1.88,
+        "wilson95": [
+          1.14,
+          3.08
+        ],
+        "pdb_cluster_boot95": [
+          0.97,
+          2.94
+        ],
+        "uniprot_cluster_boot95": [
+          1.0,
+          2.88
+        ]
+      },
+      "complete_5A": {
+        "n_evaluable": 734,
+        "gt3_count": 11,
+        "gt3_pct": 1.5,
+        "wilson95": [
+          0.84,
+          2.66
+        ],
+        "pdb_cluster_boot95": [
+          0.69,
+          2.53
+        ],
+        "uniprot_cluster_boot95": [
+          0.68,
+          2.45
+        ]
+      }
+    },
+    "disagreement_breakdown_plddt90": {
+      "concordant": 768,
+      "intermediate_or_fragmented_pae_shift": 2,
+      "pae_cluster_disagreement_gt3A": 10,
+      "pae_expected_interdomain_or_tail_flexibility": 20
+    }
+  },
+  "cohort_all_chains": {
+    "label": "All 2024-2026 matched human <=2.0A chains (v2 ref-mapped)",
+    "n_total": 2093,
+    "n_with_plddt90_core": 2025,
+    "median_rmsd_plddt70": 0.801,
+    "iqr_rmsd_plddt70": [
+      0.541,
+      1.209
+    ],
+    "median_tm_plddt70": 0.9807,
+    "median_lddt_plddt70": 0.9709,
+    "rmsd_plddt70_gt3_count": 105,
+    "rmsd_plddt70_gt3_pct": 5.02,
+    "median_rmsd_plddt90": 0.53,
+    "iqr_rmsd_plddt90": [
+      0.406,
+      0.776
+    ],
+    "median_tm_plddt90": 0.9879,
+    "median_lddt_plddt90": 0.9838,
+    "rmsd_plddt90_gt3_count": 66,
+    "rmsd_plddt90_gt3_pct": 3.26,
+    "rmsd_plddt90_gt3_wilson95": [
+      2.57,
+      4.13
+    ],
+    "rmsd_plddt90_gt3_pdb_boot95": [
+      2.48,
+      4.14
+    ],
+    "rmsd_plddt90_gt3_uniprot_boot95": [
+      2.14,
+      4.59
+    ],
+    "rmsd_plddt90_gt5_count": 46,
+    "rmsd_plddt90_gt5_pct": 2.27,
+    "pae_clustering_sensitivity": {
+      "avg_5A_primary": {
+        "n_evaluable": 2018,
+        "gt3_count": 20,
+        "gt3_pct": 0.99,
+        "wilson95": [
+          0.64,
+          1.53
+        ],
+        "pdb_cluster_boot95": [
+          0.59,
+          1.45
+        ],
+        "uniprot_cluster_boot95": [
+          0.4,
+          1.69
+        ]
+      },
+      "avg_3A": {
+        "n_evaluable": 1958,
+        "gt3_count": 19,
+        "gt3_pct": 0.97,
+        "wilson95": [
+          0.62,
+          1.51
+        ],
+        "pdb_cluster_boot95": [
+          0.57,
+          1.48
+        ],
+        "uniprot_cluster_boot95": [
+          0.41,
+          1.67
+        ]
+      },
+      "avg_7A": {
+        "n_evaluable": 2021,
+        "gt3_count": 26,
+        "gt3_pct": 1.29,
+        "wilson95": [
+          0.88,
+          1.88
+        ],
+        "pdb_cluster_boot95": [
+          0.82,
+          1.87
+        ],
+        "uniprot_cluster_boot95": [
+          0.63,
+          2.08
+        ]
+      },
+      "complete_5A": {
+        "n_evaluable": 1889,
+        "gt3_count": 21,
+        "gt3_pct": 1.11,
+        "wilson95": [
+          0.73,
+          1.69
+        ],
+        "pdb_cluster_boot95": [
+          0.67,
+          1.65
+        ],
+        "uniprot_cluster_boot95": [
+          0.5,
+          1.87
+        ]
+      }
+    },
+    "disagreement_breakdown_plddt90": {
+      "concordant": 1959,
+      "intermediate_or_fragmented_pae_shift": 3,
+      "pae_cluster_disagreement_gt3A": 19,
+      "pae_expected_interdomain_or_tail_flexibility": 44
+    }
+  },
+  "descriptive_calendar_sensitivity": {
+    "deposit_date": {
+      "le_2025_08_01_n": 544,
+      "le_gt3": 21,
+      "le_gt3_pct": 3.86,
+      "gt_2025_08_01_n": 256,
+      "gt_gt3": 11,
+      "gt_gt3_pct": 4.3,
+      "fisher_or": 1.118,
+      "fisher_p": 0.8469,
+      "mannwhitney_p": 0.1916
+    },
+    "release_date": {
+      "le_2025_08_01_n": 289,
+      "le_gt3": 14,
+      "le_gt3_pct": 4.84,
+      "gt_2025_08_01_n": 511,
+      "gt_gt3": 18,
+      "gt_gt3_pct": 3.52,
+      "fisher_or": 0.717,
+      "fisher_p": 0.3549,
+      "mannwhitney_p": 0.9614
+    }
+  },
+  "context_stratification_primary": {
+    "apo_monomer": {
+      "n_global": 77,
+      "median_rmsd90": 0.461,
+      "global_gt3_count": 2,
+      "global_gt3_pct": 2.6,
+      "global_gt3_ci95": [
+        0.72,
+        8.98
+      ],
+      "n_dom_evaluable": 76,
+      "rigid_dom_gt3_count": 1,
+      "rigid_dom_gt3_pct": 1.32,
+      "rigid_dom_gt3_ci95": [
+        0.23,
+        7.08
+      ]
+    },
+    "ligand_monomer": {
+      "n_global": 208,
+      "median_rmsd90": 0.544,
+      "global_gt3_count": 8,
+      "global_gt3_pct": 3.85,
+      "global_gt3_ci95": [
+        1.96,
+        7.4
+      ],
+      "n_dom_evaluable": 208,
+      "rigid_dom_gt3_count": 0,
+      "rigid_dom_gt3_pct": 0.0,
+      "rigid_dom_gt3_ci95": [
+        0.0,
+        1.81
+      ]
+    },
+    "oligomer_or_complex": {
+      "n_global": 515,
+      "median_rmsd90": 0.583,
+      "global_gt3_count": 22,
+      "global_gt3_pct": 4.27,
+      "global_gt3_ci95": [
+        2.84,
+        6.38
+      ],
+      "n_dom_evaluable": 512,
+      "rigid_dom_gt3_count": 9,
+      "rigid_dom_gt3_pct": 1.76,
+      "rigid_dom_gt3_ci95": [
+        0.93,
+        3.31
+      ]
+    },
+    "xray": {
+      "n_global": 670,
+      "median_rmsd90": 0.572,
+      "global_gt3_count": 24,
+      "global_gt3_pct": 3.58,
+      "global_gt3_ci95": [
+        2.42,
+        5.27
+      ],
+      "n_dom_evaluable": 669,
+      "rigid_dom_gt3_count": 9,
+      "rigid_dom_gt3_pct": 1.35,
+      "rigid_dom_gt3_ci95": [
+        0.71,
+        2.54
+      ]
+    },
+    "cryo_em": {
+      "n_global": 130,
+      "median_rmsd90": 0.555,
+      "global_gt3_count": 8,
+      "global_gt3_pct": 6.15,
+      "global_gt3_ci95": [
+        3.15,
+        11.67
+      ],
+      "n_dom_evaluable": 127,
+      "rigid_dom_gt3_count": 1,
+      "rigid_dom_gt3_pct": 0.79,
+      "rigid_dom_gt3_ci95": [
+        0.14,
+        4.33
+      ]
+    }
+  },
+  "family_enrichment_primary": [
+    {
+      "family": "Chaperones / HSPs",
+      "n_proteins": 9,
+      "n_dom_evaluable": 9,
+      "global_gt3_count": 1,
+      "global_gt3_pct": 11.11,
+      "wilson95": [
+        1.99,
+        43.5
+      ],
+      "rigid_dom_gt3_count": 0,
+      "rigid_dom_gt3_pct": 0.0,
+      "median_rmsd90": 2.006,
+      "global_or": 3.06,
+      "global_fisher_p": 0.30877,
+      "dom_fisher_p": 1.0,
+      "global_fdr_q": 0.7005,
+      "dom_fdr_q": 1.0
+    },
+    {
+      "family": "Other transferases",
+      "n_proteins": 64,
+      "n_dom_evaluable": 64,
+      "global_gt3_count": 5,
+      "global_gt3_pct": 7.81,
+      "wilson95": [
+        3.38,
+        17.02
+      ],
+      "rigid_dom_gt3_count": 2,
+      "rigid_dom_gt3_pct": 3.12,
+      "median_rmsd90": 0.586,
+      "global_or": 2.23,
+      "global_fisher_p": 0.16988,
+      "dom_fisher_p": 0.18872,
+      "global_fdr_q": 0.7005,
+      "dom_fdr_q": 1.0
+    },
+    {
+      "family": "Protein kinases",
+      "n_proteins": 66,
+      "n_dom_evaluable": 66,
+      "global_gt3_count": 4,
+      "global_gt3_pct": 6.06,
+      "wilson95": [
+        2.38,
+        14.57
+      ],
+      "rigid_dom_gt3_count": 2,
+      "rigid_dom_gt3_pct": 3.03,
+      "median_rmsd90": 0.611,
+      "global_or": 1.63,
+      "global_fisher_p": 0.32706,
+      "dom_fisher_p": 0.1981,
+      "global_fdr_q": 0.7005,
+      "dom_fdr_q": 1.0
+    },
+    {
+      "family": "Nucleic-acid / transcription regulators",
+      "n_proteins": 153,
+      "n_dom_evaluable": 151,
+      "global_gt3_count": 8,
+      "global_gt3_pct": 5.23,
+      "wilson95": [
+        2.67,
+        9.98
+      ],
+      "rigid_dom_gt3_count": 1,
+      "rigid_dom_gt3_pct": 0.66,
+      "median_rmsd90": 0.581,
+      "global_or": 1.43,
+      "global_fisher_p": 0.36446,
+      "dom_fisher_p": 0.69706,
+      "global_fdr_q": 0.7005,
+      "dom_fdr_q": 1.0
+    },
+    {
+      "family": "Other human proteins",
+      "n_proteins": 219,
+      "n_dom_evaluable": 217,
+      "global_gt3_count": 10,
+      "global_gt3_pct": 4.57,
+      "wilson95": [
+        2.5,
+        8.2
+      ],
+      "rigid_dom_gt3_count": 4,
+      "rigid_dom_gt3_pct": 1.84,
+      "median_rmsd90": 0.534,
+      "global_or": 1.22,
+      "global_fisher_p": 0.68578,
+      "dom_fisher_p": 0.47336,
+      "global_fdr_q": 1.0,
+      "dom_fdr_q": 1.0
+    },
+    {
+      "family": "Other hydrolases",
+      "n_proteins": 64,
+      "n_dom_evaluable": 64,
+      "global_gt3_count": 2,
+      "global_gt3_pct": 3.12,
+      "wilson95": [
+        0.86,
+        10.7
+      ],
+      "rigid_dom_gt3_count": 0,
+      "rigid_dom_gt3_pct": 0.0,
+      "median_rmsd90": 0.592,
+      "global_or": 0.76,
+      "global_fisher_p": 1.0,
+      "dom_fisher_p": 1.0,
+      "global_fdr_q": 1.0,
+      "dom_fdr_q": 1.0
+    },
+    {
+      "family": "Transmembrane / channels",
+      "n_proteins": 66,
+      "n_dom_evaluable": 66,
+      "global_gt3_count": 2,
+      "global_gt3_pct": 3.03,
+      "wilson95": [
+        0.83,
+        10.39
+      ],
+      "rigid_dom_gt3_count": 1,
+      "rigid_dom_gt3_pct": 1.52,
+      "median_rmsd90": 0.757,
+      "global_or": 0.73,
+      "global_fisher_p": 1.0,
+      "dom_fisher_p": 0.58134,
+      "global_fdr_q": 1.0,
+      "dom_fdr_q": 1.0
+    },
+    {
+      "family": "Proteases / peptidases",
+      "n_proteins": 54,
+      "n_dom_evaluable": 54,
+      "global_gt3_count": 0,
+      "global_gt3_pct": 0.0,
+      "wilson95": [
+        0.0,
+        6.64
+      ],
+      "rigid_dom_gt3_count": 0,
+      "rigid_dom_gt3_pct": 0.0,
+      "median_rmsd90": 0.411,
+      "global_or": 0.0,
+      "global_fisher_p": 0.15965,
+      "dom_fisher_p": 1.0,
+      "global_fdr_q": 0.7005,
+      "dom_fdr_q": 1.0
+    },
+    {
+      "family": "Ig / MHC / immune receptors",
+      "n_proteins": 43,
+      "n_dom_evaluable": 43,
+      "global_gt3_count": 0,
+      "global_gt3_pct": 0.0,
+      "wilson95": [
+        0.0,
+        8.2
+      ],
+      "rigid_dom_gt3_count": 0,
+      "rigid_dom_gt3_pct": 0.0,
+      "median_rmsd90": 0.753,
+      "global_or": 0.0,
+      "global_fisher_p": 0.40862,
+      "dom_fisher_p": 1.0,
+      "global_fdr_q": 0.7005,
+      "dom_fdr_q": 1.0
+    },
+    {
+      "family": "Oxidoreductases",
+      "n_proteins": 43,
+      "n_dom_evaluable": 43,
+      "global_gt3_count": 0,
+      "global_gt3_pct": 0.0,
+      "wilson95": [
+        0.0,
+        8.2
+      ],
+      "rigid_dom_gt3_count": 0,
+      "rigid_dom_gt3_pct": 0.0,
+      "median_rmsd90": 0.475,
+      "global_or": 0.0,
+      "global_fisher_p": 0.40862,
+      "dom_fisher_p": 1.0,
+      "global_fdr_q": 0.7005,
+      "dom_fdr_q": 1.0
+    },
+    {
+      "family": "Nuclear receptors",
+      "n_proteins": 12,
+      "n_dom_evaluable": 12,
+      "global_gt3_count": 0,
+      "global_gt3_pct": 0.0,
+      "wilson95": [
+        0.0,
+        24.25
+      ],
+      "rigid_dom_gt3_count": 0,
+      "rigid_dom_gt3_pct": 0.0,
+      "median_rmsd90": 0.49,
+      "global_or": 0.0,
+      "global_fisher_p": 1.0,
+      "dom_fisher_p": 1.0,
+      "global_fdr_q": 1.0,
+      "dom_fdr_q": 1.0
+    },
+    {
+      "family": "Solenoid / repeat proteins (WD/ANK/LRR/TPR/ARM)",
+      "n_proteins": 7,
+      "n_dom_evaluable": 7,
+      "global_gt3_count": 0,
+      "global_gt3_pct": 0.0,
+      "wilson95": [
+        0.0,
+        35.43
+      ],
+      "rigid_dom_gt3_count": 0,
+      "rigid_dom_gt3_pct": 0.0,
+      "median_rmsd90": 0.341,
+      "global_or": 0.0,
+      "global_fisher_p": 1.0,
+      "dom_fisher_p": 1.0,
+      "global_fdr_q": 1.0,
+      "dom_fdr_q": 1.0
+    }
+  ],
+  "paired_apo_vs_holo": {
+    "n_paired_proteins": 60,
+    "median_apo_rmsd90": 0.567,
+    "median_holo_rmsd90": 0.497,
+    "median_delta": -0.008,
+    "wilcoxon_p": 0.75997,
+    "top_switches": [
+      {
+        "uniprot": "P34913",
+        "gene": "EPHX2",
+        "apo_pdb": "9EXM",
+        "holo_pdb": "8S77",
+        "apo_rmsd90": 6.921,
+        "holo_rmsd90": 0.448,
+        "delta_holo_minus_apo": -6.473
+      },
+      {
+        "uniprot": "P00558",
+        "gene": "PGK1",
+        "apo_pdb": "8YHP",
+        "holo_pdb": "9FDF",
+        "apo_rmsd90": 0.588,
+        "holo_rmsd90": 4.553,
+        "delta_holo_minus_apo": 3.964
+      },
+      {
+        "uniprot": "Q13191",
+        "gene": "CBLB",
+        "apo_pdb": "26LM",
+        "holo_pdb": "9FQJ",
+        "apo_rmsd90": 14.023,
+        "holo_rmsd90": 15.496,
+        "delta_holo_minus_apo": 1.473
+      },
+      {
+        "uniprot": "O95989",
+        "gene": "NUDT3",
+        "apo_pdb": "9T4F",
+        "holo_pdb": "9T4L",
+        "apo_rmsd90": 1.178,
+        "holo_rmsd90": 0.357,
+        "delta_holo_minus_apo": -0.821
+      },
+      {
+        "uniprot": "Q86WV6",
+        "gene": "STING1",
+        "apo_pdb": "9KYA",
+        "holo_pdb": "9XHG",
+        "apo_rmsd90": 1.204,
+        "holo_rmsd90": 0.622,
+        "delta_holo_minus_apo": -0.581
+      },
+      {
+        "uniprot": "P17301",
+        "gene": "ITGA2",
+        "apo_pdb": "9RK7",
+        "holo_pdb": "9RIE",
+        "apo_rmsd90": 0.372,
+        "holo_rmsd90": 0.921,
+        "delta_holo_minus_apo": 0.549
+      },
+      {
+        "uniprot": "P41222",
+        "gene": "PTGDS",
+        "apo_pdb": "26JH",
+        "holo_pdb": "26RW",
+        "apo_rmsd90": 0.719,
+        "holo_rmsd90": 1.208,
+        "delta_holo_minus_apo": 0.489
+      },
+      {
+        "uniprot": "Q8NBK3",
+        "gene": "SUMF1",
+        "apo_pdb": "9TZ1",
+        "holo_pdb": "9TZ2",
+        "apo_rmsd90": 0.566,
+        "holo_rmsd90": 0.195,
+        "delta_holo_minus_apo": -0.371
+      }
+    ]
+  },
+  "n_rigid_domain_flagged_primary": 10
+}
