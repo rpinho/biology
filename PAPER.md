@@ -44,7 +44,7 @@ _Source: [README.md](README.md)_
 
 ---
 
-# Manuel Irimia — ExOrthist and vast-tools
+# Manuel Irimia - ExOrthist and vast-tools
 
 Folder: [friends/manuel-irimia-exorthist-vast-tools](friends/manuel-irimia-exorthist-vast-tools)
 
@@ -359,11 +359,11 @@ Each linked note supplies the minimal inputs, independently computed correct ans
 
 The five author candidates below are ranked by demonstrated effect on results and normal input reachability, without estimating population prevalence or whether Manuel would care. Ricardo reads them first; nothing has been sent.
 
-1. **A3-01 — entire families lost at chunk boundaries.** The real A2→A3 reproduction at the documented batch size splits 1000 of 1001 one-to-one families; B1's same-chunk condition then excludes those families. Input ordering is not restricted in the README.
-2. **A1-03 — real gene identities replaced by transcript IDs.** A routine GTF writer emits this attribute order; A0 accepts it. B1's gene-cluster lookup consequently cannot select these proteins under their real genes. This downstream consequence follows from B1 source; no full pipeline run was claimed.
-3. **A1-01 — annotation loss from row-order dependence.** Correct gene attributes on CDS rows are ignored in Part 2; exons-first input demonstrably loses oak, and CDS-only input loses both genes' exon rows. No interleaving requirement is documented.
-4. **A1-05 — wrong negative-strand protein on ascending rows.** This changes the sequence and exon numbering, not just metadata. The equal-length wrong output demonstrates that normal length checks would miss it.
-5. **A1-02 — ordinary exon coordinates include a neighboring residue.** Direct nucleotide arithmetic proves it, and the downstream residue assignment/extraction uses those coordinates. The hunter's genome-wide percentages and final-score deltas were not independently recomputed and are not endorsed.
+1. **A3-01 - entire families lost at chunk boundaries.** The real A2→A3 reproduction at the documented batch size splits 1000 of 1001 one-to-one families; B1's same-chunk condition then excludes those families. Input ordering is not restricted in the README.
+2. **A1-03 - real gene identities replaced by transcript IDs.** A routine GTF writer emits this attribute order; A0 accepts it. B1's gene-cluster lookup consequently cannot select these proteins under their real genes. This downstream consequence follows from B1 source; no full pipeline run was claimed.
+3. **A1-01 - annotation loss from row-order dependence.** Correct gene attributes on CDS rows are ignored in Part 2; exons-first input demonstrably loses oak, and CDS-only input loses both genes' exon rows. No interleaving requirement is documented.
+4. **A1-05 - wrong negative-strand protein on ascending rows.** This changes the sequence and exon numbering, not just metadata. The equal-length wrong output demonstrates that normal length checks would miss it.
+5. **A1-02 - ordinary exon coordinates include a neighboring residue.** Direct nucleotide arithmetic proves it, and the downstream residue assignment/extraction uses those coordinates. The hunter's genome-wide percentages and final-score deltas were not independently recomputed and are not endorsed.
 
 **NEW: no** under the lane's scientific definition. This ships an independent bug-referee conclusion, not a novel scientific result, a published-number improvement, or a new-data prediction test. No predictive-model performance claim is made; SBS is not applicable. No hunter patch was applied or certified. No public actions or contacts occurred.
 
@@ -399,11 +399,11 @@ Every row was checked against its own fresh clone at `83185dcf04c4bda7c765a6bcf8
 
 ### Ranked author shortlist
 
-1. **B16 — documented gene-cluster format breaks optional reclustering.** A three-column file is the README's normal input. This is an upstream blocker to the advertised `--orthopairs` workflow.
-2. **B02 — exon-reclustering module supplies invalid arguments.** An independent blocker even when D3.1 has compatible input. B16 and B02 both need correction for the advertised optional workflow to finish; the latent B03/B04/B13 defects should be kept alongside that repair.
-3. **B05 — ordinary D1-produced graphs can abort core clustering.** This affects the default clustering path and stops the whole process handling that part, rather than merely one OG. Its prevalence in real annotations is unmeasured.
-4. **B11 — requested regulation threshold is ignored.** This silently changes the scientific comparison whenever a nondefault dPSI threshold is requested through the documented analysis helper.
-5. **B06 — core output reports wrong cluster sizes and inflated scores.** A five-node, seven-edge input gives four final exons but total 3 and membership 1.12 versus 0.90. This affects the documented membership definition without involving the optional reclustering path.
+1. **B16 - documented gene-cluster format breaks optional reclustering.** A three-column file is the README's normal input. This is an upstream blocker to the advertised `--orthopairs` workflow.
+2. **B02 - exon-reclustering module supplies invalid arguments.** An independent blocker even when D3.1 has compatible input. B16 and B02 both need correction for the advertised optional workflow to finish; the latent B03/B04/B13 defects should be kept alongside that repair.
+3. **B05 - ordinary D1-produced graphs can abort core clustering.** This affects the default clustering path and stops the whole process handling that part, rather than merely one OG. Its prevalence in real annotations is unmeasured.
+4. **B11 - requested regulation threshold is ignored.** This silently changes the scientific comparison whenever a nondefault dPSI threshold is requested through the documented analysis helper.
+5. **B06 - core output reports wrong cluster sizes and inflated scores.** A five-node, seven-edge input gives four final exons but total 3 and membership 1.12 versus 0.90. This affects the documented membership definition without involving the optional reclustering path.
 
 ### Reachability and independent arithmetic
 
@@ -446,11 +446,11 @@ Pinned commit: `5598e1f1b0067611dc9e5abb285b4eacaf543ee3` (VERSION `2.5.1`). Che
 
 Ranked by effect on real users:
 
-1. **VT-003 — incorrect biological pairing.** Silent inclusion/exclusion of differential-splicing results under a documented analysis mode; no unusual labels or data values needed.
-2. **VT-001 — raw-count loss.** Silent alteration of exported observed counts. Restricted to positive counts with rounded-zero expression; downstream count analyses may use these exports. The default `compare_expr` expression threshold normally excludes such low-expression rows.
-3. **VT-004 — incomplete differential-splicing output.** A normal run can halt after many successfully written events. With default chunks of 5000, source inspection gives the condition `event_count % 5000 == 1`; default singleton and a three-event/two-line-chunk run reproduce it.
-4. **VT-002 — order-dependent microexon missingness.** Incorrect numerical estimates can enter subsequent PSI/quality calculations. Mixed missing/numeric contributions require different mappability; the demonstrated strand-protocol mixture is supported but explicitly discouraged. Frequency in users' datasets is unknown.
-5. **VT-006 — empty-filter workflow failure.** Small subsets or strict filters can legitimately retain nothing. The fatal exit can interrupt automation, but it does not corrupt the already-written event table. VT-005 is a lower-priority label-specific failure.
+1. **VT-003 - incorrect biological pairing.** Silent inclusion/exclusion of differential-splicing results under a documented analysis mode; no unusual labels or data values needed.
+2. **VT-001 - raw-count loss.** Silent alteration of exported observed counts. Restricted to positive counts with rounded-zero expression; downstream count analyses may use these exports. The default `compare_expr` expression threshold normally excludes such low-expression rows.
+3. **VT-004 - incomplete differential-splicing output.** A normal run can halt after many successfully written events. With default chunks of 5000, source inspection gives the condition `event_count % 5000 == 1`; default singleton and a three-event/two-line-chunk run reproduce it.
+4. **VT-002 - order-dependent microexon missingness.** Incorrect numerical estimates can enter subsequent PSI/quality calculations. Mixed missing/numeric contributions require different mappability; the demonstrated strand-protocol mixture is supported but explicitly discouraged. Frequency in users' datasets is unknown.
+5. **VT-006 - empty-filter workflow failure.** Small subsets or strict filters can legitimately retain nothing. The fatal exit can interrupt automation, but it does not corrupt the already-written event table. VT-005 is a lower-priority label-specific failure.
 
 ### Reproduction and independent answers
 
@@ -489,7 +489,7 @@ Distribution check: no corresponding VAST-TOOLS Bioconda package/recipe was foun
 
 ---
 
-# Manuel Irimia — M011, the ExOrthist membership score
+# Manuel Irimia - M011, the ExOrthist membership score
 
 Folder: [friends/manuel-irimia-exorthist-vast-tools/m011-membership-score](friends/manuel-irimia-exorthist-vast-tools/m011-membership-score)
 
@@ -497,7 +497,7 @@ Folder: [friends/manuel-irimia-exorthist-vast-tools/m011-membership-score](frien
 
 _Source: [friends/manuel-irimia-exorthist-vast-tools/m011-membership-score/CLAIM.md](friends/manuel-irimia-exorthist-vast-tools/m011-membership-score/CLAIM.md)_
 
-## M011 — ExOrthist species-count membership-score witness and repair
+## M011 - ExOrthist species-count membership-score witness and repair
 
 SUBMITTED FOR INDEPENDENT REFEREE; NOT PASSED. Public-data software consistency, not an orthology-accuracy or biological-discovery claim. No author contact authorized or made.
 
@@ -588,7 +588,7 @@ Baseline now independently reproduced from the full official public genome/GTF i
 
 ---
 
-# Hugo Fernandes — pyglmnet
+# Hugo Fernandes - pyglmnet
 
 Folder: [friends/hugo-fernandes-pyglmnet](https://github.com/rpinho/fixing-research-software/tree/main/glm-tools-pyglmnet)
 
@@ -640,16 +640,16 @@ Open PR #390's `GammaSoftplus.simulate` also returns `np.exp(mu)`, so the same c
 
 _Source: [friends/hugo-fernandes-pyglmnet/REVIEW.md](https://github.com/rpinho/fixing-research-software/blob/main/glm-tools-pyglmnet/REVIEW.md)_
 
-PR 1 — VERDICT: FIX FIRST
+PR 1 - VERDICT: FIX FIRST
 
 - `pyglmnet/pyglmnet.py:142,149`: `-y_hat` raises `TypeError` for boolean probabilities and wraps unsigned integers. With `y=[0.]` and `y_hat=np.array([1], dtype=np.uint8)`, both families return **+5.545177** instead of `-inf`. Convert probabilities to floating point before negation and test these dtypes.
 
-PR 2 — VERDICT: FIX FIRST
+PR 2 - VERDICT: FIX FIRST
 
 - `tests/test_metrics.py:64`: The regression covers only deviance, leaving both `pseudo_R2` changes untested. Add assertions for `1 - D/D_null`, perfect-fit score 1, null-model score 0, and scale invariance.
 - `out/PR_2_gamma_deviance.md:11`: The class in [PR #390](https://github.com/glm-tools/pyglmnet/pull/390/files) is named `GammaSoftplus`, not `Gamma`.
 
-PR 3 — VERDICT: FIX FIRST
+PR 3 - VERDICT: FIX FIRST
 
 - `tests/test_pyglmnet.py:523`: All assertions also pass with the deterministic replacement `y = np.roll(mu, 1)`; its residual standard deviation is approximately **0.1648**. Add a different-seed check and check variance against `mu**2` using constant means.
 - `out/PR_3_gamma_simulate.md:9`: “`Gamma.simulate`” should be “`GammaSoftplus.simulate`” in [PR #390](https://github.com/glm-tools/pyglmnet/pull/390/files).
@@ -683,11 +683,11 @@ The last verdict means **consistent with the documented seed scope**, not proof 
 
 ### Ranked author candidates, by demonstrated effect on users
 
-1. **S01 — wrong Poisson loss.** Core tuning fit/decode machinery uses a quantity that reverses a basic likelihood comparison; this can choose a worse restart and changes stopping.
-2. **S02 — incorrect population SEM.** The normal population plotting path silently understates uncertainty, including on completely nonzero, normalized data.
-3. **P03 — gamma samples are deterministic with the wrong mean.** The documented sampling option can invalidate synthetic-data experiments without an exception.
-4. **P01 — binary likelihood NaNs and overflow.** Valid confident predictions can poison reported deviance and CV/model-selection arithmetic; demonstrated on actual fitted public models.
-5. **P02 — gamma deviance has the wrong zero.** A mathematically perfect prediction scores negative and the result changes with response units. This does not change fixed-fold deviance-only lambda ordering.
+1. **S01 - wrong Poisson loss.** Core tuning fit/decode machinery uses a quantity that reverses a basic likelihood comparison; this can choose a worse restart and changes stopping.
+2. **S02 - incorrect population SEM.** The normal population plotting path silently understates uncertainty, including on completely nonzero, normalized data.
+3. **P03 - gamma samples are deterministic with the wrong mean.** The documented sampling option can invalidate synthetic-data experiments without an exception.
+4. **P01 - binary likelihood NaNs and overflow.** Valid confident predictions can poison reported deviance and CV/model-selection arithmetic; demonstrated on actual fitted public models.
+5. **P02 - gamma deviance has the wrong zero.** A mathematically perfect prediction scores negative and the result changes with response units. This does not change fixed-fold deviance-only lambda ordering.
 
 P04 has a substantial numerical effect, but it and P05 should not be presented as new reports: [open PR 390](https://github.com/glm-tools/pyglmnet/pull/390) already contains working repairs for these examples. The five candidates above are ranked for Ricardo to read; nobody was contacted. No claim about whether Hugo would care is made.
 
@@ -695,7 +695,7 @@ Evidence and limitations · Reproduction instructions
 
 ---
 
-# Kris Sankaran — R packages
+# Kris Sankaran - R packages
 
 Folder: [friends/sankaran-r-packages](friends/sankaran-r-packages)
 
@@ -709,7 +709,7 @@ Seven confirmed bug reports across the four requested packages. Each has a minim
 
 The first three repositories had no commits in the requested three-month window. Open/closed issue and PR records, comments and relevant diffs/reviews were checked before reporting. See SOURCES.md for pins, release comparison, deduplication decisions and environment limitations.
 
-### SSI-001 — Two-stage GBH changes its decisions when groups are reordered
+### SSI-001 - Two-stage GBH changes its decisions when groups are reordered
 
 - Package / location: **structSSI**, `R/gbh.R:213` at `294d228cd7ef89ba17ea76ba246a267d7b59acb0`.
 - Wrong: The TST first stage uses the raw p-values of each group at alpha/(1+alpha). The final GBH step uses that level once. Multiplying the entire raw vector inside the group loop changes later groups’ estimates and compounds the final factor. Move the multiplication after the loop.
@@ -721,7 +721,7 @@ The first three repositories had no commits in the requested three-month window.
 - Controls: Single-group TST, two-group LSL and Storey results remain identical. Python separately implements the BH rejection threshold and GBH adjusted levels.
 - Confidence: **high for the reproduced case**. The affected file is identical in CRAN 1.2.1. This is the loop-placement regression after the old threshold fix (#2/#8), not the old missing-threshold report.
 
-### SSI-002 — GBH assigns every result the name of the first sorted hypothesis
+### SSI-002 - GBH assigns every result the name of the first sorted hypothesis
 
 - Package / location: **structSSI**, `R/gbh.R:320` at `294d228cd7ef89ba17ea76ba246a267d7b59acb0`.
 - Wrong: A scalar test passed to ifelse() produces a length-one result, which data.frame recycles. Use scalar if/else to select the whole name vector. Output identity is defined by names(unadj.p)[hypothesisIndex].
@@ -733,7 +733,7 @@ The first three repositories had no commits in the requested three-month window.
 - Controls: All numeric columns remain identical; the entire unnamed-input result is unchanged. Python independently maps every index and raw value back to its original identity.
 - Confidence: **high for the reproduced case**. CRAN 1.2.1 is affected. PR #11 introduced the scalar expression; the PR’s existing name regression test only covers hFDR.
 
-### SSI-003 — Hierarchical testing crashes on a parent with one child
+### SSI-003 - Hierarchical testing crashes on a parent with one child
 
 - Package / location: **structSSI**, `R/hfdr.R:193` at `294d228cd7ef89ba17ea76ba246a267d7b59acb0`.
 - Wrong: The multtest BH helper fails for a length-one vector in the supplied current dependency. A singleton family requires no multiplicity adjustment. Replace the two-line multtest sorting/remapping call with stats::p.adjust(..., "BH").
@@ -745,7 +745,7 @@ The first three repositories had no commits in the requested three-month window.
 - Controls: Two-child families, ties and unsorted p-values remain identical. Singleton values 0, .02, .05 and 1 are checked. Python derives the singleton result without multtest or structSSI.
 - Confidence: **high for the reproduced case**. CRAN 1.2.1 has identical hFDR source. Reproduced with multtest 2.66.0; this is a dependency-facing valid-input failure.
 
-### LNM-001 — Inverse log ratio returns NaN for large finite logits
+### LNM-001 - Inverse log ratio returns NaN for large finite logits
 
 - Package / location: **miniLNM**, `R/estimate.R:81` at `3dc73f2727bfce490236a0759cda8f6ef358affd`.
 - Wrong: Computing exp(mu) directly overflows, making a probability Inf/Inf. Apply the ordinary stable softmax: append the reference logit zero, subtract the maximum logit, exponentiate and normalize.
@@ -757,7 +757,7 @@ The first three repositories had no commits in the requested three-month window.
 - Controls: Ordinary logits (-5,0,5) remain unchanged to floating precision; scalar and matrix cases are checked. Python’s independent 80-digit Decimal calculation agrees.
 - Confidence: **high for the reproduced case**. Confirmed through installed CRAN 0.1.2 as well as pinned source; no matching report in miniLNM issue #1, which concerns VB/psis.
 
-### LNM-002 — Design-matrix filtering silently removes the formula intercept
+### LNM-002 - Design-matrix filtering silently removes the formula intercept
 
 - Package / location: **miniLNM**, `R/estimate.R:90` at `3dc73f2727bfce490236a0759cda8f6ef358affd`.
 - Wrong: model.matrix() has already generated the correct predictors. Filtering its columns against the names of RHS variables discards (Intercept), and can also discard transformed columns. Return the model matrix without that redundant name filter.
@@ -769,7 +769,7 @@ The first three repositories had no commits in the requested three-month window.
 - Controls: The explicit no-intercept ~ 0+x input is unchanged. Default intercept, factor and transformed-variable designs agree with base model.matrix. Python independently checks the all-one intercept design. A public fit is also exercised.
 - Confidence: **high for the reproduced case**. Confirmed through installed CRAN 0.1.2 and the pinned source. The tiny fit emits the ordinary Pareto-k=0.74 diagnostic: it demonstrates a usable design/fit object, not posterior-accuracy certification. One initial repro assertion was corrected after reverting the patched copy; see first-attempt.txt and STATUS.md.
 
-### MM-001 — Gaussian glmnet and random-forest samplers square the intended noise variance
+### MM-001 - Gaussian glmnet and random-forest samplers square the intended noise variance
 
 - Package / location: **multimedia**, `R/estimators.R:388 and R/estimators.R:692` at `346039a2f10d332f57a48ec235e7ff5e0c0ab1f6`.
 - Wrong: Both samplers supply a variance estimate to rnorm() as its sd argument. Take the square root, and select the Gaussian deviance for lambda_ix when using a regularization path.
@@ -781,7 +781,7 @@ The first three repositories had no commits in the requested three-month window.
 - Controls: Real ranger/glmnet fits and a fixed normal stream give exact checks; no Monte Carlo acceptance threshold is used. Fits scaled to unit residual variance retain the same output. A two-lambda path uses the matching residual scale. Python separately verifies Var(sqrt(v)Z)=v.
 - Confidence: **high for the reproduced case**. Both affected function bodies match CRAN 0.2.0. This report is restricted to continuous Gaussian/regression responses, as documented by the samplers. Direct pinned functions were loaded with their real dependencies; a full multimedia installation was unavailable.
 
-### SCD-001 — Truncated-Gaussian tail cancellation corrupts likelihoods and copula scores
+### SCD-001 - Truncated-Gaussian tail cancellation corrupts likelihoods and copula scores
 
 - Package / location: **scDesigner**, `scdesigner/src/scdesigner/distributions/zero_inflated_truncated_gaussian.py:133 and :166` at `f991d485b0f91540c9805cdfaa349f98d5d3b956`.
 - Wrong: The float32 normal CDF rounds to zero before log() in the negative tail. Clamping that zero to 1e-30 substitutes a wrong normalizer. The uniformization code also subtracts nearly equal CDFs and adds an epsilon that can dominate the tail probability. Use torch.special.log_ndtr and scipy.stats.truncnorm.cdf.
@@ -915,7 +915,7 @@ Public history was fetched independently through `gh api`, including all open/cl
 
 ---
 
-# Gavin Sherlock — GO::TermFinder
+# Gavin Sherlock - GO::TermFinder
 
 Folder: [friends/sherlock-go-termfinder](https://github.com/rpinho/fixing-research-software/tree/main/cpan-GO-TermFinder)
 
@@ -940,10 +940,10 @@ Independent referee verdicts for GO::TermFinder 0.86, 2026-11-06. Four priority 
 
 The four bugs most worth putting before Ricardo for possible author contact, ranked by effect on real users:
 
-1. **GTF-001 — negations become positive evidence.** This can manufacture significant enrichment from evidence expressly denying the function. Current GAF 2.2 makes this trigger routine for negated annotations. The historical POD describes an older qualifier format, but README directs users to current GO downloads. Report as a modern-format compatibility defect.
-2. **GTF-004 — tied FDR denominators.** Parent and child terms can have identical gene sets, so ties need no unusual input. Users selecting terms by the documented FDR option can receive different decisions for the same p-value cutoff. The package's own example requests FDR.
-3. **GTF-005 — inconsistent background normalization.** IDs and aliases are accepted, and duplicate resolution is documented. The simulated null nevertheless weights raw name slots rather than distinct genes, changing corrected p-values and FDR. The effect is established by exact enumeration, not a difference between noisy simulations.
-4. **GTF-009 — typedef placement empties the ontology.** The OBO API accepts a valid layout that the parser truncates. This can stop an analysis or remove later terms. The failure is often conspicuous, and prevalence in users' actual ontology files was not measured.
+1. **GTF-001 - negations become positive evidence.** This can manufacture significant enrichment from evidence expressly denying the function. Current GAF 2.2 makes this trigger routine for negated annotations. The historical POD describes an older qualifier format, but README directs users to current GO downloads. Report as a modern-format compatibility defect.
+2. **GTF-004 - tied FDR denominators.** Parent and child terms can have identical gene sets, so ties need no unusual input. Users selecting terms by the documented FDR option can receive different decisions for the same p-value cutoff. The package's own example requests FDR.
+3. **GTF-005 - inconsistent background normalization.** IDs and aliases are accepted, and duplicate resolution is documented. The simulated null nevertheless weights raw name slots rather than distinct genes, changing corrected p-values and FDR. The effect is established by exact enumeration, not a difference between noisy simulations.
+4. **GTF-009 - typedef placement empties the ontology.** The OBO API accepts a valid layout that the parser truncates. This can stop an analysis or remove later terms. The failure is often conspicuous, and prevalence in users' actual ontology files was not measured.
 
 This is a technical impact ranking, not a prediction of whether the friend would care. Nothing has been sent to Ricardo's friend or anyone else. The three KNOWN items warrant reuse of existing fixes, not presentation as new discoveries.
 
@@ -989,7 +989,7 @@ Ten local fixes, each with a failing input, captured original output, independen
 
 No overlap was found with Changes, the four archived active RT tickets, the three archived resolved-ticket subjects, or the checked mirror history. **Previously unreported is not established:** live RT returned an AWS challenge; the accessible queue snapshot is from 2021. See [PRIOR_ART.md](https://github.com/rpinho/fixing-research-software/blob/main/cpan-GO-TermFinder/PRIOR_ART.md).
 
-### GTF-001 — Compound NOT qualifiers become positive annotations
+### GTF-001 - Compound NOT qualifiers become positive annotations
 
 - **Location:** `lib/GO/AnnotationProvider/AnnotationParser.pm:583`.
 - **Wrong behavior:** skips only a field equal to `NOT`, retaining valid pipe-separated fields such as `NOT|contributes_to` and `NOT|involved_in`.
@@ -998,7 +998,7 @@ No overlap was found with Changes, the four archived active RT tickets, the thre
 - **Reason / independent check:** [GAF 2.1, column 4](https://geneontology.org/docs/go-annotation-file-gaf-format-2.1/#qualifier-column-4), [GAF 2.2, relation/negation](https://geneontology.org/docs/go-annotation-file-gaf-format-2.2/#relation-column-4). Python splits the field into tokens before constructing annotation sets. Both qualifier orders and GAF 2.2 negation were checked.
 - **Effect:** negative biological evidence can become apparently significant positive enrichment. **Confidence: high.**
 
-### GTF-002 — Alternate GO IDs split a single term's counts
+### GTF-002 - Alternate GO IDs split a single term's counts
 
 - **Location:** `lib/GO/TermFinder.pm:1353–1361`.
 - **Wrong behavior:** `nodeFromId` resolves an alternate ID, but annotation counting keeps the original string rather than the node's primary ID. Genes annotated under primary and alternate IDs are counted separately.
@@ -1007,7 +1007,7 @@ No overlap was found with Changes, the four archived active RT tickets, the thre
 - **Reason / independent check:** [OBO 1.2, alt_id](https://owlcollab.github.io/oboformat/doc/GO.format.obo-1_2.html): alternate IDs refer to the same term. Python maps alternate IDs to primary IDs before set union and exact combinatorics.
 - **Effect:** missed enrichment, split counts, and potentially mismatched returned gene membership. **Confidence: high.**
 
-### GTF-003 — One-hypothesis Bonferroni result omits its corrected p-value
+### GTF-003 - One-hypothesis Bonferroni result omits its corrected p-value
 
 - **Location:** `lib/GO/TermFinder.pm:1578`.
 - **Wrong behavior:** only assigns `CORRECTED_PVALUE` when more than one hypothesis is tested, despite the documented result contract.
@@ -1016,7 +1016,7 @@ No overlap was found with Changes, the four archived active RT tickets, the thre
 - **Reason / independent check:** [Boyle et al. 2004](https://web.stanford.edu/group/sherlocklab/pdfs/TERMFINDER_BOYLE_BIOINFORMATICS_2004.pdf), and local `TermFinder.pm:456–463`: adjusted p = min(1, m p), including m = 1. Python computes this formula independently.
 - **Effect:** API clients receive missing data for a legitimate result; clients relying on the documented field can mis-handle the result. This is an output-contract bug, not an incorrect raw p-value. **Confidence: high.**
 
-### GTF-004 — Tied p-values have different FDR estimates at the same cutoff
+### GTF-004 - Tied p-values have different FDR estimates at the same cutoff
 
 - **Location:** `lib/GO/TermFinder.pm:1977–2012`.
 - **Wrong behavior:** divides expected null discoveries by array rank `i+1`; a cutoff at a tied p-value includes every tied hypothesis, not just the first members of the tie.
@@ -1025,7 +1025,7 @@ No overlap was found with Changes, the four archived active RT tickets, the thre
 - **Reason / independent check:** [Boyle et al. 2004](https://web.stanford.edu/group/sherlocklab/pdfs/TERMFINDER_BOYLE_BIOINFORMATICS_2004.pdf), local POD `TermFinder.pm:473–480, 573–578`: count real hypotheses as good or better than the cutoff. Python recomputes all null p-values from each recorded draw, then counts all real hypotheses at the cutoff.
 - **Effect:** reported FDR depends on GO-ID tie ordering and can be inflated for early members of a tie. **Confidence: high.** This package implements a simulation estimator, not BH; replacing it with BH would change the method. A separate BH comparison is in `checks/coverage.json`.
 
-### GTF-005 — Duplicate background names/aliases bias simulation sampling
+### GTF-005 - Duplicate background names/aliases bias simulation sampling
 
 - **Location:** `lib/GO/TermFinder.pm:1774`.
 - **Wrong behavior:** background counts resolve and de-duplicate gene IDs, but the simulation pool uses the raw supplied names. A gene listed by ID and alias occupies two sampling slots; nominal two-gene draws can collapse to one gene.
@@ -1034,7 +1034,7 @@ No overlap was found with Changes, the four archived active RT tickets, the thre
 - **Reason / independent check:** [Boyle et al. 2004](https://web.stanford.edu/group/sherlocklab/pdfs/TERMFINDER_BOYLE_BIOINFORMATICS_2004.pdf): simulations sample gene sets from the background. Python independently enumerates subsets of four distinct genes. With the unchanged random sampler and seed 17, corrected p is 0.308 before and 0.329 after; the patched output exactly matches the canonical unique-ID population. Unique-background normal control is unchanged.
 - **Effect:** simulation-corrected p-values and FDR can depend on redundant spellings in the background. This differs from the index-sampling algorithm bias fixed in 0.83. **Confidence: high.**
 
-### GTF-006 — Extra anonymous genes inflate direct aspect annotations
+### GTF-006 - Extra anonymous genes inflate direct aspect annotations
 
 - **Location:** `lib/GO/TermFinder.pm:379`.
 - **Wrong behavior:** after replacing aspect counts with direct annotations, adds every extra gene implied by `totalNumGenes` back to that direct count.
@@ -1043,7 +1043,7 @@ No overlap was found with Changes, the four archived active RT tickets, the thre
 - **Reason / independent check:** 0.80 Changes and local `TermFinder.pm:1227–1232, 1288–1297, 1304–1320` specify that only direct aspect annotations are tested. [GAF, GO ID](https://geneontology.org/docs/go-annotation-file-gaf-format-2.1/#go-id-column-5) identifies the annotated term; no annotation row exists for these anonymous genes. Python counts direct rows and independently expands the denominator with unannotated entities.
 - **Effect:** direct aspect enrichment can disappear when the user correctly supplies a larger total gene count. Other term counts in the normal input remain unchanged. **Confidence: high for inconsistency with the implemented direct-annotation definition.**
 
-### GTF-007 — Obsolete status depends on tag order
+### GTF-007 - Obsolete status depends on tag order
 
 - **Location:** `lib/GO/OntologyProvider/OboParser.pm:310, 320`.
 - **Wrong behavior:** `namespace` resets validity to true, resurrecting a term whose earlier tag was `is_obsolete: true`.
@@ -1052,7 +1052,7 @@ No overlap was found with Changes, the four archived active RT tickets, the thre
 - **Reason / independent check:** [OBO 1.2, is_obsolete and serializer conventions](https://owlcollab.github.io/oboformat/doc/GO.format.obo-1_2.html). Parser acceptance must not depend on suggested serializer tag order. Python collects all stanza tags before filtering obsolete terms.
 - **Effect:** obsolete terms can enter the graph and enrichment analysis with valid alternative tag layouts. **Confidence: high.**
 
-### GTF-008 — Ignoring an ambiguous alias deletes the preceding valid gene
+### GTF-008 - Ignoring an ambiguous alias deletes the preceding valid gene
 
 - **Location:** `lib/GO/TermFinder.pm:1111–1123, 1176–1198`.
 - **Wrong behavior:** ambiguous-alias branch neither resets the previous `$databaseId` nor skips subsequent duplicate handling. That handling pops the most recently accepted gene.
@@ -1061,7 +1061,7 @@ No overlap was found with Changes, the four archived active RT tickets, the thre
 - **Reason / independent check:** the documented ambiguity policy in local `TermFinder.pm:1109–1118` excludes the ambiguous alias; it does not authorize deleting another gene. Python constructs the name-to-ID relation independently and excludes names with multiple targets.
 - **Effect:** list-order-dependent sample size, lost enrichment, and wrong gene membership. Distinct from RT #77197, which concerns case-insensitive standard-name lookup. **Confidence: high.**
 
-### GTF-009 — Typedef stanzas terminate the entire ontology parse
+### GTF-009 - Typedef stanzas terminate the entire ontology parse
 
 - **Location:** `lib/GO/OntologyProvider/OboParser.pm:285`.
 - **Wrong behavior:** stops at the first `[Typedef]`, ignoring all later terms.
@@ -1070,7 +1070,7 @@ No overlap was found with Changes, the four archived active RT tickets, the thre
 - **Reason / independent check:** [OBO 1.2, stanza conventions](https://owlcollab.github.io/oboformat/doc/GO.format.obo-1_2.html) actually recommends typedefs before terms. Python discovers term stanzas independently of typedef placement.
 - **Effect:** a correctly formatted ontology can load as an empty or incomplete graph. **Confidence: high.**
 
-### GTF-010 — Cyclic ontology input causes uncontrolled recursion
+### GTF-010 - Cyclic ontology input causes uncontrolled recursion
 
 - **Location:** `lib/GO/OntologyProvider/OboParser.pm:616–630`.
 - **Wrong behavior:** recursively extends paths without detecting revisited nodes.
@@ -1142,7 +1142,7 @@ Targeted web searches for GO-TermFinder with NOT qualifiers, alternate IDs, FDR 
 
 ---
 
-# Marcel Salathé — COVID-Twitter-BERT and lab repos
+# Marcel Salathé - COVID-Twitter-BERT and lab repos
 
 Folder: [friends/salathe-covid-twitter-bert](friends/salathe-covid-twitter-bert)
 
@@ -1165,11 +1165,11 @@ All six failures reproduced from independently downloaded, unpatched pinned sour
 
 ### Ranked for Ricardo to read before any author contact
 
-1. **CT001 — prediction input construction.** A single over-budget line can abort a whole mixed prediction batch. Reproduced at the shipped 96-token setting, not just an artificial small budget. It also appears unchanged in the README-linked TensorFlow notebook's prediction helper. This affects the repository's TensorFlow input code; it does not establish a failure of Hugging Face's tokenizer or model.
-2. **CT003 — numeric-label data preparation.** Numeric class labels are a normal representation in the documented TSV schema, which imposes no alphabetic-label restriction. The actual main/processor/converter fails with `KeyError`, whereas the matching textual-label control writes valid records. This blocks preparing a user's dataset, rather than silently changing a paper score.
-3. **FR001 — product IDs discarded.** Every nonempty-ID detail call takes the same path, including the demo linked from the API docs. This is a direct failure of the example's principal lookup operation. Its reach is limited to this bundled alpha JavaScript client; no server-side API defect is established.
-4. **CT002 — ineffective default cleaning option.** The promise to remove Unicode category So is explicit in CLI help and the README command. The comparison is always false. Common emoji are converted earlier, so the independently demonstrated residual symbols are a narrower case; no checkpoint-quality improvement is asserted.
-5. **FR002 — scalar include throws.** Reproducible through the public `Endpoint.product` method, consistent with the helper's stated value-or-list contract, but absent from the bundled demo and with a simple array workaround. Report alongside FR001 if the example is to be maintained.
+1. **CT001 - prediction input construction.** A single over-budget line can abort a whole mixed prediction batch. Reproduced at the shipped 96-token setting, not just an artificial small budget. It also appears unchanged in the README-linked TensorFlow notebook's prediction helper. This affects the repository's TensorFlow input code; it does not establish a failure of Hugging Face's tokenizer or model.
+2. **CT003 - numeric-label data preparation.** Numeric class labels are a normal representation in the documented TSV schema, which imposes no alphabetic-label restriction. The actual main/processor/converter fails with `KeyError`, whereas the matching textual-label control writes valid records. This blocks preparing a user's dataset, rather than silently changing a paper score.
+3. **FR001 - product IDs discarded.** Every nonempty-ID detail call takes the same path, including the demo linked from the API docs. This is a direct failure of the example's principal lookup operation. Its reach is limited to this bundled alpha JavaScript client; no server-side API defect is established.
+4. **CT002 - ineffective default cleaning option.** The promise to remove Unicode category So is explicit in CLI help and the README command. The comparison is always false. Common emoji are converted earlier, so the independently demonstrated residual symbols are a narrower case; no checkpoint-quality improvement is asserted.
+5. **FR002 - scalar include throws.** Reproducible through the public `Endpoint.product` method, consistent with the helper's stated value-or-list contract, but absent from the bundled demo and with a simple array workaround. Report alongside FR001 if the example is to be maintained.
 
 **PV001 is not on the author shortlist.** Its one-iteration failure is real and would otherwise be CONFIRMED-MINOR, but known upstream EOF-loss and empty-list-export reports must accompany it. No inference is made about whether Marcel would care; Ricardo reads first, then the friend decides. Nobody has been contacted.
 
@@ -1201,7 +1201,7 @@ The documented CT-BERT TensorFlow 2.2 install fails on this Mac. The independent
 
 _Source: [friends/salathe-covid-twitter-bert/REPOSITORIES.md](friends/salathe-covid-twitter-bert/REPOSITORIES.md)_
 
-## Public-repository survey — 2026-11-06
+## Public-repository survey - 2026-11-06
 
 Surveyed all 93 public repositories returned by the GitHub organization endpoint (one page of 100). Screened repository descriptions and available READMEs, and inspected paper/manuscript links. Historical `salathegroup` repository URLs resolve into `digitalepidemiologylab`; both old account listing endpoints return 404. See the saved API responses in `survey/`.
 
@@ -1209,9 +1209,9 @@ Surveyed all 93 public repositories returned by the GitHub organization endpoint
 
 ### Selected runnable projects
 
-1. **COVID-Twitter-BERT — 184 stars, 28 forks.** Highest-starred qualifying project; ships tokenization, preprocessing, training and inference code. Test input preparation and label handling without downloading the large model.
-2. **PlantVillage analysis — 107 stars, 78 forks.** Runnable Caffe configurations and analysis scripts, explicitly the paper’s code release. Test analysis on tiny logs/HDF5 data without training Caffe.
-3. **FoodRepo API — 63 stars, 6 forks.** The paper cites this repository’s executable client examples. It includes runnable JavaScript, Python, R and Ruby, in addition to dumps; it is not a data-only repository. Test request construction with a local XHR recorder, requiring no API account.
+1. **COVID-Twitter-BERT - 184 stars, 28 forks.** Highest-starred qualifying project; ships tokenization, preprocessing, training and inference code. Test input preparation and label handling without downloading the large model.
+2. **PlantVillage analysis - 107 stars, 78 forks.** Runnable Caffe configurations and analysis scripts, explicitly the paper’s code release. Test analysis on tiny logs/HDF5 data without training Caffe.
+3. **FoodRepo API - 63 stars, 6 forks.** The paper cites this repository’s executable client examples. It includes runnable JavaScript, Python, R and Ruby, in addition to dumps; it is not a data-only repository. Test request construction with a local XHR recorder, requiring no API account.
 
 VaxGame has 85 stars/40 forks but its README identifies an outreach game developed by Ellsworth Campbell, and the paper search did not establish a Salathé-authored paper tied to this code. It is excluded on that evidence limit, not because of a guess about interest. The 59-star PlantVillage dataset is a data release. Neither outranks FoodRepo among established runnable paper-linked candidates.
 
@@ -1251,7 +1251,7 @@ VaxGame has 85 stars/40 forks but its README identifies an outreach game develop
 
 The UHS manuscript is saved at `survey/UHS-Analysis/paper.tex`; its title/authors and DOI are in that source. The Collocation association uses the named collocation method, the matching released scripts/data, and the source paper. Missing root READMEs are preserved as API 404 responses, not treated as evidence of absence of code.
 
-### Related code/components — indirect paper associations
+### Related code/components - indirect paper associations
 
 These project links are weaker than explicit paper data/code citations and do not alter the top-three selection.
 
@@ -1359,7 +1359,7 @@ Six defects, six private fixes. The three selected repositories, paper links, st
 
 These are software-correctness findings. **NEW: no** under the stated paper-result definition: no printed benchmark number was beaten, open research problem settled, or scientific prediction tested on new data. No claim is made that the original paper results change. No training, large checkpoint download, authenticated FoodRepo request, or public write occurred.
 
-### CT001 — prediction truncation reserves the special tokens with the wrong sign
+### CT001 - prediction truncation reserves the special tokens with the wrong sign
 
 - **Repo / pin:** `digitalepidemiologylab/covid-twitter-bert` @ `86909698f104525b13d8ab0e22ae666e264ac5c6`.
 - **File:line:** [`run_predict.py:77`](https://github.com/digitalepidemiologylab/covid-twitter-bert/blob/86909698f104525b13d8ab0e22ae666e264ac5c6/run_predict.py#L77).
@@ -1370,7 +1370,7 @@ These are software-correctness findings. **NEW: no** under the stated paper-resu
 - **Effect:** overlength single-text, interactive and text-file prediction inputs violate the classifier's configured shapes. This can prevent predictions; it is not a measured change to a paper score. Real TensorFlow tensors and the exact pinned BERT tokenizer were used, with no model weights.
 - **Confidence:** high for the input-construction defect. Full BERT/cloud inference was not run.
 
-### CT002 — the Unicode-symbol removal option silently removes nothing
+### CT002 - the Unicode-symbol removal option silently removes nothing
 
 - **Repo / pin:** `covid-twitter-bert` @ `86909698f104525b13d8ab0e22ae666e264ac5c6`.
 - **File:line:** [`utils/preprocess.py:69`](https://github.com/digitalepidemiologylab/covid-twitter-bert/blob/86909698f104525b13d8ab0e22ae666e264ac5c6/utils/preprocess.py#L69).
@@ -1381,7 +1381,7 @@ These are software-correctness findings. **NEW: no** under the stated paper-resu
 - **Effect:** users requesting symbol removal receive different model input text from the documented cleaning policy. Fixing this changes affected preprocessing and requires keeping training and inference preprocessing consistent; no benefit to an existing trained checkpoint is asserted.
 - **Confidence:** high. The repro imports the actual preprocessing module; it restores only the documented Python-3.8 HTML-unescape API on the host Python 3.9.
 
-### CT003 — numeric TSV class labels crash TFRecord generation
+### CT003 - numeric TSV class labels crash TFRecord generation
 
 - **Repo / pin:** `covid-twitter-bert` @ `86909698f104525b13d8ab0e22ae666e264ac5c6`.
 - **File:line:** [`preprocess/create_finetune_data.py:145`](https://github.com/digitalepidemiologylab/covid-twitter-bert/blob/86909698f104525b13d8ab0e22ae666e264ac5c6/preprocess/create_finetune_data.py#L145), feeding the mapping at lines 150–155 and `TextClassificationProcessor._create_examples`.
@@ -1392,7 +1392,7 @@ These are software-correctness findings. **NEW: no** under the stated paper-resu
 - **Effect:** a common binary/numeric classification dataset cannot reach fine-tuning through the supplied preparation script. This is a data-preparation crash, not proof that the published datasets or scores were affected.
 - **Confidence:** high. The repro runs the actual `main`, processor and pinned converter, and reads the serialized TFRecords. Runtime substitutions are documented in the repro README.
 
-### FR001 — JavaScript product-detail requests omit the requested product ID
+### FR001 - JavaScript product-detail requests omit the requested product ID
 
 - **Repo / pin:** `digitalepidemiologylab/foodrepo_api` @ `61b437d948e6c21acfedcc49aa8ff6dde2a1b945`.
 - **File:line:** [`v3/code/javascript/foodrepo_api_v3.js:114`](https://github.com/digitalepidemiologylab/foodrepo_api/blob/61b437d948e6c21acfedcc49aa8ff6dde2a1b945/v3/code/javascript/foodrepo_api_v3.js#L114).
@@ -1403,7 +1403,7 @@ These are software-correctness findings. **NEW: no** under the stated paper-resu
 - **Effect:** callers and the bundled demo fail to retrieve the requested product detail and may receive a collection or an error instead. The observed defect is request construction; live server behavior and any paper-level effect were not tested.
 - **Confidence:** high.
 
-### FR002 — a scalar include option crashes the JavaScript client
+### FR002 - a scalar include option crashes the JavaScript client
 
 - **Repo / pin:** `foodrepo_api` @ `61b437d948e6c21acfedcc49aa8ff6dde2a1b945`.
 - **File:line:** [`v3/code/javascript/foodrepo_api_v3.js:27`](https://github.com/digitalepidemiologylab/foodrepo_api/blob/61b437d948e6c21acfedcc49aa8ff6dde2a1b945/v3/code/javascript/foodrepo_api_v3.js#L27).
@@ -1414,7 +1414,7 @@ These are software-correctness findings. **NEW: no** under the stated paper-resu
 - **Effect:** a supported option form aborts before any request, preventing data retrieval. This patch is intentionally independent of FR001: its detail URL still has FR001's separate defect unless both patches are applied.
 - **Confidence:** high for the helper's explicitly stated scalar/list contract. The JavaScript file describes itself as an alpha draft; no official deployed-client usage is asserted.
 
-### PV001 — a one-iteration Caffe log loses its output rows and crashes CSV export
+### PV001 - a one-iteration Caffe log loses its output rows and crashes CSV export
 
 - **Repo / pin:** `digitalepidemiologylab/plantvillage_deeplearning_paper_analysis` @ `90dd7555352a77e427918c124306780e0951f46d`.
 - **File:line:** [`googLeNet/color-80-20/finetune/results/parse_log.py:132`](https://github.com/digitalepidemiologylab/plantvillage_deeplearning_paper_analysis/blob/90dd7555352a77e427918c124306780e0951f46d/googLeNet/color-80-20/finetune/results/parse_log.py#L132) (missing EOF flush); CSV export fails at line 219. The same parser is copied into 62 experiment folders, listed in the repro.
@@ -1425,7 +1425,7 @@ These are software-correctness findings. **NEW: no** under the stated paper-resu
 - **Effect:** short/debug/interrupted single-iteration runs cannot produce their analysis CSVs through the bundled parser. No effect on the published full-run results is demonstrated; the full archived run is explicitly unchanged.
 - **Confidence:** high for the parser defect. Python-2 print syntax is converted in memory; the parsing logic is unchanged. Caffe itself and model training were not run.
 
-## Suspected — not included in the confirmed count
+## Suspected - not included in the confirmed count
 
 - **CT-BERT training versus direct-text inference preprocessing:** `create_finetune_data.py` calls `preprocess_bert`, while `run_predict.py`'s text paths tokenize their input directly. This suggests that raw handles/URLs may be represented differently unless the caller already preprocesses them. No matched small trained checkpoint with an established raw-input contract was available under the checkpoint limit; no prediction failure or numerical effect was demonstrated, and no patch is supplied.
 - **PlantVillage external-image preprocessing:** `googLeNet/segmented-80-20/test_bing/test_bing.prototxt` references an external-test mean file, while its training configuration references the PlantVillage mean. The means, original HDF5 predictions and weights are not released here. Different file paths alone do not prove different means or changed predictions. No confirmed bug or paper correction is claimed.
@@ -1440,7 +1440,7 @@ None of the six confirmed failures was described in the selected repositories' s
 
 ---
 
-# Victor Garcia — the NK-CTL model, VB10
+# Victor Garcia - the NK-CTL model, VB10
 
 Folder: [friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb10](friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb10)
 
@@ -1448,7 +1448,7 @@ Folder: [friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb10](friends/victor-g
 
 _Source: [friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb10/CLAIM.md](friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb10/CLAIM.md)_
 
-## Claim victor_VB10 — sharp hyperbolic stable-equilibrium capacity
+## Claim victor_VB10 - sharp hyperbolic stable-equilibrium capacity
 
 Status: exact within-run checks PASS; separate referee and Fable/Opus TASTE pending. This is a mathematical claim about a Garcia coauthored paper, not a priority or biological claim.
 
@@ -1523,7 +1523,7 @@ physiological bounds for every parameter.
 
 _Source: [friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb10/PRIOR_ART.md](friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb10/PRIOR_ART.md)_
 
-## Independent referee source log — 2026-11-02
+## Independent referee source log - 2026-11-02
 
 Created before referee code or construction. This is a falsification review,
 not a priority assessment. No optimization scoreboard applies to this theorem.
@@ -1589,7 +1589,7 @@ No novelty, priority, or author-interest assessment is attempted.
 
 ---
 
-# Victor Garcia — the NK-CTL model, VB25
+# Victor Garcia - the NK-CTL model, VB25
 
 Folder: [friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb25](friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb25)
 
@@ -1597,7 +1597,7 @@ Folder: [friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb25](friends/victor-g
 
 _Source: [friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb25/CLAIM.md](friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb25/CLAIM.md)_
 
-## VB25 — global dynamics at the printed fixed rates
+## VB25 - global dynamics at the printed fixed rates
 
 Candidate claim, 2026-11-02T17:29:54Z. Please independently audit the analytic proof as well as rebuilding the certificates. No novelty, physiological, treatment or author-interest judgement is requested from the mechanical referee. Opus/Fable TASTE separately decides those questions. This is the harder target explicitly selected in victor_VB10/TASTE.md; the old count claim stays closed NON-SEND.
 
@@ -1672,7 +1672,7 @@ Follow-up and final refresh, 2026-11-02 17:42 UTC:
 
 ---
 
-# Victor Garcia — the NK-CTL model, VB31
+# Victor Garcia - the NK-CTL model, VB31
 
 Folder: [friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb31](friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb31)
 
@@ -1680,7 +1680,7 @@ Folder: [friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb31](friends/victor-g
 
 _Source: [friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb31/CLAIM.md](friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb31/CLAIM.md)_
 
-## VB31 — global convergence through growth2
+## VB31 - global convergence through growth2
 
 Submitted 2026-11-02T20:08:43.997540+00:00. Internal exact/source/archive checks PASS; separate mechanical VERDICT and Opus5.5/Fable5.1TASTE requested. This is the externalVB28/VB30harderbar, not a novelty/priority judgment bySol.
 
@@ -1728,7 +1728,7 @@ NEXT BAR: certify the same convergence statement throughout an explicit ±1% box
 
 _Source: [friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb31/PRIOR_ART.md](friends/victor-garcia-nk-ctl/nk-ctl-note/referee-vb31/PRIOR_ART.md)_
 
-## Prior-art/source audit — 2026-11-02
+## Prior-art/source audit - 2026-11-02
 
 Scope: independent referee of the stated fixed-Table-3 global convergence theorem, not a novelty judgment.
 
@@ -1759,7 +1759,7 @@ Final source rechecks and their limitations are recorded in `final_public_receip
 
 ---
 
-# Victor Garcia — the R script, line 35
+# Victor Garcia - the R script, line 35
 
 Folder: [friends/victor-garcia-nk-ctl/script-line-35](friends/victor-garcia-nk-ctl/script-line-35)
 
@@ -1771,7 +1771,7 @@ _Source: [friends/victor-garcia-nk-ctl/script-line-35/BUGS.md](friends/victor-ga
 
 Five confirmed defects, grouped by cause. The target script is unchanged in `source/`; its MD5 matches the supplied frozen copy. INVENTORY.md lists all ten files. COMPARISON.md gives the paper comparison, parameter ambiguities, figure evidence and scientific limits. Original line numbers are used throughout. Reproduce one bug with `sh repro/<ID>/run.sh` from this directory; the saved R/Python outputs and minimal patch are in each folder.
 
-### B03 — Squared NK stimulation denominator changes the model and Fig. A2
+### B03 - Squared NK stimulation denominator changes the model and Fig. A2
 
 **Line:** 35, `parameters$hg + T_w^2`. **Paper:** Eqs. 22 and 76 require κbn+T, as does the script's own comment at line 31.
 
@@ -1802,13 +1802,13 @@ B03's numerical headline survives independent recomputation. The exact Fig. A2 s
 
 | Bug | Verdict |
 |---|---|
-| B03 — squared NK denominator | CONFIRMED WITH CAVEATS |
+| B03 - squared NK denominator | CONFIRMED WITH CAVEATS |
 
-### B03 — CONFIRMED WITH CAVEATS (priority)
+### B03 - CONFIRMED WITH CAVEATS (priority)
 
 **Call sentence:** “The archived NK formula uses T² where both printed equations use T, and at σ=1000, k=10⁻⁵, c=0.001 that change creates a stable tumor state absent from the printed model.”
 
-**Strongest objection Victor could raise:** The paper never uniquely specifies σ and k for Fig. A2, the T² code could be an exploratory variant, and the printed model still supports bistability elsewhere—including at c=0.001 if σ=600—so this does not refute the general biological conclusion or the separate base-model treatment results.
+**Strongest objection Victor could raise:** The paper never uniquely specifies σ and k for Fig. A2, the T² code could be an exploratory variant, and the printed model still supports bistability elsewhere - including at c=0.001 if σ=600 - so this does not refute the general biological conclusion or the separate base-model treatment results.
 
 **What survived:** Independently read line 35 and primary Eqs. 22/76; the script's own comments agree with the linear denominator. The paper describes a maximum proliferation rate and saturation coefficient, not a declining T/(κ+T²) response. Our exact-rational root isolation and full Jacobians reproduce T=17404.7359049 (saddle), T=19762510.0178169 (stable), and T=0 (stable) for the squared version; the printed model has only stable T=0 at the specified point. The lower boundary is 0.000514 in both; upper folds are 0.00102628890913447 (squared) and 0.000728393687513285 (printed), a 29.02645% decrease.
 
@@ -1816,7 +1816,7 @@ B03's numerical headline survives independent recomputation. The exact Fig. A2 s
 
 ---
 
-# Victor Garcia — codon-rate preprint, Fig 2B
+# Victor Garcia - codon-rate preprint, Fig 2B
 
 Folder: [friends/victor-garcia-nk-ctl/nmds-fig2b](friends/victor-garcia-nk-ctl/nmds-fig2b)
 
@@ -2084,7 +2084,7 @@ comparison only. Established Kruskal/MASS methods receive full credit.
 
 ---
 
-# Victor Garcia — codon-rate preprint, Fig 2C
+# Victor Garcia - codon-rate preprint, Fig 2C
 
 Folder: [friends/victor-garcia-nk-ctl/nmds-fig2c](friends/victor-garcia-nk-ctl/nmds-fig2c)
 
@@ -2356,7 +2356,7 @@ was run by this referee.
 
 ---
 
-# Victor Garcia — the Danish forecast
+# Victor Garcia - the Danish forecast
 
 Folder: [friends/victor-garcia-nk-ctl/danish-forecast](friends/victor-garcia-nk-ctl/danish-forecast)
 
@@ -2523,7 +2523,7 @@ Nothing here is from scratch. Each repository carries its own references; this l
 - Müller, Salathé and Kummervold, COVID-Twitter-BERT, [arXiv:2005.07503](https://arxiv.org/abs/2005.07503).
 - Garcia, Bonhoeffer and Fu, *J. Theor. Biol.* 2020, [doi:10.1016/j.jtbi.2020.110185](https://doi.org/10.1016/j.jtbi.2020.110185).
 - pyglmnet, [glm-tools/pyglmnet](https://github.com/glm-tools/pyglmnet); multimedia, structSSI and miniLNM on CRAN.
-- Anthropic Economics, [AI for scientific discovery: how researchers use Claude](https://www.anthropic.com/research/how-researchers-use-claude), November 5, 2026 — the per-field numbers the retro uses.
+- Anthropic Economics, [AI for scientific discovery: how researchers use Claude](https://www.anthropic.com/research/how-researchers-use-claude), November 5, 2026 - the per-field numbers the retro uses.
 - Pinho, Garcia and Feldman, *PLOS ONE* 2015, [doi:10.1371/journal.pone.0119972](https://doi.org/10.1371/journal.pone.0119972); Pinho, Garcia, Irimia and Feldman, *PLoS Comput Biol* 2014, [doi:10.1371/journal.pcbi.1003916](https://doi.org/10.1371/journal.pcbi.1003916).
 
 Thanks to Arc Institute, to Adaptyv Bio and Anthropic for funding experimental validation, and to the scientists above for letting an outsider's agents read their code.

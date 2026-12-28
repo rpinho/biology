@@ -12,11 +12,11 @@ worth keeping:
 1. **The method validates.** The single family that survives multiple-testing correction is
    **DUF262** (odds ratio ≈ 224, Fisher *p* = 2.2 × 10⁻¹¹, BH *q* = 7.4 × 10⁻⁹, seen near defense
    genes in **6 different genera**). DUF262 is the well-known **GmrSD/BREX-associated nuclease
-   domain** — a *bona fide* anti-phage component (66 prior Europe PMC papers link it to phage
+   domain** - a *bona fide* anti-phage component (66 prior Europe PMC papers link it to phage
    defense). Recovering it as the #1 hit from a blind scan is a working positive control.
 2. **The pipeline caught its own false positive.** An earlier run flagged **DUF808** as a novel,
    FDR-significant lead (*q* = 7 × 10⁻⁶, "only 2 papers ever"). Verification showed the entire
-   signal was an artifact — see *False positive caught* below. It is **not** a discovery and is
+   signal was an artifact - see *False positive caught* below. It is **not** a discovery and is
    **not** in the final candidate list.
 3. **No novel family passes the bar.** After tightening the anchor vocabulary and requiring
    presence in ≥2 genera, **0 of 6** enriched candidates are both FDR-significant *and*
@@ -35,13 +35,13 @@ components.
 1. **Genomes (real).** 30 complete RefSeq bacterial chromosomes, phylogenetically diverse
    (Proteobacteria, Firmicutes, Actinobacteria, Bacteroidetes, Cyanobacteria, Thermotogae), listed
    in `results/genomes_manifest.tsv`. For each we pulled the **NCBI feature table** via EUtils
-   (`efetch?db=nuccore&rettype=ft`) — one bounded call per genome, throttled to <3 req/s.
+   (`efetch?db=nuccore&rettype=ft`) - one bounded call per genome, throttled to <3 req/s.
 2. **Anchors.** Each CDS product is classified by curated regex vocabulary:
-   - **Defense anchors** — RM, CRISPR-Cas, CBASS, Thoeris, Gabija + other clearly-named anti-phage
+   - **Defense anchors** - RM, CRISPR-Cas, CBASS, Thoeris, Gabija + other clearly-named anti-phage
      systems (359 anchors total).
-   - **Housekeeping anchors** — ribosomal proteins, gyrA/B, rpoB/C, aminoacyl-tRNA synthetases,
-     dnaA, chaperones (3,048 anchors) — genome-dispersed, defense-poor controls.
-   - **Candidate families** — any product carrying a `DUF####`/`UPF###` token.
+   - **Housekeeping anchors** - ribosomal proteins, gyrA/B, rpoB/C, aminoacyl-tRNA synthetases,
+     dnaA, chaperones (3,048 anchors) - genome-dispersed, defense-poor controls.
+   - **Candidate families** - any product carrying a `DUF####`/`UPF###` token.
 3. **Neighborhoods.** A gene is "in a defense neighborhood" if its midpoint is within **5 kb** of
    any defense anchor (same genome); likewise for housekeeping. Genes in *both* are dropped
    (ambiguous), giving a clean two-group comparison.
@@ -68,7 +68,7 @@ neighborhoods, 15,440 in housekeeping neighborhoods, **332 uncharacterized famil
 
 | Family | OR | Fisher *p* | BH *q* | genomes | genera | Europe PMC (defense / total) | Verdict |
 |--------|----:|-----------:|-------:|:-------:|:------:|:----------------------------:|---------|
-| **DUF262** | 224 | 2.2e-11 | **7.4e-09** | 6 | 6 | 66 / 69 | **Known** — GmrSD/BREX nuclease (positive control ✓) |
+| **DUF262** | 224 | 2.2e-11 | **7.4e-09** | 6 | 6 | 66 / 69 | **Known** - GmrSD/BREX nuclease (positive control ✓) |
 | DUF1127 | 32 | 2.4e-03 | 0.31 | 4 | 2 | 24 / 38 | Not FDR-sig; well-studied |
 | DUF4942 | 53 | 7.4e-03 | 0.31 | 2 | 2 | 5 / 7 | Not FDR-sig; literature-linked |
 | DUF1852 | 53 | 7.4e-03 | 0.31 | 2 | 2 | 7 / 10 | Not FDR-sig; literature-linked |
@@ -83,12 +83,12 @@ An intermediate run reported **DUF808** as the standout novel lead: *q* = 7 × 1
 defense anchors in 9 genomes, only 2 Europe PMC papers total (neither about defense). Before writing
 it up, two checks were run:
 
-- **Anchor sanity.** Every DUF808 "defense neighbor" was the protein **`DsrB`** — matched by the
+- **Anchor sanity.** Every DUF808 "defense neighbor" was the protein **`DsrB`** - matched by the
   regex token `dsr[ab]` intended for the *Dsr* anti-phage system. But enterobacterial `dsrB` is an
   unrelated conserved core gene sitting next to `yedI` (DUF808); it is **not** the Dsr defense
   system. A name-only false match.
 - **Phylogenetic independence.** All 8–9 "genomes" were Enterobacteriaceae carrying the *same*
-  conserved `yedI`–`dsrB` locus — one ancestral locus counted ~8× as if independent.
+  conserved `yedI`–`dsrB` locus - one ancestral locus counted ~8× as if independent.
 
 Fixes applied and re-run: the ambiguous `dsr[ab]` token was removed from the defense vocabulary, and
 a **≥2-distinct-genera** requirement was added to the candidate filter. DUF808 correctly disappears.
@@ -97,7 +97,7 @@ By contrast the DUF262 control spans 6 genera and is immune to both issues.
 ## Limitations (these bound the claim hard)
 
 - **Annotation-anchored recall bias.** Anchors come from RefSeq *product names*, which label RM and
-  CRISPR well but under-annotate CBASS/Thoeris/Gabija — exactly the loci where new DUFs hide. A real
+  CRISPR well but under-annotate CBASS/Thoeris/Gabija - exactly the loci where new DUFs hide. A real
   campaign must call defense systems with **DefenseFinder/PADLOC HMMs**, not keyword regex. Those
   tools were **not** installed/run here.
 - **Family detection via product string**, not HMM profiles, so a DUF present under a different

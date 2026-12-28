@@ -1,11 +1,11 @@
-import json, time, threading, requests, hashlib, gzip, sys
+import json, os, time, threading, requests, hashlib, gzip, sys
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from urllib.parse import urlencode
 from collections import defaultdict
 
-orig=Path('os.environ.get('ORPHAN_MICROPROTEINS_ORIG', '.')')
+orig=Path(os.environ.get('ORPHAN_MICROPROTEINS_ORIG', '.'))
 source=orig/'work/orfs_pccr.json'
 def dump(f,x):
     Path(f).write_text(json.dumps(x,indent=2)+'\n')
