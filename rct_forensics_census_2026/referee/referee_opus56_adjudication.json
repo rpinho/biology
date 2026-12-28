@@ -1,0 +1,2503 @@
+{
+  "check_1": [
+    {
+      "pmcid": "PMC10589235",
+      "nct_id": "NCT02435758",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "EST_OUTSIDE_CI",
+      "verbatim_proof": "Table 2, column 'Exp-group, 3-y DFS (95% CI), %', TNM stage I: 93.8(0.04\u201385.7)",
+      "rationale": "Blue: the prose independently gives 93.8% for stage I, and the column is explicitly a 95% CI, so this is not a range or a parser error. Red: 93.8 lies above the printed upper bound of 85.7, and every other row in the column is coherent, which is consistent with a misplaced or mistyped entry."
+    },
+    {
+      "pmcid": "PMC11031685",
+      "nct_id": "NCT04191837",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "EST_OUTSIDE_CI",
+      "verbatim_proof": "Table 2, column 'Difference between groups in change from baseline (95% CI)', Week 12: 0.03 (0.003 to 0.01)",
+      "rationale": "Blue: rounding cannot explain it, because 0.03 rounds from at least 0.025 and the upper bound of 0.01 rounds from less than 0.015. Red: the labeled between-group difference lies strictly above its labeled 95% CI, consistent with a typographical error in a bound. Adjudicated from the dossier extract."
+    },
+    {
+      "pmcid": "PMC11251468",
+      "nct_id": "NCT03740971",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "CI_SCALE_MISMATCH",
+      "verbatim_proof": "nonhypertension group: OR 1.48 [95% CI 0.12\u20130.66], p = 0.005",
+      "rationale": "Blue: the bounds match the log-odds scale (ln 1.13 = 0.12, ln 1.93 = 0.66), and Table 1 gives the coherent 1.48 (1.13 to 1.93). Red: the prose labels them as the 95% CI of the OR, so the OR lies outside its stated CI and the text conflicts with the paper's own tables in three places; this is a scale-reporting discrepancy, not evidence of a wrong underlying result."
+    },
+    {
+      "pmcid": "PMC11582663",
+      "nct_id": "NCT04482543",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "INVERTED_CI_SIGN",
+      "verbatim_proof": "(mean difference: -0.56, 95% CI: 1.00 to -0.11, P = 0.014)",
+      "rationale": "Blue: a dropped minus sign (-1.00 to -0.11) would restore coherence, but 'to' is the separator, so no range hyphen is involved. Red: as printed, the lower bound exceeds the upper bound and -0.56 is outside the interval in either order. Adjudicated from the dossier extract."
+    },
+    {
+      "pmcid": "PMC11664355",
+      "nct_id": "NCT02786030",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "INVERTED_CI_TYPO",
+      "verbatim_proof": "second year (OR 1.71, 95% CI 11.08 to 2.70)",
+      "rationale": "Blue: this is probably an extra digit for 1.08, but the values are clearly labeled as an OR and its 95% CI. Red: the printed lower bound of 11.08 exceeds the upper bound of 2.70, and 1.71 is outside the interval in either order. Adjudicated from the dossier extract."
+    },
+    {
+      "pmcid": "PMC11781092",
+      "nct_id": "NCT01813435",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "EST_OUTSIDE_CI",
+      "verbatim_proof": "Table 3, column 'HR (95% CI)', BARC 3 and 5 bleedings: 3.38 (2.27 to 2.27)",
+      "rationale": "Blue: the upper bound appears to be a duplicate of the lower bound, and the column is explicitly HR (95% CI). Red: a zero-width interval of 2.27 to 2.27 cannot contain the reported HR of 3.38. Adjudicated from the dossier extract."
+    },
+    {
+      "pmcid": "PMC11919733",
+      "nct_id": "NCT02221427",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "EST_OUTSIDE_CI_AND_INVERTED",
+      "verbatim_proof": "Table 2, Professional support, 'Predicted mean (95% CI)': Prolonged labor Yes 3.53 (3.59\u20133.72); Vaginal delivery with OASIS Yes 3.73 (6.63\u20133.83)",
+      "rationale": "Blue: the XML header and footnote confirm predicted means with 95% CIs, not ranges or SDs, and digit typos are likely. Red: 3.53 lies below its lower bound of 3.59, and the second interval is inverted with a lower bound of 6.63 on a scale that runs from 1 to 4."
+    },
+    {
+      "pmcid": "PMC12046392",
+      "nct_id": "NCT04044001",
+      "check": "CHECK_1",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "BOUND_ORDER_CONVENTION",
+      "verbatim_proof": "",
+      "rationale": "Blue prevails: the estimate of 77.9 lies inside 56.4 to 92.3, and only the display order is reversed. The same table lists other correlation CIs in descending order (e.g., \u221268.3 (\u221257.1 to \u221281.0)), so this is a presentation nuance with no numerical incompatibility."
+    },
+    {
+      "pmcid": "PMC12125875",
+      "nct_id": "NCT06300658",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "EST_OUTSIDE_CI",
+      "verbatim_proof": "Table 3, column 'SMD and 95% CI Cohen\u2019s d', 1st day RI: 0.03(0.45,1.64)",
+      "rationale": "Blue: 0.03 may be a raw mean difference or pooled SD entered in the SMD cell, but the header and footnote define the column as the standardized mean difference with its 95% CI. Red: 0.03 lies strictly below the lower bound of 0.45, whose interval midpoint is about 1.05."
+    },
+    {
+      "pmcid": "PMC12159777",
+      "nct_id": "NCT05032547",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "EST_OUTSIDE_CI_SIGN",
+      "verbatim_proof": "Table 2, column 'Effect size (95% CI)': After treatment 0.13 (0.34 to 0.60); 3 mo After treatment 0.16 (0.28 to 0.60)",
+      "rationale": "Blue: missing minus signs on the lower bounds (-0.34, -0.28) would restore symmetry and match the nonsignificant P values. Red: as printed, both labeled effect sizes lie strictly below their labeled 95% CIs. Adjudicated from the dossier extract."
+    },
+    {
+      "pmcid": "PMC12226988",
+      "nct_id": "NCT06045364",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "CI_SCALE_MISMATCH",
+      "verbatim_proof": "(relative risk (RR), 0.47; 95% confidence interval (CI) [0.02\u20130.29]; p = 0.033)",
+      "rationale": "Blue: the bounds match a 95% CI for the absolute risk difference (29.2% vs 13.8%), which explains their origin. Red: the abstract, Methods and Table 2 all label them as the 95% CI of the RR, and 0.47 lies strictly outside 0.02 to 0.29; another row prints a negative lower bound, which is impossible for an RR."
+    },
+    {
+      "pmcid": "PMC12441649",
+      "nct_id": "NCT06025019",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "EST_OUTSIDE_CI",
+      "verbatim_proof": "Table 3, 'Within-group changes, adjusted mean difference (95% CI)', Sleep efficiency (%), Intervention, Posttest vs baseline: 8.37 (0.54 to 5.73), P=.006",
+      "rationale": "Blue: covariate adjustment cannot place a model estimate outside its own Wald-type CI, and the XML columns are aligned. Red: 8.37 exceeds the upper bound of 5.73, and the prose gives a different interval (1.47-6.27) that also excludes 8.37."
+    },
+    {
+      "pmcid": "PMC12471350",
+      "nct_id": "NCT04781959",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "EST_OUTSIDE_CI_SIGN",
+      "verbatim_proof": "adjusted mean difference of 0.70 (95% confidence interval = 1.62 to 3.02; P =.556)",
+      "rationale": "Blue: a dropped minus sign (-1.62 to 3.02, midpoint 0.70) is the evident explanation and fits P = .556. Red: as printed, the adjusted mean difference lies strictly below its labeled 95% CI, and an interval excluding zero is incompatible with that P value. Adjudicated from the dossier extract."
+    },
+    {
+      "pmcid": "PMC12532666",
+      "nct_id": "NCT04828421",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "EST_OUTSIDE_CI",
+      "verbatim_proof": "mean difference 0.10, 95% CI 0.18 to 0.28, p < 0.005",
+      "rationale": "Blue: a digit or sign error in the estimate or a bound is likely, but the values are explicitly labeled as a mean difference and its 95% CI. Red: 0.10 lies strictly below the lower bound of 0.18, well beyond rounding tolerance. Adjudicated from the dossier extract."
+    },
+    {
+      "pmcid": "PMC12594683",
+      "nct_id": "NCT04749030",
+      "check": "CHECK_1",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "BOUND_ORDER_CONVENTION",
+      "verbatim_proof": "",
+      "rationale": "Blue prevails: all three estimates (\u22122.0, \u22122.9, \u22121.4) lie inside their intervals, and the bounds are consistently listed from smaller to larger reduction. This is an ordering convention for negative changes, not a numerical incompatibility."
+    },
+    {
+      "pmcid": "PMC13108291",
+      "nct_id": "NCT05180240",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "INVERTED_CI_SIGN",
+      "verbatim_proof": "(mean difference: \u22120.07, 95% CI 1.21 to 1.07); P =.9021",
+      "rationale": "Blue: a dropped minus sign (\u22121.21 to 1.07, midpoint \u22120.07) is the evident explanation and fits P = .9021. Red: as printed, the lower bound exceeds the upper bound and \u22120.07 is outside the interval in either order. Adjudicated from the dossier extract."
+    },
+    {
+      "pmcid": "PMC13592137",
+      "nct_id": "NCT07325552",
+      "check": "CHECK_1",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "MEDIAN_DIFFERENCE_NONPARAMETRIC_CI",
+      "verbatim_proof": "",
+      "rationale": "Blue prevails: the next sentence identifies the 0.00 as a median difference, and Methods state that mean or median differences are reported according to the test, including Wilcoxon signed-rank. With many ties, a sample median difference of 0.00 can fall outside a rank-based CI, so the 'mean difference' wording is only a labeling nuance."
+    },
+    {
+      "pmcid": "PMC13675902",
+      "nct_id": "NCT04472598",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "INVERTED_CI_SIGN",
+      "verbatim_proof": "The between-group LS mean difference was 1.129 (95% CI, \u22123.278 to \u22125.536; nominal P =.6152)",
+      "rationale": "Blue: an extraneous minus sign on the upper bound (\u22123.278 to 5.536, midpoint 1.129) is the evident explanation and fits P = .6152. Red: as printed, the bounds are inverted and the positive estimate lies outside an entirely negative interval. Adjudicated from the dossier extract."
+    },
+    {
+      "pmcid": "PMC13725150",
+      "nct_id": "NCT06568185",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "EST_OUTSIDE_CI_SIGN",
+      "verbatim_proof": "Table 2, column 'Mean Diff (95%CI)', Creatinine: 4.25 (8.64, 17.14), t 0.65 (78), p 0.513",
+      "rationale": "Blue: a dropped minus sign (-8.64, 17.14; midpoint 4.25) is the evident explanation and fits p = 0.513. Red: as printed, 4.25 lies strictly below its labeled lower bound of 8.64; this is a baseline-table reporting error, not an efficacy result. Adjudicated from the dossier extract."
+    },
+    {
+      "pmcid": "PMC8851786",
+      "nct_id": "NCT01869920",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "INVERTED_CI_TYPO",
+      "verbatim_proof": "Table 3, column 'Difference Exclusive Breastfeeding (%) 95% CI', Fifth month: 17.78 (8.9\u20132.67)",
+      "rationale": "Blue: a misplaced decimal (26.7) is likely, but the column is explicitly a difference with its 95% CI, and 44.8 minus 27 supports the 17.78 estimate. Red: the printed bounds are inverted, and 17.78 is outside the interval in either order, so this is not a mere ordering convention. Adjudicated from the dossier extract."
+    },
+    {
+      "pmcid": "PMC8987969",
+      "nct_id": "NCT04876274",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "SIGN_DIRECTION_MISMATCH",
+      "verbatim_proof": "(mean difference 0.2, 95% CI \u20130.32 to \u20130.07; P =.003)",
+      "rationale": "Blue: the CI probably reflects the reverse contrast (control minus intervention), since other Table 2 rows show the same sign pattern, so the magnitude and P value may be sound. Red: as printed in both prose and Table 2, the positive estimate lies strictly outside its entirely negative labeled 95% CI, with no note on direction; this is a sign-reporting discrepancy only."
+    },
+    {
+      "pmcid": "PMC9719050",
+      "nct_id": "NCT02076373",
+      "check": "CHECK_1",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "INVERTED_CI_SIGN",
+      "verbatim_proof": "Table 2, column 'Coefficient (95% CI)', 3 (vs 2): 0.001 (2.57 to 2.52), P >.99",
+      "rationale": "Blue: a dropped minus sign (-2.57 to 2.52) is the evident explanation and fits P > .99. Red: as printed, the lower bound exceeds the upper bound and 0.001 is outside the interval in either order; it concerns a covariate row, not the treatment effect. Adjudicated from the dossier extract."
+    }
+  ],
+  "check_2": [
+    {
+      "pmcid": "PMC10002002",
+      "nct_id": "NCT04890002",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ROW_PERCENTAGE",
+      "verbatim_proof": "",
+      "rationale": "Arm-level percentages are row percentages of the category total: 16/34=47.1%, 18/34=52.9%, 16/30=53.3%, 15/30=50.0%. All flagged cells reconcile exactly."
+    },
+    {
+      "pmcid": "PMC10084615",
+      "nct_id": "NCT02441595",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ALTERNATE_COHORT_DENOMINATOR",
+      "verbatim_proof": "",
+      "rationale": "Every category in Table 2 sums to 42 (MBCP) and 45 (Lamaze), matching the percentages (25/42=60%, 26/45=58%) and the age-test df of 85, so a larger baseline sample from the parent RCT plausibly explains them. The header n=26/34 appears to describe the biomarker subset; this is a column-N labelling mismatch, not an irreconcilable fraction."
+    },
+    {
+      "pmcid": "PMC10100152",
+      "nct_id": "NCT03216733",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "LESION_LEVEL_DENOMINATOR",
+      "verbatim_proof": "",
+      "rationale": "Table 2 reports lesion and procedure characteristics, so the denominator is lesions rather than patients. The flagged CCS cells all imply about 953 lesions (476/49.9%, 422/44.3%, 398/41.8%, 284/29.8%), versus 714 patients."
+    },
+    {
+      "pmcid": "PMC10107571",
+      "nct_id": "NCT03862261",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "NON_MISSING_DENOMINATOR",
+      "verbatim_proof": "",
+      "rationale": "The reported 85% exceeds 129/157=82.2% and fits a non-missing denominator of about 152. The paper does the same elsewhere, e.g. 105/157 (69%) in the text versus 105 (68.6) on 153 children in Table 3."
+    },
+    {
+      "pmcid": "PMC10126081",
+      "nct_id": "NCT04030143",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "PARSER_COLUMN_MISALIGNMENT",
+      "verbatim_proof": "",
+      "rationale": "The multi-level header was misaligned and subgroup Ns were assigned to the wrong columns. The cells fit schizophrenia subgroups of about 92 and 93 (27/92=29.3%, 26/93=28.0%), while 15/40=37.5% and 22/41=53.7% belong to the adjacent bipolar columns."
+    },
+    {
+      "pmcid": "PMC10209826",
+      "nct_id": "NCT03451591",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "FACTORIAL_MARGIN_DENOMINATOR",
+      "verbatim_proof": "",
+      "rationale": "In this 2x2 factorial trial the columns are marginal groups of about 181-182 participants, not single cells of 90-91. 34/182=18.7% and 33/181=18.2% reconcile exactly."
+    },
+    {
+      "pmcid": "PMC10410899",
+      "nct_id": "NCT04761042",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ITEM_LEVEL_DENOMINATOR",
+      "verbatim_proof": "",
+      "rationale": "These rows count medications, not participants, and Table 1 gives the number of types of medications as 43 and 29. 18/29=62.1%, 6/29=20.7%, 16/43=37.2% and 5/43=11.6% all match."
+    },
+    {
+      "pmcid": "PMC10441598",
+      "nct_id": "NCT04640857",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ALTERNATE_COHORT_DENOMINATOR",
+      "verbatim_proof": "",
+      "rationale": "All week-4 questionnaire items sum to 31 per arm and the percentages follow that denominator (26/31=83.9%, 17/31=54.8%, 43/62=69.4%), consistent with a larger week-4 respondent set than the N=29 completers in the header. This is a column-N labelling mismatch, not an irreconcilable fraction."
+    },
+    {
+      "pmcid": "PMC10457233",
+      "nct_id": "NCT04990999",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "PROPORTION_NOT_PERCENT",
+      "verbatim_proof": "",
+      "rationale": "The parenthesised values are decimal proportions under an 'n (%)' label: 5/15=0.33 and 3/15=0.2. The arithmetic is correct and only the notation differs."
+    },
+    {
+      "pmcid": "PMC10460314",
+      "nct_id": "NCT01406067",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "ARM_COUNTS_INCONSISTENT_WITH_PCT_AND_N",
+      "verbatim_proof": "Table 2 header: THAV (n = 42) | PLAY (n = 34); row: F91.3 | 57 (75.0%) | 25 (76.2%) | 32 (73.5%)",
+      "rationale": "25/42=59.5% and 32/34=94.1%, not 76.2% and 73.5%, and the diagnosis counts sum to 35 in THAV (n=42) and 41 in PLAY (n=34). Swapping the two counts resolves everything (32/42=76.2%, 25/34=73.5%), which is consistent with a transposition; no alternate denominator fits the printed cells."
+    },
+    {
+      "pmcid": "PMC10463316",
+      "nct_id": "NCT05223075",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SITE_LEVEL_DENOMINATOR",
+      "verbatim_proof": "",
+      "rationale": "This is a split-mouth design with the header 'N = 31 patients, 62 sides', and tooth type is counted per side. 17/62=27.42% matches exactly."
+    },
+    {
+      "pmcid": "PMC10564367",
+      "nct_id": "NCT02937454",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "PARSER_COLUMN_MISALIGNMENT",
+      "verbatim_proof": "",
+      "rationale": "The flagged cells belong to a treatment arm within the eGFR <60 stratum (N=580, about 288 per arm), not the n=195 arm of the eGFR >=60 stratum. 187/288=65%, 140/288=49%, 101/288=35% and 68/288=24% all reconcile."
+    },
+    {
+      "pmcid": "PMC10570675",
+      "nct_id": "NCT01849874",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ROW_PERCENTAGE",
+      "verbatim_proof": "",
+      "rationale": "The column is labelled 'CR/PR (n = 37; RR)', so the percentage is the response rate within each genotype row. 28/68=41%, 17/90=19% and 20/45=44% match exactly."
+    },
+    {
+      "pmcid": "PMC10598089",
+      "nct_id": "NCT02455843",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "TABLE_SUM_IMPOSSIBLE",
+      "verbatim_proof": "Table 2 header: Overall (n = 148) | Training data set (n = 112) | External validation data set (n = 36); rows: Male | 96 (65%) | 73 (65%) | 23 (64%); Female | 52 (35%) | 39 (35%) | 15 (36%)",
+      "rationale": "In the validation set, 23 male + 15 female = 38, which exceeds n=36, and 15/36=41.7% rather than 36%. The overall row implies 52-39=13 females, and 13/36=36%, so the printed count of 15 conflicts with the column N, the row total and its own percentage."
+    },
+    {
+      "pmcid": "PMC10649701",
+      "nct_id": "NCT02308982",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "INLINE_FRACTION_PCT_MISMATCH",
+      "verbatim_proof": "Eight participants (44%; IVIG n=4/10 (40%), placebo n=4/8 (50%)) made a good recovery and seven participants (39%; IVIG n=4/10 (50%), placebo n=3/8 (38%)) made a poor recovery at this timepoint",
+      "rationale": "The explicit fraction 4/10 equals 40%, not 50%, and the same sentence correctly reports the identical fraction 4/10 as 40%. A non-missing denominator (4/8) is not a consistent reading because the sentence and its table use the full randomised N throughout."
+    },
+    {
+      "pmcid": "PMC10690096",
+      "nct_id": "NCT02728102",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "ROW_TOTAL_IMPOSSIBLE",
+      "verbatim_proof": "Table 1 header: Vaccine/GM-CSF/Lenalidomide (N = 68) | Lenalidomide/GM-CSF (N = 37) | Lenalidomide alone (N = 35) | Total (N = 140); row: Black or African American | 8 (11.8%) | 2 (5.4%) | 5 (14.3%) | 27 (13.3%)",
+      "rationale": "The three arms partition the 140 randomised patients and sum to 8+2+5=15 (10.7%), yet the Total (N = 140) cell reads 27 (13.3%). 27/203=13.3% suggests the all-enrolled figure was entered; that explains the likely origin but does not reconcile the cell with its stated N or row sum."
+    },
+    {
+      "pmcid": "PMC10709771",
+      "nct_id": "NCT02640690",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "MINOR_PCT_MISMATCH",
+      "verbatim_proof": "Table 1 header: TCTSY (n = 72) | CPT (n = 59) | Total (N = 131); rows: Nonpartnered | 43 (57.7) | 44 (74.6) | 87 (66.4); Married or partnered | 29 (40.3) | 15 (25.4) | 44 (33.6)",
+      "rationale": "Four of the five flagged cells are parser artefacts (correct on n=72), but 43/72=59.7%, not 57.7%. The two categories sum to exactly 72 with no missing data noted, the printed percentages total only 98.0%, and no integer denominator gives 57.7% for 43; this is a small, likely typographical, 2-point discrepancy."
+    },
+    {
+      "pmcid": "PMC10762951",
+      "nct_id": "NCT05023941",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ALLELE_LEVEL_DENOMINATOR",
+      "verbatim_proof": "",
+      "rationale": "The row counts alleles, with two per participant. 189/(2x191)=189/382=49.5% and 52/(2x42)=52/84=61.9% match exactly."
+    },
+    {
+      "pmcid": "PMC10775990",
+      "nct_id": "NCT03215173",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "INLINE_DENOMINATOR_MISMATCH",
+      "verbatim_proof": "41/53 (77%) reached Silver, 36/53 (68%) reached Gold, and 34/63 (64%) reached Platinum",
+      "rationale": "34/63=54.0%, not 64%, and the Fit After Baby arm had n=53, so a denominator of 63 is impossible for this arm. 34/53=64.2% matches the reported percentage, consistent with a typographical error in the denominator."
+    },
+    {
+      "pmcid": "PMC10784516",
+      "nct_id": "NCT02522806",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "PARSER_COLUMN_MISALIGNMENT",
+      "verbatim_proof": "",
+      "rationale": "The flagged cells belong to the first secondary-infertility arm, whose implied n is 30 (12/30=40%, 9/30=30%). The n=24 applied by the parser belongs to the adjacent arm, where 12/24=50%, 9/24=37.5% and 6/24=25% are also correct."
+    },
+    {
+      "pmcid": "PMC10792872",
+      "nct_id": "NCT02728752",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "EVENT_DENOMINATOR_COLUMN_SHIFT",
+      "verbatim_proof": "",
+      "rationale": "The row alternates patient-based and event-based columns, and the parser paired event cells with patient Ns. 28 (24.8%) fits about 113 events and 33 (24.4%) fits about 135 events, so an event denominator explains both flags."
+    },
+    {
+      "pmcid": "PMC10807590",
+      "nct_id": "NCT01647607",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SUBGROUP_DENOMINATOR",
+      "verbatim_proof": "",
+      "rationale": "Table 2 gives a subgroup denominator of N = 348 for women who did not want more children, and 68/348 = 19.5%. The flagged N = 133 belongs to the adjacent 'Concerned cohort' column."
+    },
+    {
+      "pmcid": "PMC10870195",
+      "nct_id": "NCT04139382",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "WRONG_N_PARSED",
+      "verbatim_proof": "",
+      "rationale": "The in-person arm has 62 participants and 29/62 = 46.8%, exactly as reported. The flagged n = 52 applies only to the BMI row."
+    },
+    {
+      "pmcid": "PMC11003502",
+      "nct_id": "NCT02308527",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "EVENT_COUNT_VS_PATIENT_PCT",
+      "verbatim_proof": "",
+      "rationale": "Table 3 tallies adverse events ('Total No. of AEs' 350 vs 273), and one row lists 218 events in an arm of 80 patients. The first number is therefore plausibly an event count and the parenthesis a patient percentage, so 23 (4) is not a k/80 fraction."
+    },
+    {
+      "pmcid": "PMC11008443",
+      "nct_id": "NCT03671447",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "WRONG_N_PARSED",
+      "verbatim_proof": "",
+      "rationale": "All four cells in the two flagged rows (932 = 64%, 807 = 55%, 279 = 19%, 407 = 28%) fit a common total of about 1,460 patients. The flagged n = 849 is not the denominator for these columns."
+    },
+    {
+      "pmcid": "PMC11013109",
+      "nct_id": "NCT05140070",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "PCT_COUNT_MISMATCH",
+      "verbatim_proof": "Table 3, Control Group, 'After 6 Months N = 42': 'Slowed, n (%)' = '25 (59.5%)'; 'Unchanged or gained, n (%)' = '17 (30.5%)'",
+      "rationale": "The column states N = 42 and the counts sum to 42 (25 + 17), so 17/42 = 40.5%, not 30.5%; the two exhaustive percentages sum to only 90%. The second flag, 25 (64.1%), is benign because its correct denominator is N = 39."
+    },
+    {
+      "pmcid": "PMC11140728",
+      "nct_id": "NCT03936504",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "PCT_COUNT_MISMATCH",
+      "verbatim_proof": "Table 2, 'CERP group (n = 20)', Type of revascularization: 'PCI, n (%)' = '7 (25.00)'; 'CABG, n (%)' = '4 (20.00)'; 'None, n (%)' = '9 (45)'",
+      "rationale": "The three categories sum to the stated n = 20 (7 + 4 + 9), so there is no missing data and 7/20 = 35%, not 25%. The printed percentages sum to only 90%, and the CABG and None rows both use n = 20."
+    },
+    {
+      "pmcid": "PMC11218947",
+      "nct_id": "NCT03996044",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "TABLE_SUM_EXCEEDS_N",
+      "verbatim_proof": "Table 1, 'Probiotics (n = 13)': 'Men' = '3 (15%)'; 'Women' = '11 (85%)'",
+      "rationale": "Men and women sum to 14 in a group stated as n = 13, and 3/13 = 23%, not 15%. The article reports 13 participants per group and no exclusions after randomization, so no alternative denominator reconciles the cells."
+    },
+    {
+      "pmcid": "PMC11254449",
+      "nct_id": "NCT03855137",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "MULTILEVEL_HEADER_COLUMN_SHIFT",
+      "verbatim_proof": "",
+      "rationale": "The parser misaligned a multi-level header. 71/170 = 41.8% fits the third medication-overuse arm (implied arms 169 + 161 + 170 = 500), while the flagged n = 77 fits the next cell, 22/77 = 28.6%."
+    },
+    {
+      "pmcid": "PMC11266620",
+      "nct_id": "NCT04623255",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "TABLE_SUM_EXCEEDS_N",
+      "verbatim_proof": "Table 1, 'PLEX (n = 11)': Smoker 'Never' = '5 (45.5%)', 'Ex' = '5 (45.5%)', 'Current' = '1 (0%)', 'Unknown' = '1 (9%)'; 'T2DM' = '6 (45.5%)'; COVID-19 variant 'Wild type' = '3 (27%)', 'Alpha (B.1.1.7)' = '7 (55%)', 'Delta (B.1.617.2)' = '2 (18%)'",
+      "rationale": "Smoking categories sum to 12 and variant categories sum to 12 in an arm stated as n = 11. A count of 1 cannot be 0%, and 6/11 and 7/11 are 54.5% and 63.6% rather than 45.5% and 55%; other rows in the column use n = 11."
+    },
+    {
+      "pmcid": "PMC11316046",
+      "nct_id": "NCT05173454",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ROW_PERCENTAGE",
+      "verbatim_proof": "",
+      "rationale": "These are row percentages across the two study groups. For example, 183/(183+189) = 49.2%, 183/(183+178) = 50.7% and 175/(175+162) = 51.9%, and each flagged pair sums to 100%."
+    },
+    {
+      "pmcid": "PMC11380294",
+      "nct_id": "NCT05253040",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "PCT_COUNT_MISMATCH",
+      "verbatim_proof": "Table 2, 'Control (n = 15)': 'Employed' = '5 (33.3%)', 'Retired' = '5 (4%)', 'Unemployed' = '5 (33.3%)'; 'Married/partnership' = '25 (73.3%)' [All (n = 30)], '15 (100%)' [Intervention (n = 15)], '10 (60.0%)' [Control (n = 15)]",
+      "rationale": "Control employment categories sum to 15, and the same count of 5 is printed as 33.3% twice and 4% once, so the Retired percentage is impossible under n = 15. The married row also mismatches: 25/30 = 83.3% and 10/15 = 66.7%."
+    },
+    {
+      "pmcid": "PMC11451319",
+      "nct_id": "NCT00672373",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ALLELE_DENOMINATOR_2N",
+      "verbatim_proof": "",
+      "rationale": "The Ala row reports allele frequency, so the denominator is 2N chromosomes: 98/704 = 13.9%. The other groups fit the same rule (137/972 = 14.1%, 269/2300 = 11.7%)."
+    },
+    {
+      "pmcid": "PMC11457992",
+      "nct_id": "NCT03022812",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "TABLE_SUM_EXCEEDS_N",
+      "verbatim_proof": "Table 1, 'NSE (n = 40)': 'Female, n (%)' = '40 (80%)'; 'Male, n (%)' = '8 (20%)'. Table 2, 'Dizziness (n = 82)': 'Female, n (%)' = '67 (82%)'",
+      "rationale": "Females and males sum to 48 in a group stated as n = 40, and 40/40 would be 100%, not 80%. Table 2 gives 67 females in total, which with 35 in the NSEIT group implies 32 in the NSE group rather than the printed 40."
+    },
+    {
+      "pmcid": "PMC11473609",
+      "nct_id": "NCT05225350",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "N_PCT_ORDER_TRANSPOSED",
+      "verbatim_proof": "",
+      "rationale": "Read as % (n), both cells reconcile: 8/54 = 14.8% (15) and 5/35 = 14.3% (14), which also fits the reported p = 0.95. The row label says n (%), so this is a presentation-order slip, but the underlying values are coherent and it is rejected under the conservative standard."
+    },
+    {
+      "pmcid": "PMC11522411",
+      "nct_id": "NCT03996837",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "FOOTNOTE_SUPERSCRIPT_PARSE_ERROR",
+      "verbatim_proof": "",
+      "rationale": "The XML cell is '3<sup>1</sup>/19 (15.8%)', where the superscript 1 is a footnote marker describing the three complications. The true fraction is 3/19 = 15.8%, exactly as reported."
+    },
+    {
+      "pmcid": "PMC11529685",
+      "nct_id": "NCT03025308",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "MULTILEVEL_HEADER_COLUMN_SHIFT",
+      "verbatim_proof": "",
+      "rationale": "The parser shifted columns under a multi-level header. All flagged cells reconcile with the correct denominators: 160/1195 = 13.4%, 146/1195 = 12.2%, 782/1530 = 51.1%, 617/1530 = 40.3% and 134/863 = 15.5%."
+    },
+    {
+      "pmcid": "PMC11572523",
+      "nct_id": "NCT04033003",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ROW_PERCENTAGE",
+      "verbatim_proof": "",
+      "rationale": "The group columns are explicitly headed 'N (row percent)', and 709/1412 = 50%, 510/987 = 52% and 477/987 = 48%. 811/1646 = 49.3% versus the printed 49.6% is a trivial 0.3-point difference, not a material impossibility."
+    },
+    {
+      "pmcid": "PMC11582663",
+      "nct_id": "NCT04482543",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "PCT_COUNT_MISMATCH",
+      "verbatim_proof": "Table 1, 'Total (n = 74)', Phakic status: 'Pseudophakic' = '42 (56.76%)'; 'Phakic' = '29 (0.19%)'; 'Aphakic' = '3 (4.05%)'",
+      "rationale": "The three categories sum to the stated n = 74 (42 + 29 + 3), so 29/74 = 39.19%, not 0.19%. The adjacent rows use n = 74 correctly; the pattern is consistent with a typographical error in the printed percentage."
+    },
+    {
+      "pmcid": "PMC11694333",
+      "nct_id": "NCT02275754",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "NON_MISSING_DENOMINATOR_COLUMN_SHIFT",
+      "verbatim_proof": "",
+      "rationale": "The flagged cell is in the 'Total, N = 288' column, not the men's column (N = 133). With non-missing denominators, 90/249 = 36.1%, matching 25/119 = 21.0% for men and 65/130 = 50.0% for women (119 + 130 = 249)."
+    },
+    {
+      "pmcid": "PMC11721383",
+      "nct_id": "NCT05238506",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "PCT_COUNT_MISMATCH_TRANSPOSED",
+      "verbatim_proof": "Table 1, 'Control group n = 66': Male n (%) '36 (45.5)'; Female n (%) '30 (54.5)'",
+      "rationale": "36 + 30 = 66, so there are no missing data and no alternative denominator: 36/66 = 54.5% and 30/66 = 45.5%. The two printed percentages are the reverse of what the counts give, consistent with a male/female transposition."
+    },
+    {
+      "pmcid": "PMC11724152",
+      "nct_id": "NCT05019950",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "HEADER_MISPARSE_EVENTS_VS_SUBJECTS",
+      "verbatim_proof": "",
+      "rationale": "The flagged cells belong to the 'Total active (N = 25)' column, not N = 10, and 6/25 = 24.0%. In the 'All body systems' row, 7 is the number of events and 24% is the share of subjects; the text reports seven TEAEs and 24% of active subjects."
+    },
+    {
+      "pmcid": "PMC11735564",
+      "nct_id": "NCT04203550",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "DENOMINATOR_TYPO_RESOLVED_IN_TABLE",
+      "verbatim_proof": "",
+      "rationale": "'17/1118 (14%)' contains an extra digit. The adjacent cell '101/118 (86%)' shows the denominator is 118, and 17/118 = 14.4%, so the count and percentage are both correct."
+    },
+    {
+      "pmcid": "PMC11742033",
+      "nct_id": "NCT04390672",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "PCT_COUNT_MISMATCH",
+      "verbatim_proof": "Table 1, column 'N = 503': 'Gender (male), n (%)' '478 (76.5%)'; text: 'The mean age was 68.2 (9.1) years and 77% were male.'",
+      "rationale": "478/503 = 95.0%, not 76.5%, which would need about 385 males. Missing data could only raise the percentage, the neighbouring full-cohort rows checked use N = 503, and the text repeats 77%, so the count and percentage cannot both be right."
+    },
+    {
+      "pmcid": "PMC11800447",
+      "nct_id": "NCT05022121",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "MULTI_RESPONSE_DENOMINATOR",
+      "verbatim_proof": "",
+      "rationale": "The health insurance counts for enrolled participants sum to 50, more than the 42 enrolled, which fits a select-all-that-apply item. All percentages in the block fit a denominator of about 51 responses (24/51 = 47%, 9/51 = 18%, 4/51 = 8%)."
+    },
+    {
+      "pmcid": "PMC11827372",
+      "nct_id": "NCT06287905",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "DENOMINATOR_TYPO_RESOLVED_IN_TABLE",
+      "verbatim_proof": "",
+      "rationale": "'46/50 (46%)' sits in the 'Total (N = 100)' column, where 25/50 + 21/50 = 46/100 = 46%, and the text also reports pain in 46% of cases. Only the printed '/50' is a slip; the count and percentage are correct under the column's stated N."
+    },
+    {
+      "pmcid": "PMC11849253",
+      "nct_id": "NCT05914896",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "MEAN_SD_NOT_COUNT_PCT",
+      "verbatim_proof": "",
+      "rationale": "Mixed venous saturation (%) and haematocrit (%) are continuous variables, so '80 (5)' and '31 (6)' are a central value with a spread measure, not n (%)."
+    },
+    {
+      "pmcid": "PMC11879336",
+      "nct_id": "NCT03059979",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "PCT_COUNT_MISMATCH",
+      "verbatim_proof": "Table 1, 'Methylprednisolone (n = 21)': 'Early, n (%)' '8 (32)' and 'Active, n (%)' '13 (68)'; 'Overall (30)': '9 (25)' and '21 (75)'",
+      "rationale": "8 + 13 = 21 and 9 + 21 = 30, so the categories are complete with no missing data. The counts give 38%/62% and 30%/70%, not the printed 32%/68% and 25%/75%, and no single alternative denominator fits both rows."
+    },
+    {
+      "pmcid": "PMC11886869",
+      "nct_id": "NCT04108156",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "HEADER_MISPARSE",
+      "verbatim_proof": "",
+      "rationale": "The parser applied n = 253 from the second arm to the first arm's column. 217 male + 164 female = 381, and 217/381 = 57.0%, 194/381 = 50.9% and 164/381 = 43.0% all match."
+    },
+    {
+      "pmcid": "PMC11933997",
+      "nct_id": "NCT04944784",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "FRACTION_PCT_AND_TABLE_SUM_MISMATCH",
+      "verbatim_proof": "Text: 'family history was reported in 6% (31 of 486)' and 'including 26 of 35 (84%) with family history of ALS'; Table, 'Placebo (n = 161)': Female '64 (39.8)', Male '155 (96.3)'",
+      "rationale": "26/35 = 74.3%, not 84%; 84% matches 26/31, and the preceding sentence gives 31 participants with family history. Separately, placebo females and males sum to 219 against n = 161, while the text total of 309 males implies 97 placebo males."
+    },
+    {
+      "pmcid": "PMC11985404",
+      "nct_id": "NCT02914522",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "HEADER_MISPARSE",
+      "verbatim_proof": "",
+      "rationale": "The multi-level header was shifted, so n = 119 from a biologic-experienced arm was applied to a biologic-naive arm. All four flagged cells fit a denominator of about 231 (116/231 = 50.2%, 71/231 = 30.7%, 70/231 = 30.3%, 14/231 = 6.1%)."
+    },
+    {
+      "pmcid": "PMC12013351",
+      "nct_id": "NCT06888089",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "HEADER_MISPARSE",
+      "verbatim_proof": "",
+      "rationale": "The flagged values are in the all-patients column, but the parser used a single arm's n = 6905. The arm counts sum to the flagged totals (1073 + 1135 + 1118 = 3326), and the percentages fit an overall N of about 20,700."
+    },
+    {
+      "pmcid": "PMC12049871",
+      "nct_id": "NCT05537623",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "PCT_COUNT_MISMATCH",
+      "verbatim_proof": "Table 1, 'Regions of birth for both biological parents': Asia '1 (3)', '2 (7)', '3 (1)'; South America '3 (1)', '0 (0)', '3 (1)'",
+      "rationale": "This block counts both parents, so the benign denominators are 30 per arm and 60 in total, and other rows fit them (22 (73), 41 (68)). Even so, 3/30 = 10% and 3/60 = 5%, not the printed 1%; this is a small descriptive-table error."
+    },
+    {
+      "pmcid": "PMC12065034",
+      "nct_id": "NCT03609177",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "HEADER_MISPARSE",
+      "verbatim_proof": "",
+      "rationale": "The parser read 'n = 13 603' as 13 because of the thousands space, and the flagged cells are in the 'All (N = 29 357)' column. 11/29,357 = 0.04% and 10/29,357 = 0.03%, exactly as printed."
+    },
+    {
+      "pmcid": "PMC12079852",
+      "nct_id": "NCT03517098",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "YES_NO_RATIO_NOT_FRACTION",
+      "verbatim_proof": "",
+      "rationale": "The rows are labelled '[Yes/No (%)]', so '76/82' means 76 yes and 82 no, and 76/158 = 48.1%. The other flags resolve the same way: 40/155 = 25.8%, 39/158 = 24.7%, 35/158 = 22.2% and 32/155 = 20.6%."
+    },
+    {
+      "pmcid": "PMC12104948",
+      "nct_id": "NCT03674424",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "HEADER_MISPARSE",
+      "verbatim_proof": "",
+      "rationale": "The flagged cell is the second arm of the cisplatin-eligible cohort (n = 79), not an arm with n = 29. A 39/40 split of that cohort fits both cells: 25/39 = 64% and 26/40 = 65%."
+    },
+    {
+      "pmcid": "PMC12161331",
+      "nct_id": "NCT02510313",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "TABLE_SUM_MISMATCH",
+      "verbatim_proof": "Table 1, 'Caregivers' 'n=694' 'n=732' 'n=1426': 'Gender (female)' '446 (67.15%)' '497 (67.90%)' '963 (67.53%)'",
+      "rationale": "The five auto-flagged cells are benign because they use the caregiver denominators (694/732/1426), not the child denominators. In the same row, however, 446 + 497 = 943, not 963, and 446/694 = 64.27%, not 67.15%; a count of 466 would fit both, consistent with a one-digit misprint."
+    },
+    {
+      "pmcid": "PMC12178230",
+      "nct_id": "NCT03376100",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "TEXT_TABLE_PCT_MISMATCH",
+      "verbatim_proof": "Text: '48 of 118 (48%) patients receiving an HB block (p < 0.01)'; Table 2, treated per protocol analysis, HB group N 118: '48 (41%)'",
+      "rationale": "48/118 = 40.7%, so the 48% in the text is impossible under its stated denominator and conflicts with the article's own Table 2, which prints 41%. It affects the per-protocol result for the primary outcome as described in the text; the table value is correct."
+    },
+    {
+      "pmcid": "PMC12226988",
+      "nct_id": "NCT06045364",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "PCT_COUNT_MISMATCH",
+      "verbatim_proof": "Table 3, 'Group G (n = 65)': 'Blurred vision (n (%))' '6 (1.5)', Group A '3 (4.6)', P '0.300'; text: 'blurred vision (6 (1.5%) vs. 3 (4.6%), P > 0.05)'",
+      "rationale": "6/65 = 9.2%, not 1.5%, which corresponds to 1/65; the comparator cell 3/65 = 4.6% confirms the denominator is 65. The same mismatch appears in both the text and the table."
+    },
+    {
+      "pmcid": "PMC12266393",
+      "nct_id": "NCT03654807",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "COUNTS_EXCEED_STATED_N",
+      "verbatim_proof": "Table 1, 'CSW (n = 56)' and 'HIW (n = 46)': Female '61 (71.8%)' and '71 (86.6%)'; Male '24 (28.2%)' and '11 (13.4%)'; text: 'Table 1 shows the baseline characteristics among the participants included in the final analysis.'",
+      "rationale": "The counts exceed the stated column sizes (71 females in n = 46, 61 in n = 56), and sex totals are 82 and 85. The percentages fit 82 and 85, suggesting a larger, probably randomised, sample was tabulated, but that contradicts both the column headers and the text."
+    },
+    {
+      "pmcid": "PMC12357863",
+      "nct_id": "NCT04532125",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "parser_column_shift",
+      "verbatim_proof": "",
+      "rationale": "The parser applied n=14 from another column. All flagged SAD cells fit a single denominator of 40 (13/40=32.5%, 8/40=20.0%, 7/40=17.5%, 6/40=15.0%). Judged from the dossier rows; XML not opened."
+    },
+    {
+      "pmcid": "PMC12433772",
+      "nct_id": "NCT04600453",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "parser_stacked_table_header",
+      "verbatim_proof": "",
+      "rationale": "The XML shows the flagged row is in a second stacked sub-table headed 'Moderate or severe loneliness (JG) n = 64', not the 'Isolated (Lubben) n = 16' column. 16/64=25.0% is correct."
+    },
+    {
+      "pmcid": "PMC12464787",
+      "nct_id": "NCT03337360",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "row_specific_denominator",
+      "verbatim_proof": "",
+      "rationale": "The flagged cell is the Total column of the 4-6 month analysis, and the next row states its denominators as 888, 446 and 442. 164/888=18.5% is correct."
+    },
+    {
+      "pmcid": "PMC12482838",
+      "nct_id": "NCT04435626",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "parser_column_shift",
+      "verbatim_proof": "",
+      "rationale": "The flagged cells belong to a No-COPD treatment arm of about 2,614 patients (half of 5,228), not the n=380 COPD arm. 308 and 214 events then give about 11.8% and 8.2%. Judged from the dossier rows; XML not opened."
+    },
+    {
+      "pmcid": "PMC12495480",
+      "nct_id": "NCT02417012",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "text_fraction_pct_mismatch",
+      "verbatim_proof": "In INT, 11 of 49 (63%) participants achieved the treatment target of 53 mmol/mol for HbA1c, and 11 of 20 (58%) in the StC group did the same",
+      "rationale": "11/49 is 22.4%, not 63%, and 11/20 is 55%, not 58%. The article's own Table 2 reports 31 (63) for INT and 11 (58) for StC with stated denominators of 49 and 19, so the text fractions are internally inconsistent, consistent with a transcription error."
+    },
+    {
+      "pmcid": "PMC12552760",
+      "nct_id": "NCT00006286",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "table_pct_below_possible",
+      "verbatim_proof": "Table 2, header 'PBO (n = 112)', row 'Any comorbid disorder': '43 (40%)', '58 (52%)', '55 (51%)', '54 (40%)'",
+      "rationale": "The male/female cells (e.g. 53/59) are ratios and are benign. However, 54/112 is 48.2%, not 40%; missing data could only raise the percentage, and the table's comorbidity counts (31+15+8=54) support the numerator, so the percentage is inconsistent with the stated n."
+    },
+    {
+      "pmcid": "PMC12573360",
+      "nct_id": "NCT01393496",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "table_pct_below_possible",
+      "verbatim_proof": "Table 1, excluded-infants column 'Liberal (n=224)', row 'Singleton n (%)': '222 (82.8)', '221 (77.3)', '183 (61.7)', '186 (79.2)', '812 (80.2)'",
+      "rationale": "Most flags are parser column shifts and are benign. After correct alignment, 183/224 is 81.7%, not 61.7%; the four counts sum to the reported 812, so the numerator holds, and missing data cannot lower the percentage. Consistent with a single-digit typographical error."
+    },
+    {
+      "pmcid": "PMC12589451",
+      "nct_id": "NCT05982249",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "event_level_denominator",
+      "verbatim_proof": "",
+      "rationale": "The table's 'Concern' row states separate denominators counting concerns, not patients (N = 107, 36, 37, 34). 15/36=42%, 10/37=27%, 11/37=30%, 31/107=29% and 26/107=24% are all correct."
+    },
+    {
+      "pmcid": "PMC12701150",
+      "nct_id": "NCT02487160",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "parser_column_shift",
+      "verbatim_proof": "",
+      "rationale": "The parser applied n=121 from the last timepoint to the preceding column. All flagged cells fit a single denominator of 185 (101=54.6%, 83=44.9%, 81=43.8%, 73=39.5%, 58=31.4%). Judged from the dossier rows; XML not opened."
+    },
+    {
+      "pmcid": "PMC12719875",
+      "nct_id": "NCT06259487",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "mean_sd_not_count_pct",
+      "verbatim_proof": "",
+      "rationale": "The row is left ventricular ejection fraction (%), a continuous variable, so 39 (14) and 41 (15) read as mean (SD), not count (percentage). Judged from the dossier row; XML not opened."
+    },
+    {
+      "pmcid": "PMC12771390",
+      "nct_id": "NCT04273854",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "parser_column_shift",
+      "verbatim_proof": "",
+      "rationale": "The XML places the flagged cell under 'Usual care, Preeclampsia (n = 45)', not the n=26 gestational hypertension column. 20/45=44% is correct."
+    },
+    {
+      "pmcid": "PMC12797752",
+      "nct_id": "NCT06596239",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "table_pct_below_possible",
+      "verbatim_proof": "Table 3, headers 'RMR Group (N = 15)' and 'LCP-IMT Group (N = 15)', row 'Gender (female)': '8 (44.45%)', '10 (58.82%)'; text: 'There were 15 patients in the LCP-IMT group (10 females and 5 males, with an average age of 10.6 \u00b1 1.35) and 15 patients in the RMR group (8 females and 7 men'",
+      "rationale": "With 15 per group, 10/15 is 66.67% and 8/15 is 53.33%, not 58.82% and 44.45%. The printed values imply denominators of 17 and 18, which match no group in a trial that randomised and analysed 30 patients."
+    },
+    {
+      "pmcid": "PMC12803551",
+      "nct_id": "NCT01994889",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "parser_column_shift",
+      "verbatim_proof": "",
+      "rationale": "The flagged cells fit adjacent treatment-arm columns: in Table 2, 34, 26 and 19 of 62 give 54.8%, 41.9% and 30.6%; in Table 3, 50 and 39 of 69 give 72.5% and 56.5%. Judged from the dossier rows; XML not opened."
+    },
+    {
+      "pmcid": "PMC12815523",
+      "nct_id": "NCT02708914",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "parser_column_shift",
+      "verbatim_proof": "",
+      "rationale": "The flagged cells fit consistent arm denominators of 131 at screening (48=36.64%, 45=34.35%) and 111 in Part II (43=38.74%, 38=34.23%, 22=19.82%), not the shifted n=70 and n=59. Judged from the dossier rows; XML not opened."
+    },
+    {
+      "pmcid": "PMC12815973",
+      "nct_id": "NCT02529644",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "row_percentage",
+      "verbatim_proof": "",
+      "rationale": "These are row percentages: 306/(306+177)=63.4%, 293/(293+178)=62.2% and 296/(296+151)=66.2%. The any-location cells use the same row totals (309/483=64.0%, 301/471=63.9%). Judged from the dossier rows; XML not opened."
+    },
+    {
+      "pmcid": "PMC12869028",
+      "nct_id": "NCT04437511",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "parser_column_shift",
+      "verbatim_proof": "",
+      "rationale": "The parser applied n=157 from the neighbouring column. All flagged cells fit a single denominator of about 393 (80=20.4%, 59=15.0%, 55=14.0%, 49=12.5%), while 21/157=13.4% fits the next column. Judged from the dossier rows; XML not opened."
+    },
+    {
+      "pmcid": "PMC12872409",
+      "nct_id": "NCT04360044",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "event_level_denominator",
+      "verbatim_proof": "",
+      "rationale": "The rows sit under the subheading 'Most bothersome symptom, treated attack (N = 234)', so the denominator is attacks, not 92 patients. 48/234=21% and 38/234=16% are correct."
+    },
+    {
+      "pmcid": "PMC12881706",
+      "nct_id": "NCT06920758",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "table_pct_below_possible",
+      "verbatim_proof": "Table 1, header 'ALL, N = 60', ethnicity rows: 'Hispanic/Latino' '32 (80)', '15 (75)', '13 (22)'; 'Non\u2010hispanic/Latino' '8 (20)', '5 (25)', '47 (7%)'",
+      "rationale": "47/60 is 78%, not 7%, and the Results text itself says non-Hispanic (78%), consistent with a dropped digit. The arm-level counts also conflict with the total column (8+5=13 versus 47; 32+15=47 versus 13), indicating transposed row labels in one part of the table."
+    },
+    {
+      "pmcid": "PMC12926669",
+      "nct_id": "NCT05319717",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "parser_column_shift",
+      "verbatim_proof": "",
+      "rationale": "The flagged cells belong to the 'RUTF, n = 43' column, where 34=79%, 31=72% and 17=40% are correct. An unflagged cell in the same row, 5(5.3) under n = 60, matches the whole-arm denominator of 95 (5/95=5.3%), so it is not confirmed either."
+    },
+    {
+      "pmcid": "PMC12927683",
+      "nct_id": "NCT04557085",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "text_fraction_pct_mismatch",
+      "verbatim_proof": "Mild to moderate TEAEs were reported in 84 of 130 patients (64.6%) in the placebo group, 99 of 128 (77.3%) in the cenobamate 100\u2010mg/day group, 109 of 130 (83.8%) in the cenobamate 200\u2010mg/day group, and 84 of 128 (88.3%) in the cenobamate 400\u2010mg/day group.",
+      "rationale": "84/128 is 65.6%, not 88.3%. Table 2 gives 123 patients with any TEAE and 10 with severe TEAEs in this arm, implying 113/128=88.3%, so the printed numerator appears to repeat the placebo count of 84."
+    },
+    {
+      "pmcid": "PMC12954600",
+      "nct_id": "NCT03777631",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "missing_data_denominator",
+      "verbatim_proof": "",
+      "rationale": "The flagged cells sit in the overall column, not the arm assigned n=124. 93/186=50.0% matches the arm cells (46/96=47.9%, 47/90=52.2%), and 41/207=19.8% matches 24/102 and 17/105, so non-missing subsets explain the values."
+    },
+    {
+      "pmcid": "PMC12959603",
+      "nct_id": "NCT02796261",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "column_header_misparse",
+      "verbatim_proof": "",
+      "rationale": "83 (56.5) is in the ITT Population block, while n=96 appears to come from the IDH-mutant subset. 83/147=56.5% and 86/158=54.4% are consistent with an evaluable ITT denominator."
+    },
+    {
+      "pmcid": "PMC12971827",
+      "nct_id": "NCT05248204",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "column_header_misparse",
+      "verbatim_proof": "",
+      "rationale": "The XML places 33 (75%) in the 1-year SBU column, whose stated N is 44, and 33/44=75%. The n=37 belongs to the 2-year SBU+ column and was misassigned because of merged header cells."
+    },
+    {
+      "pmcid": "PMC12989708",
+      "nct_id": "NCT04590508",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "table_pct_impossible",
+      "verbatim_proof": "Table 1, Xanthohumol (N = 10), Mean (SD) or N (%): Non\u2010Hispanic/Latino: 7 (7%); Hispanic/Latino: 3 (30%)",
+      "rationale": "With the stated N=10, 7 participants is 70%, not 7%. The complementary row, 3 (30%), fixes the denominator at 10, so no alternative denominator fits; the pattern is consistent with a typographical error."
+    },
+    {
+      "pmcid": "PMC12991270",
+      "nct_id": "NCT05545904",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "inline_fraction_pct_mismatch",
+      "verbatim_proof": "At month three, the study completion rate was 33/47 (86.8%) in the SSBI arm, and 30/46 (93.8%) in the psychoeducation arm",
+      "rationale": "The printed fractions equal 70.2% and 65.2%, values the article itself reports in section 3.3. Table 5 shows the percentages come from baseline-assessed denominators (33/38, 30/32), which explains their origin but does not make the printed fraction-percentage pairs correct."
+    },
+    {
+      "pmcid": "PMC12995827",
+      "nct_id": "NCT01561586",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "column_header_misparse",
+      "verbatim_proof": "",
+      "rationale": "104 (49.3) is in the weekly-arm grade 3-4 column, whose stated n is 211 events, and 104/211=49.3%. The n=181 belongs to the adjacent tri-weekly column."
+    },
+    {
+      "pmcid": "PMC13017720",
+      "nct_id": "NCT05775887",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "mean_sd_not_n_pct",
+      "verbatim_proof": "",
+      "rationale": "Values such as 413 (107) for most recent vaccine or infection, in arms of about 35 people, are plausibly mean (SD) days since exposure rather than counts with percentages."
+    },
+    {
+      "pmcid": "PMC13038427",
+      "nct_id": "NCT01147250",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "column_header_misparse",
+      "verbatim_proof": "",
+      "rationale": "35 (4.7) belongs to a risk group of roughly 745 patients. The n=59 fits the last risk group instead, where 27/59=45.8%."
+    },
+    {
+      "pmcid": "PMC13103952",
+      "nct_id": "NCT03273413",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "count_exceeds_group_n",
+      "verbatim_proof": "Table 1: Obese (\u226530.0 kg/m2) (n = 17): ACEi/ARB, n (%): 20 (56); Overweight (25.0\u201329.9 kg/m2) (n = 43): Race (white), n (%): 45 (98)",
+      "rationale": "Counts of 20 of 17 and 45 of 43 exceed the stated group sizes. Unadjusted-BMI groups (70/46/18) explain many percentages, but 20 (56) remains impossible even with n=18."
+    },
+    {
+      "pmcid": "PMC13213524",
+      "nct_id": "NCT05530577",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "table_pct_impossible",
+      "verbatim_proof": "Table: Alcohol consumption, No. (%): Placebo (n = 12) 7 (29); Semaglutide (n = 12) 8 (25); Total (N = 24) 15 (27)",
+      "rationale": "Under the stated denominators these counts are 58%, 67% and 62.5%, and no single alternative denominator yields 29, 25 and 27. The percentages may represent a different quantity, but the row is labeled No. (%) and the footnote defines it as participants with at least 1 drink."
+    },
+    {
+      "pmcid": "PMC13235861",
+      "nct_id": "NCT03198585",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "table_pct_and_cross_table_sum_mismatch",
+      "verbatim_proof": "Table 1: Ischaemic heart failure aetiology, no. (%): Empagliflozin n = 82: 48 (51); Placebo n = 78: 49 (52). Table 2: Ischaemic heart failure cause, no. (%): Total n = 160: 78 (49)",
+      "rationale": "48/82=58.5% and 49/78=62.8%, not 51% and 52%, and the arm counts sum to 97 while Table 2 reports 78 for the same 160 patients. The row is consistent with values from the full 95-per-arm trial, which does not match the stated substudy denominators."
+    },
+    {
+      "pmcid": "PMC13243991",
+      "nct_id": "NCT05182840",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "column_header_misparse",
+      "verbatim_proof": "",
+      "rationale": "136 (32.9) is in the prior-T2D column and implies a denominator of about 413. The n=172 fits the adjacent no-prior-T2D column, where 60/172=34.9%."
+    },
+    {
+      "pmcid": "PMC13261898",
+      "nct_id": "NCT03872310",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "column_header_misparse",
+      "verbatim_proof": "",
+      "rationale": "7/15=46.67% for low-performers and 7/12=58.33% for high-performers, which together give 14/27=52% overall. The n=12 was applied to the wrong column."
+    },
+    {
+      "pmcid": "PMC13263684",
+      "nct_id": "NCT02668653",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "column_header_misparse",
+      "verbatim_proof": "",
+      "rationale": "All three flagged cells fit n=116 (77/116=66.4%, 69/116=59.5%, 39/116=33.6%). The n=92 belongs to the adjacent arm, where 50/92=54.3%."
+    },
+    {
+      "pmcid": "PMC13282607",
+      "nct_id": "NCT02903680",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "cross_table_sum_mismatch",
+      "verbatim_proof": "Appendix 1, Participants, N = 87: Motion sickness, n (%): 10 (11). Table 1: Motion sickness, n (%): Dexamethasone, N = 41: 23 (56); Placebo, N = 46: 19 (41)",
+      "rationale": "The flagged 15 (0.17) alone would be rejected as proportion notation (15/87=0.17). Source review found a separate discrepancy in the same appendix table: motion sickness is 10 of 87, but the two arms making up those 87 participants sum to 42."
+    },
+    {
+      "pmcid": "PMC13369221",
+      "nct_id": "NCT06768593",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "yes_no_ratio_not_fraction",
+      "verbatim_proof": "",
+      "rationale": "The rows are labeled (Y/N), so 15/23 means 15 yes and 23 no out of 38. 15/38=39.5%, 11/38=28.9% and 13/38=34.2% all match."
+    },
+    {
+      "pmcid": "PMC13374172",
+      "nct_id": "NCT05743387",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "analysis_set_misassignment",
+      "verbatim_proof": "",
+      "rationale": "The flagged row is in the 'All participants set' section with stated N=132 and N=120, and 31/132=23.5% and 26/120=21.7%. The n=51 and n=52 belong to the primary analysis set section above it."
+    },
+    {
+      "pmcid": "PMC13386768",
+      "nct_id": "NCT04583891",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "missing_or_full_sample_denominator",
+      "verbatim_proof": "",
+      "rationale": "187 (64.7) is the full-sample column and implies a denominator of 289, consistent with the arm cells (127/196=64.8%, 60/93=64.5%, and 196+93=289). The assigned n=209 is not the denominator for this cell."
+    },
+    {
+      "pmcid": "PMC13446742",
+      "nct_id": "NCT06684210",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "inline_fraction_pct_mismatch",
+      "verbatim_proof": "4/30 (13.3%) had T6\u2013T11 coverage, and 2/30 (0.7%) had T5\u2013T11 coverage",
+      "rationale": "2/30 is 6.7%, not 0.7%, and the same Fig 4 caption reports 2/30 (6.7%) elsewhere. The four categories sum to 30/30, so the denominator is unambiguous; the pattern is consistent with a typographical error."
+    },
+    {
+      "pmcid": "PMC13469962",
+      "nct_id": "NCT06285721",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "session_level_denominator",
+      "verbatim_proof": "",
+      "rationale": "The row counts tACS sessions started but not completed, so the denominator is sessions rather than the 17 patients. The text confirms this: '6% of tACS sessions were not completed once started, compared to 8% in the sham group'."
+    },
+    {
+      "pmcid": "PMC13594802",
+      "nct_id": "NCT02512913",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ALTERNATE_FOLLOWUP_DENOMINATOR",
+      "verbatim_proof": "",
+      "rationale": "The text reports 36 women per arm followed up at three months postpartum. 27/36 = 75.0% and 26/35 = 74.3% (one missing response) reproduce both percentages, so the header n values (33/32) are not the denominators for this row."
+    },
+    {
+      "pmcid": "PMC13617162",
+      "nct_id": "NCT03068780",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "PARSER_COLUMN_MISALIGNMENT",
+      "verbatim_proof": "",
+      "rationale": "The table has multi-level headers and the parser assigned n=69 to the wrong column. 67/82 = 81.7%, while the adjacent cell 52/69 = 75.4% is the one that uses n=69."
+    },
+    {
+      "pmcid": "PMC13659567",
+      "nct_id": "NCT04524273",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "PARSER_COLUMN_MISALIGNMENT",
+      "verbatim_proof": "",
+      "rationale": "The value sits in an AChR+ subpopulation arm column, and 20/95 = 21.1% (the neighbouring cell 18/93 = 19.4% fits the same pattern). The flagged n=24 is not a plausible denominator for this column and appears to be a header-parsing artifact."
+    },
+    {
+      "pmcid": "PMC13668648",
+      "nct_id": "NCT03281954",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "INLINE_FRACTION_PCT_MISMATCH",
+      "verbatim_proof": "After the amendment, surgery was scheduled in 1,082 patients, and 245 of 427 (54.7%) patients with a non-pCR status received capecitabine.",
+      "rationale": "Numerator and denominator are both explicit, and 245/427 = 57.4%, not 54.7%. The preceding parallel fraction (54 of 191, 28.3%) computes correctly and no weighting or alternate denominator is stated, so this is an arithmetic or typographical inconsistency."
+    },
+    {
+      "pmcid": "PMC13668710",
+      "nct_id": "NCT06387511",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "INLINE_FRACTION_PCT_MISMATCH",
+      "verbatim_proof": "If yes, SQ-LNS ration card seen | \u2212 | \u2212 | 25/33 (69%) | 329/386 (85%)",
+      "rationale": "The Table 1 cell states its own denominator, and 25/33 = 75.8%, not 69%. The footnote defines data as n (%) with no weighting, and the adjacent 329/386 = 85% computes correctly; the published change history concerns only Extended Data Table 7."
+    },
+    {
+      "pmcid": "PMC13848289",
+      "nct_id": "NCT02488733",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ITT_DENOMINATOR",
+      "verbatim_proof": "",
+      "rationale": "11/15 = 73.3% matches the 15 patients randomized to the MBS arm. The same table already mixes ITT (n=15) and per-protocol (n=13) percentages, so an unlabelled ITT denominator is a plausible benign explanation."
+    },
+    {
+      "pmcid": "PMC13885923",
+      "nct_id": "NCT05506488",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "EVENT_DENOMINATOR",
+      "verbatim_proof": "",
+      "rationale": "Percentages are per adverse event, not per participant. The table lists 28 AEs for D+Q and 9 for placebo, and 13/28 = 46.4% and 3/9 = 33.3% match exactly."
+    },
+    {
+      "pmcid": "PMC13894381",
+      "nct_id": "NCT01557517",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ALTERNATE_COHORT_DENOMINATOR",
+      "verbatim_proof": "",
+      "rationale": "18/39 = 46% matches the 39 patients who completed the blinded phase and are described at enrollment (n = 39). The GVHD prophylaxis rows in the same table also sum to 39 and use that denominator, so the N = 35 header does not apply to this row."
+    },
+    {
+      "pmcid": "PMC8722345",
+      "nct_id": "NCT04393493",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "TABLE_CELL_PCT_IMPOSSIBLE",
+      "verbatim_proof": "Any adverse event (%) | 68 (85) | 35 (7.5) | 33 (82.5) | 0.53 [columns: All patients, n = 80; Stepped Furosemide, n = 40; Combined Diuretics n = 40]",
+      "rationale": "35/40 = 87.5%, not 7.5%. The denominator of 40 is confirmed by 33/40 = 82.5%, 68/80 = 85% and no loss to follow-up; the pattern is consistent with a dropped leading digit."
+    },
+    {
+      "pmcid": "PMC8728903",
+      "nct_id": "NCT04013932",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "PARSER_WRONG_COLUMN_N",
+      "verbatim_proof": "",
+      "rationale": "The flagged cells are in the Men column, where n=44 reproduces every value (20/44 = 45.5%, 18/44 = 40.9%, 17/44 = 38.6%, 15/44 = 34.1%, 7/44 = 15.9%). The n=22 applied by the screen belongs to the Women column (7/22 = 31.8%)."
+    },
+    {
+      "pmcid": "PMC8775213",
+      "nct_id": "NCT02875119",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "EVENT_DENOMINATOR",
+      "verbatim_proof": "",
+      "rationale": "The row classifies adverse events by relatedness, so percentages are per event. 8/34 = 23.5%, 6/21 = 28.6% and 2/6 = 33.3% are mutually consistent with event totals rather than participant counts."
+    },
+    {
+      "pmcid": "PMC8777286",
+      "nct_id": "NCT02604342",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "INLINE_FRACTION_PCT_MISMATCH",
+      "verbatim_proof": "We observed this mutation in 11/23 (43%) patients on treatment or at PD with alectinib.",
+      "rationale": "11/23 = 47.8%, not 43%. The denominator is explicit and matches the Results (secondary ALK mutations detected in 23 alectinib-arm patients); 43% would correspond to 10/23, so the numerator and percentage are inconsistent."
+    },
+    {
+      "pmcid": "PMC8829666",
+      "nct_id": "NCT04399356",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "NON_MISSING_SUBSET_DENOMINATOR",
+      "verbatim_proof": "",
+      "rationale": "24/57 = 42.1% for the total column, with arm cells 10/28 = 35.7% and 14/29 = 48.3% summing to 24/57. This is a coherent non-missing subset, and the flagged n=34 is a parsing artifact."
+    },
+    {
+      "pmcid": "PMC8994237",
+      "nct_id": "NCT01908426",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "PARSER_COLUMN_MISALIGNMENT",
+      "verbatim_proof": "",
+      "rationale": "The value belongs to the overall-population cabozantinib arm, where 203/470 = 43%. The n=237 applied by the screen fits the adjacent placebo column (111/237 = 47%)."
+    },
+    {
+      "pmcid": "PMC9013185",
+      "nct_id": "NCT02173327",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "INLINE_FRACTION_PCT_MISMATCH",
+      "verbatim_proof": "The helmet treatment was briefly paused in 26 of 48 (58%) patients (median, 1.5 min [range, 0\u20139 min]), whereas all patients given mask CPAP tolerated the treatment without breaks.",
+      "rationale": "26/48 = 54.2%, not 58%, and the article's own Table 4 reports the same item as 26 (54). The Table 1 flags are not relied on, because 39/52 = 75% suggests a 52-per-arm denominator, although those sex counts (39 + 13 = 52) exceed the stated n = 48."
+    },
+    {
+      "pmcid": "PMC9030995",
+      "nct_id": "NCT04263974",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "UNIT_OF_ANALYSIS_HANDS",
+      "verbatim_proof": "",
+      "rationale": "The row counts affected hands, and the header gives hand totals (28 and 41). 14/28 = 50% and 22/41 = 54% are correct."
+    },
+    {
+      "pmcid": "PMC9058693",
+      "nct_id": "NCT01745263",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "PARSER_WRONG_COLUMN_N",
+      "verbatim_proof": "",
+      "rationale": "The flagged cells are in the Coimbra column, where women and men sum to 301 and 192/301 = 63.8%. The n=201 applied by the screen is the Geneva column (127/201 = 63.2%)."
+    },
+    {
+      "pmcid": "PMC9238650",
+      "nct_id": "NCT03104543",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "PARSER_COLUMN_MISALIGNMENT",
+      "verbatim_proof": "",
+      "rationale": "The table has multi-level headers and n=155 belongs to the adjacent CCSS-only subgroup (56/155 = 36.1%). The flagged cell is consistent with its own subgroup denominator of about 323 (90/323 = 27.9%)."
+    },
+    {
+      "pmcid": "PMC9247816",
+      "nct_id": "NCT02694796",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "TABLE_CELL_PCT_IMPOSSIBLE",
+      "verbatim_proof": "Adverse events | 102 (49.6) | 70 (60.9) [columns: Control group (n=113), n (%); Intervention group (n=115), n (%)]",
+      "rationale": "102/113 = 90.3%, not 49.6%, while the other cells use the stated n (70/115 = 60.9%, 13/113 = 11.5%). No integer denominator gives 49.6% for 102 (102/205 = 49.8%, 102/206 = 49.5%), whereas 56/113 = 49.6%, so count and percentage are incompatible; even if 102 were an event count, the table labels it n (%) with no footnote."
+    },
+    {
+      "pmcid": "PMC9306710",
+      "nct_id": "NCT03529747",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "PARSER_WRONG_COLUMN_N",
+      "verbatim_proof": "",
+      "rationale": "The flagged cells are in the intervention column, where n=112 reproduces every value (93/112 = 83.0%, 92/112 = 82.1%, 88/112 = 78.6%, 85/112 = 75.9%, 81/112 = 72.3%). The n=93 applied by the screen is the control group (63/93 = 67.7%)."
+    },
+    {
+      "pmcid": "PMC9370227",
+      "nct_id": "NCT04442620",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "alternate_denominator",
+      "verbatim_proof": "",
+      "rationale": "Table 1 percentages are mostly not column percentages: they use the whole sample (128 or 138), not the tertile n. The T2DM cells 23 (33.8) and 11 (16.2) both fit a common subset of 68. That subset is not stated, and 4 (2.9) in the same row fits 138 instead, but an alternate denominator remains plausible, so this is rejected conservatively."
+    },
+    {
+      "pmcid": "PMC9436298",
+      "nct_id": "NCT01393743",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "parser_column_misalignment",
+      "verbatim_proof": "",
+      "rationale": "The parser matched the cell to the wrong dose column. 9 (9.7) fits a dose group of 93, while the adjacent 9 (26.5) and 8 (23.5) fit the group of 34, so the cells are arithmetically consistent."
+    },
+    {
+      "pmcid": "PMC9448609",
+      "nct_id": "NCT03468088",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "randomized_vs_completer_denominator",
+      "verbatim_proof": "",
+      "rationale": "All flagged percentages are exact for 20 per arm and 40 total, matching the abstract's forty randomized patients. The header shows completers (16/18/34), so this is a header-labelling mismatch with a clear benign denominator."
+    },
+    {
+      "pmcid": "PMC9514787",
+      "nct_id": "NCT03485534",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "subgroup_denominator_footnoted",
+      "verbatim_proof": "",
+      "rationale": "The cell is the HBeAg-positive full analysis set in the TD arm, and the table footnote gives that denominator as n = 64. 57/64 = 89.1%, exactly as reported."
+    },
+    {
+      "pmcid": "PMC9620813",
+      "nct_id": "NCT02873221",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "inline_fraction_pct_mismatch",
+      "verbatim_proof": "Treatment-emergent adverse events were reported by 268 of 404 participants (66.3%) in ubrogepant 50 mg and 397 of 409 participants (72.6%) in ubrogepant 100 mg",
+      "rationale": "The sentence states its own denominator, and 397/409 = 97.1%, not 72.6%; reaching 72.6% would need about 547 participants, more than the arm contains. 297/409 = 72.6%, which is consistent with a single-digit typographical error in the count."
+    },
+    {
+      "pmcid": "PMC9629199",
+      "nct_id": "NCT01690494",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "total_sample_column",
+      "verbatim_proof": "",
+      "rationale": "The flagged cells are total-sample values, not arm values. 204, 200, 152 and 98 divided by about 458 non-missing reports (of N = 460) give 44.5%, 43.7%, 33.2% and 21.4%, exactly as reported."
+    },
+    {
+      "pmcid": "PMC9636293",
+      "nct_id": "NCT01913132",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "parser_column_misalignment",
+      "verbatim_proof": "",
+      "rationale": "The flagged cells belong to a unilateral group of 26, not the adjacent group of 15. 12/26 = 46.2% and 11/26 = 42.3%, while the neighbouring 7 (46.7) fits 15."
+    },
+    {
+      "pmcid": "PMC9648784",
+      "nct_id": "NCT02257853",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "total_column_with_missing_data",
+      "verbatim_proof": "",
+      "rationale": "The flagged cells are in the Total (n = 50) column, not a 25-person arm. Income was available for 43 caregivers (20 + 7 + 16), giving 46.5% and 37.2%, reported rounded as 47.0 and 37.0; the footnote states that numbers may not sum because of missing data."
+    },
+    {
+      "pmcid": "PMC9668395",
+      "nct_id": "NCT03604809",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "non_missing_denominator",
+      "verbatim_proof": "",
+      "rationale": "The footnote says ICDSC is not calculated for patients with RASS -4/-5, and the text reports 36/67 overall, which implies 30 assessable intervention patients. 17/30 = 57%, so the percentage uses the assessable subset although the cell prints /32."
+    },
+    {
+      "pmcid": "PMC9670468",
+      "nct_id": "NCT02968836",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "inline_fraction_pct_mismatch",
+      "verbatim_proof": "Sixty days after randomization, 8/13 (61.5%) patients were walking in the amino acid group versus 5/12 (31.7%) in the placebo group (P = 0.434).",
+      "rationale": "5/12 = 41.7%, not 31.7%, and no integer denominator gives 31.7% for a count of 5. The companion fraction 8/13 = 61.5% is correct, so this is consistent with a single-digit typographical error."
+    },
+    {
+      "pmcid": "PMC9679166",
+      "nct_id": "NCT03778151",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "table_count_pct_mismatch",
+      "verbatim_proof": "Table 1 header: PC-rTMS (n = 25) | Sham-rTMS (n = 25); row: APOE e4 carriers, n (%) | 16 (60%) | 18 (64%) | P = 0.3",
+      "rationale": "With n = 25 per arm, 16/25 = 64% and 18/25 = 72%, not 60% and 64%. Missing data would only raise the percentages, no footnote gives another denominator, and other n (%) rows in the table match n = 25."
+    },
+    {
+      "pmcid": "PMC9826024",
+      "nct_id": "NCT03620331",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "implant_level_denominator",
+      "verbatim_proof": "",
+      "rationale": "SoP+ fits an implant-level denominator, and the caption reports 53 implants in 42 patients. 23/53 = 43.4%, 13/29 = 44.8% and 10/24 = 41.7%, with 29 + 24 = 53."
+    },
+    {
+      "pmcid": "PMC9833553",
+      "nct_id": "NCT04762524",
+      "check": "CHECK_2",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "table_count_pct_mismatch",
+      "verbatim_proof": "Table 2 header: CVVH (n = 94, 346) | CVVHD (n = 67, 245); row under 'Reason for Filter Loss': Death/Hospice/Transition to iHD | 78 (31.9) | 54 (32.6); footnote: '*Values are frequency and column percents unless otherwise specified.'",
+      "rationale": "The other flagged cells are benign because they use filters (346) rather than patients (94), but 78/346 = 22.5% and 54/245 = 22.0%, not 31.9% and 32.6%. No integer denominator yields either printed value, and the CVVH reason percentages sum to 109.3% although the counts sum to 345; a later published correction is linked in the XML and its content was not reviewed."
+    },
+    {
+      "pmcid": "PMC9930326",
+      "nct_id": "NCT05139667",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ratio_not_fraction",
+      "verbatim_proof": "",
+      "rationale": "The column is 'Gender Male/female [n (%)]', so 0/10 (100%) means 0 males and 10 females (100% female). It is not a fraction of 0 out of 10."
+    },
+    {
+      "pmcid": "PMC9936479",
+      "nct_id": "NCT05132998",
+      "check": "CHECK_2",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "session_level_denominator",
+      "verbatim_proof": "",
+      "rationale": "The table labels these rows as 'no. of missed sessions (% of total prescribed sessions)'. With 16 sessions per participant the denominators are 608 and 592, which reproduce the flagged values (for example 21/608 = 3.5% and 32/592 = 5.4%)."
+    }
+  ],
+  "check_3": [
+    {
+      "pmcid": "PMC10205139",
+      "nct_id": "NCT05181657",
+      "check": "CHECK_3",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "MODEL_BASED_P",
+      "verbatim_proof": "",
+      "rationale": "The Table 2 footnote says p-values are Wald chi-square tests from univariate modified Poisson regressions (robust GEE clustered by recruitment week), not Fisher/chi-square on the 2x2. The authors also flag this p-value as needing caution because of sparse data."
+    },
+    {
+      "pmcid": "PMC11225669",
+      "nct_id": "NCT01511562",
+      "check": "CHECK_3",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "OMNIBUS_MULTICATEGORY_P",
+      "verbatim_proof": "",
+      "rationale": "The .047 is the only p-value in the multi-category response block (CR/CRu/PR/SD/PD/Not Evaluated) and is printed mid-block on the PR line. It is plausibly an omnibus test of the whole response distribution, not a PR-only 2x2 test."
+    },
+    {
+      "pmcid": "PMC11296555",
+      "nct_id": "NCT02209636",
+      "check": "CHECK_3",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "LONGITUDINAL_CHANGE_P",
+      "verbatim_proof": "",
+      "rationale": "The caption is 'Change ... from baseline to week 12' and each arm has two columns (0.35 to 0.26 vs 0.33 to 0.31), so the p-value plausibly tests between-arm change. The flag compared only the two baseline means. Judged from the dossier row; XML not opened."
+    },
+    {
+      "pmcid": "PMC11358349",
+      "nct_id": "NCT05371184",
+      "check": "CHECK_3",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "OMNIBUS_MULTICATEGORY_P",
+      "verbatim_proof": "",
+      "rationale": "In the XML the 0.001 cell has rowspan=3 across Paracetamol (11 vs 8), NSAID (13 vs 3) and Both (6 vs 19). It is an omnibus 3x2 test, which is consistent with those counts."
+    },
+    {
+      "pmcid": "PMC11523334",
+      "nct_id": "NCT02979561",
+      "check": "CHECK_3",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "P_VALUE_FORMATTING_ARTIFACT",
+      "verbatim_proof": "",
+      "rationale": "The '.0' is an ambiguous one-decimal entry, plausibly a truncated or typeset '1.0', in a table whose p-values are mostly given to one decimal. The text states there were no significant baseline differences, so no clear significance claim is made."
+    },
+    {
+      "pmcid": "PMC11681478",
+      "nct_id": "NCT04553094",
+      "check": "CHECK_3",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ANOVA_OR_COVARIATE_ADJUSTED_P",
+      "verbatim_proof": "",
+      "rationale": "Methods describe one-way ANOVA across H-S/MFS-C/MFS-T with age and sex covariates, and Table 1 does not name its test, so 0.01 may not be an unadjusted two-group t-test. The row is internally odd (SD 47.6 equals the comparator mean; the 95% CI of -5.86 to 17.46 includes 0), which suggests an SD misprint."
+    },
+    {
+      "pmcid": "PMC11700878",
+      "nct_id": "NCT04601350",
+      "check": "CHECK_3",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "IDENTICAL_COUNTS_SIGNIFICANT_P",
+      "verbatim_proof": "Table 4: 'Ephedrine (n, %)' | '3 (8.6%)' | '3 (8.6%)' | '0.046'; 'Phenylephrine (n, %)' | '3 (8.6%)' | '3 (8.6%)' | '0.022'. Methods: 'Categorical data were presented as absolute values and percentages, and compared using Fisher\u2019s exact test or chi-squared test.'",
+      "rationale": "Counts are identical in both arms (3/35 vs 3/35), so the stated Fisher/chi-square test gives p=1.0, yet p=0.046 and 0.022 are printed and the text says use was 'significantly less in Group R'. The displayed counts and p-values cannot both be correct; a count transcription error is possible."
+    },
+    {
+      "pmcid": "PMC11744843",
+      "nct_id": "NCT05387135",
+      "check": "CHECK_3",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "OMNIBUS_MULTICATEGORY_P",
+      "verbatim_proof": "",
+      "rationale": "Row '2' is Kellgren-Lawrence grade 2 within a four-grade KL block (0/15/12/7 vs 6/16/6/6). The text attributes P = 0.044 to the KL scale as a whole, so it is an omnibus test."
+    },
+    {
+      "pmcid": "PMC11804186",
+      "nct_id": "NCT03654885",
+      "check": "CHECK_3",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "TEST_UNSPECIFIED_POSSIBLE_MODEL",
+      "verbatim_proof": "",
+      "rationale": "The article does not name the test for this row and refers to the parent GPS paper for statistical methods. The other Table 1 p-values are also smaller than simple 2x2 tests would give, so a stratified, model-based or intervention-count analysis cannot be excluded."
+    },
+    {
+      "pmcid": "PMC12018760",
+      "nct_id": "NCT04607928",
+      "check": "CHECK_3",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SE_LABELLED_AS_SD",
+      "verbatim_proof": "",
+      "rationale": "Treating the \u00b1 values as standard errors gives p of about 0.53 and 0.47, close to the reported 0.522 and 0.491, so SE printed as SD is a plausible benign explanation under the protocol. The XML also links a July 2026 correction, whose content was not reviewed."
+    },
+    {
+      "pmcid": "PMC12054514",
+      "nct_id": "NCT01042730",
+      "check": "CHECK_3",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ROUNDING_AND_ALTERNATIVE_TEST",
+      "verbatim_proof": "",
+      "rationale": "With one-decimal rounding the true BMI difference could be about 0.1, giving p of about 0.11, so the recalculated p<0.005 is not robust. Methods also allow Kruskal-Wallis, and the comparison is CKD vs non-CKD rather than randomized arms."
+    },
+    {
+      "pmcid": "PMC12120049",
+      "nct_id": "NCT05131490",
+      "check": "CHECK_3",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "FISHER_P_INCONSISTENT_WITH_COUNTS",
+      "verbatim_proof": "Table 1, Targeted therapy (footnote e: 'Fisher's exact test.'): 'Yes' | '4 (12.5)' | '3 (9.4)' | '0.160' | '0.000'; 'No' | '28 (87.5)' | '29 (90.6)'",
+      "rationale": "The row is explicitly labelled Fisher's exact test on a complete 2x2 (4/32 vs 3/32), which gives p=1.000, and the printed statistic of 0.160 is also incompatible with p=0.000. The text says characteristics did not differ (p > 0.05), so a misprint of 1.000 is likely."
+    },
+    {
+      "pmcid": "PMC12558703",
+      "nct_id": "NCT01650792",
+      "check": "CHECK_3",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "BASELINE_P_INCONSISTENT_WITH_COUNTS",
+      "verbatim_proof": "Table 1: 'Diabetes mellitus, n (%)' | '75(20)' | '33 (17)' | '41(23)' | '< 0.001'; 'Use of statins, n (%)' | '91 (24)' | '48 (25)' | '40 (22)' | '< 0.001'",
+      "rationale": "Two binary rows compare two groups (n=190 vs 183), where Fisher/chi-square gives p of about 0.24 and 0.47, not <0.001; small amounts of missing data cannot close that gap. The baseline test is not named, but adjusted regression is described only for HITS. The groups are Chagas vs non-Chagas, not randomized arms."
+    },
+    {
+      "pmcid": "PMC13003373",
+      "nct_id": "NCT05401669",
+      "check": "CHECK_3",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "NONINFERIORITY_P",
+      "verbatim_proof": "",
+      "rationale": "This is a noninferiority trial and the footnoted P >.99 is consistent with a one-sided noninferiority test that failed (difference -12.2 pp, 95% CI -16.9 to -7.5), not a two-sided superiority test. Judged from the dossier row; XML not opened."
+    },
+    {
+      "pmcid": "PMC13281648",
+      "nct_id": "NCT05856214",
+      "check": "CHECK_3",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "OMNIBUS_MULTICATEGORY_P",
+      "verbatim_proof": "",
+      "rationale": "In the XML the 0.03 cell has rowspan=5 across all ethnicity categories (Hadiyya, Kambata, Silte, Gurage, Others). It is an omnibus chi-square, consistent with the Kambata imbalance (24 vs 43)."
+    },
+    {
+      "pmcid": "PMC13282607",
+      "nct_id": "NCT02903680",
+      "check": "CHECK_3",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "FISHER_P_INCONSISTENT_WITH_COUNTS",
+      "verbatim_proof": "Appendix 1: 'Motion sickness, n (%)' | '13 (44)' | '10 (11)' | '0.585'; footnote: 'p values calculated using Fisher's exact test for categorical variables and Mann\u2010Whitney U test for medians.'",
+      "rationale": "The stated Fisher's exact test on 13/29 vs 10/87 gives p of about 0.0003, not 0.585. Table 1 lists motion sickness in 23 + 19 = 42 of the same 87 participants, so the count of 10 appears to be a reporting error. The comparison is lost-to-follow-up vs participants, not randomized arms."
+    },
+    {
+      "pmcid": "PMC13380035",
+      "nct_id": "NCT07380152",
+      "check": "CHECK_3",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "BASELINE_P_INCONSISTENT_WITH_COUNTS",
+      "verbatim_proof": "Table 1: 'White or Asian, n (%)' | '25 (71.5%)' | '16 (51.6%)' | ''; 'Black, n (%)' | '10 (28.5%)' | '24 (77.5%)' | '0.78' (Placebo n = 35, Prednisolone n = 31)",
+      "rationale": "Black 10/35 vs 24/31 gives Fisher p of about 0.0001, not 0.78, and the text calls the groups comparable on ethnicity. The prednisolone race counts also sum to 40 in a group of 31, pointing to a count error. The baseline test is not named, but no adjusted baseline analysis is described."
+    },
+    {
+      "pmcid": "PMC8885924",
+      "nct_id": "NCT02446873",
+      "check": "CHECK_3",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "OMNIBUS_MULTICATEGORY_P",
+      "verbatim_proof": "",
+      "rationale": "The 0.024 is printed on the first line of a three-level appetite question (too much 13/15, well 52/71, a little 12/3). It is the overall Fisher test, driven by the 'Eats a little' category."
+    },
+    {
+      "pmcid": "PMC9239484",
+      "nct_id": "NCT02972619",
+      "check": "CHECK_3",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "CLUSTER_ADJUSTED_P",
+      "verbatim_proof": "",
+      "rationale": "This is a cluster randomized trial across clinics, so baseline p-values plausibly account for clustering, which can make them much larger than naive individual-level chi-square values. Judged from the dossier row; XML not opened."
+    },
+    {
+      "pmcid": "PMC9936479",
+      "nct_id": "NCT05132998",
+      "check": "CHECK_3",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ORDINAL_OMNIBUS_P",
+      "verbatim_proof": "",
+      "rationale": "Each satisfaction item has five ordered response levels per arm, so the p-value plausibly tests the full distribution. The flag compared only the lowest response category (0/38 vs 1/37). Judged from the dossier row; XML not opened."
+    }
+  ],
+  "check_4": [
+    {
+      "pmcid": "PMC10175554",
+      "nct_id": "NCT04033276",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SYNONYM_SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "The published change in dnDSA titer at 3 and 12 months is measured by MFI (immune-dominant or sum). This restates the registered change in DSA MFI sum at 3 months and 1 year."
+    },
+    {
+      "pmcid": "PMC10209198",
+      "nct_id": "NCT03392766",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SYNONYM_SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "The article's primary outcome is time to tracheal intubation, which matches the registered 'intubation time'. The flagged text was a statistical-methods fragment, not an outcome declaration."
+    },
+    {
+      "pmcid": "PMC10210362",
+      "nct_id": "NCT04976309",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "IDENTICAL_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "The published primary outcome (AUC of change in STA diameter from 0 to 120 min after start of PACAP38 infusion) is identical to the registered one. The flag came from a statistical-methods fragment."
+    },
+    {
+      "pmcid": "PMC10247777",
+      "nct_id": "NCT04688164",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "NCT_LINKAGE_DIFFERENT_STUDY",
+      "verbatim_proof": "",
+      "rationale": "The Introduction cites NCT04688164 only as one of several ongoing Phase 3 MDD trials. The article reports two separate human abuse potential crossover studies, so the registry comparison does not apply."
+    },
+    {
+      "pmcid": "PMC10355015",
+      "nct_id": "NCT03934073",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ABBREVIATION_SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "BBT-change is the abbreviation for change in Box and Block Test score. The published T1-T0 comparison matches the registered measure and timing."
+    },
+    {
+      "pmcid": "PMC10441635",
+      "nct_id": "NCT02143609",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "DISCLOSED_SUBSTUDY",
+      "verbatim_proof": "",
+      "rationale": "The article states it was performed as part of a randomized cross-over study whose primary objective was the effect of nocturnal oxygen on 6-minute walk performance, and that the main study was registered. Wmax is therefore the primary outcome of a disclosed altitude-effect sub-analysis, not a replacement of the trial's primary outcome."
+    },
+    {
+      "pmcid": "PMC10464824",
+      "nct_id": "NCT01622205",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "DISCLOSED_SECONDARY_ANALYSIS",
+      "verbatim_proof": "",
+      "rationale": "The article is labeled a secondary analysis of the GOTVED trial. It also states that the main study's primary outcome was anxiety on the HADS, consistent with the registry."
+    },
+    {
+      "pmcid": "PMC10474101",
+      "nct_id": "NCT04992390",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ABBREVIATION_SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "'IMs at week 4' abbreviates the number of intrusive memories at week 4, which is the registered primary outcome and time frame."
+    },
+    {
+      "pmcid": "PMC10543137",
+      "nct_id": "NCT02990299",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "IDENTICAL_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "The article names HbA1c as the primary outcome, matching the registered Hemoglobin A1c. The flagged text describes a second-year statistical test, not a different endpoint."
+    },
+    {
+      "pmcid": "PMC10581234",
+      "nct_id": "NCT03413202",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SYNONYM_SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "The Methods define the primary outcome as phase difference (PD) on the affected side at day 14 and day 90. This matches the registered PD measure and time frame."
+    },
+    {
+      "pmcid": "PMC10602279",
+      "nct_id": "NCT03829995",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "REGISTERED_PRIMARY_RETAINED",
+      "verbatim_proof": "",
+      "rationale": "The registered primary (sense of security and satisfaction at 2-4 weeks) is retained as a published primary outcome. The additional primary on clinical impact is related to the registered secondary on prevented drug-related problems, so the registered primary was not replaced or demoted."
+    },
+    {
+      "pmcid": "PMC10627940",
+      "nct_id": "NCT03588104",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SYNONYM_SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "The registry defines 'Change in glycemic control' as change in HbA1c compared between groups, including at 37 weeks. This is the published primary outcome."
+    },
+    {
+      "pmcid": "PMC10631381",
+      "nct_id": "NCT02153047",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "CLINICAL_RESTATEMENT",
+      "verbatim_proof": "",
+      "rationale": "Prolonged 12-month abstinence validated by urinary cotinine is a more specific statement of the registered 'Cessation of tobacco consumption at 12 months'."
+    },
+    {
+      "pmcid": "PMC10642368",
+      "nct_id": "NCT03766256",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "REGISTRY_RECORD_DESCRIBES_PRIOR_PILOT",
+      "verbatim_proof": "",
+      "rationale": "The registry record describes a completed single-arm pilot (n=33, 2019), while the article is a protocol for a later two-site RCT (n=310) that cites the same NCT number. The endpoints differ, but this is better explained as a registration-linkage mismatch between two studies than as outcome switching within one trial."
+    },
+    {
+      "pmcid": "PMC10683968",
+      "nct_id": "NCT04162496",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "DISCLOSED_LONG_TERM_EXTENSION",
+      "verbatim_proof": "",
+      "rationale": "The article uses the same Transverse Neck Line Scale change as the registry. It explicitly labels the day 360 assessment as the primary endpoint of the long-term extension study."
+    },
+    {
+      "pmcid": "PMC10713989",
+      "nct_id": "NCT02885519",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ABBREVIATION_SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "Time to stable RTW at 12 months matches the registered time to return to work for more than four consecutive weeks at 12 months. The article is a labeled 24-month follow-up, and that time point is a registered secondary outcome."
+    },
+    {
+      "pmcid": "PMC10751848",
+      "nct_id": "NCT05125159",
+      "check": "CHECK_4",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "PRIMARY_REPLACED_AND_DEMOTED",
+      "verbatim_proof": "Article: \"The primary outcome of this trial was the one-time success rate of TSP for LA access. The secondary outcomes were the TSP procedure time for LA access, failure rate of the assigned TSP type, contrast agent dose used during TSP, radiation dose, and TSP-related complications.\" | CT.gov primaryOutcomes: \"Total transseptal puncture time\" - \"in minutes and seconds. (Total time required for left atrial access)\"",
+      "rationale": "The registered primary (total transseptal puncture time) is reported as a secondary outcome, and one-time puncture success rate, absent from the registered primary and secondary outcomes, is declared primary. A binary success rate is not a synonym or component of procedure time, and the article sections reviewed do not mention the change."
+    },
+    {
+      "pmcid": "PMC10782943",
+      "nct_id": "NCT03041610",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SYNONYM_SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "The registry defines functional capacity as change measured with the 6-minute walk test at 6 months. This is the published primary outcome."
+    },
+    {
+      "pmcid": "PMC10890109",
+      "nct_id": "NCT04687462",
+      "check": "CHECK_4",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "SECONDARY_TO_PRIMARY_SWAP",
+      "verbatim_proof": "Article: \"The primary outcome was Knee Society Score (KSS). The secondary outcomes were Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) score, Forgotten Joint Score (FJS), and ROM.\" | CT.gov primaryOutcomes: \"Western Ontario and McMaster University Arthritis Index(WOMAC) pain scale\"; CT.gov secondaryOutcomes: \"Knee Society Score\"",
+      "rationale": "The registered secondary (Knee Society Score) is declared primary and the registered primary instrument (WOMAC) is reported as secondary. These are distinct instruments, the shared study ID KC20DISI0965 confirms it is the same trial, and the article does not mention the change."
+    },
+    {
+      "pmcid": "PMC10974694",
+      "nct_id": "NCT04561128",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SYNONYM_SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "The published primary endpoint of safety is a standard restatement of the registered incidence and severity of adverse events. PK, PD and immunogenicity are secondary in both sources."
+    },
+    {
+      "pmcid": "PMC11017946",
+      "nct_id": "NCT05107375",
+      "check": "CHECK_4",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "SECONDARY_TO_PRIMARY_UPGRADE",
+      "verbatim_proof": "Article: \"The primary outcome of this study was a comparison of QIIV immunogenicity between participants in the simultaneous group and the non-simultaneous group 30 days after QIIV vaccination.\" | CT.gov primary: \"Positive conversion rate of SARS-COV-2 neutralizing antibody at day 14 after full inoculation of recombinant Novel Coronavirus vaccine (CHO cells).\" | CT.gov secondary: \"HI antibody GMT, positive conversion rate and serum protection rate of influenza virus typing 30 days after influenza vaccination;\"",
+      "rationale": "The registered primary is SARS-CoV-2 neutralizing antibody seroconversion, while the article's primary is influenza vaccine immunogenicity, which is registered as secondary. The article is not labeled a secondary paper; its limitations say COVID-19 vaccine immunogenicity could not be analyzed \"due to the lack of access to relevant data\", but it does not mention the registered primary."
+    },
+    {
+      "pmcid": "PMC11139872",
+      "nct_id": "NCT03422900",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SAME_ENDPOINT_SYNONYM",
+      "verbatim_proof": "",
+      "rationale": "The published primary (hyperglycaemia associated with enteral nutrition during admission) is the same endpoint as the registered \"HYPERGLUCEMIA POST-ENTERAL NUTRITION\". The flag comes from a spelling variant and a mis-extracted sentence."
+    },
+    {
+      "pmcid": "PMC11249061",
+      "nct_id": "NCT02811263",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "LABELED_SECONDARY_ANALYSIS",
+      "verbatim_proof": "",
+      "rationale": "The article states it is \"a secondary analysis of neuroimaging data\" from the HEAL trial and refers separately to the parent trial's primary outcome. An MRI-based primary for a labeled secondary analysis is not outcome switching."
+    },
+    {
+      "pmcid": "PMC11252308",
+      "nct_id": "NCT03275506",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "LABELED_EXPLORATORY_ANALYSIS",
+      "verbatim_proof": "",
+      "rationale": "The article describes itself as a \"pre-planned exploratory analysis\" and says the trial's primary outcomes are already published. It declares no replacement primary; the flag is a text-extraction artifact."
+    },
+    {
+      "pmcid": "PMC11270761",
+      "nct_id": "NCT03322540",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "DISCLOSED_AMENDMENT_MATCHES_REGISTRY",
+      "verbatim_proof": "",
+      "rationale": "The published primary objective is ORR, which matches the registered primary. OS and PFS are mentioned only as the original phase III endpoints before an openly disclosed protocol amendment."
+    },
+    {
+      "pmcid": "PMC11294024",
+      "nct_id": "NCT02873559",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SAME_ENDPOINT_SYNONYM",
+      "verbatim_proof": "",
+      "rationale": "The 30-second chair stand test (30CST) is the registered \"Stand-up-and Sit-test\", which the registry defines as the number of chair stands in 30 seconds. The endpoint is identical under a different name."
+    },
+    {
+      "pmcid": "PMC11337624",
+      "nct_id": "NCT04663542",
+      "check": "CHECK_4",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "PRIMARY_SECONDARY_SWAP",
+      "verbatim_proof": "Article: \"The recovery times for OHRH was the primary endpoint, while the recovery times for ROM and the time to return to LE were the secondary outcomes.\" | CT.gov primary: \"the time of return to light sports activity\" | CT.gov secondary: \"recovery time of the single-legged heel rise height (SHRH)\"",
+      "rationale": "The registered primary (time to return to light sports activity) is reported as secondary, and the registered secondary (single-leg heel-rise height recovery time) is reported as primary. The two are measured and reported as separate endpoints, and the article does not mention the change."
+    },
+    {
+      "pmcid": "PMC11358349",
+      "nct_id": "NCT05371184",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SAME_ENDPOINT_SYNONYM",
+      "verbatim_proof": "",
+      "rationale": "The cumulative number of vaso-occlusive crises at 24 weeks is a clinical restatement of the registered \"Number of pain crises\" at 24 weeks. Transcranial Doppler is secondary in both sources."
+    },
+    {
+      "pmcid": "PMC11368991",
+      "nct_id": "NCT03881371",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "REGISTRY_ID_MISMATCH_DIFFERENT_TRIAL",
+      "verbatim_proof": "",
+      "rationale": "The cited NCT record describes a different study (safinamide in Chinese Parkinson's disease patients), not exenatide in mild cognitive impairment. This points to a registration-number citation problem, so outcome switching cannot be assessed against this record."
+    },
+    {
+      "pmcid": "PMC11396825",
+      "nct_id": "NCT01987778",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "LABELED_FOLLOW_UP_STUDY",
+      "verbatim_proof": "",
+      "rationale": "The article is labeled an observational follow-up to the original RCT and keeps vasomotor symptom (hot flush) frequency as a primary outcome. HRQoL was added as co-primary, but it was registered with 6- and 24-month follow-up, so the registered primary was not replaced."
+    },
+    {
+      "pmcid": "PMC11410837",
+      "nct_id": "NCT04109547",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "EXACT_MATCH",
+      "verbatim_proof": "",
+      "rationale": "The published primary (change in HbA1c from baseline to week 26) matches the registered primary exactly. Body weight is described as the confirmatory secondary endpoint, consistent with the registry."
+    },
+    {
+      "pmcid": "PMC11443831",
+      "nct_id": "NCT01719640",
+      "check": "CHECK_4",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "PRIMARY_SECONDARY_SWAP",
+      "verbatim_proof": "Article: \"The primary endpoint was the C-peptide area under the curve (C-p AUC) at 1 year. Secondary endpoints included serum insulin AUC, glycated hemoglobin (HbA1c), fasting blood glucose (FBG), exogenous insulin requirement (daily dose per kg), and fasting C-peptide at 1 year as well as the incidence of macrovascular and microvascular complications assessed over an 8-year period.\" | CT.gov primary: \"macrovascular complications\" (8 years); \"microvascular complications\" (8 years) | CT.gov secondary: \"C-peptide AUC\" (1y)",
+      "rationale": "The registered primaries (8-year macrovascular and microvascular complications) are reported as secondary, and the registered secondary (1-year C-peptide AUC) is reported as primary. These are substantively different endpoints, and the article does not mention the difference."
+    },
+    {
+      "pmcid": "PMC11590311",
+      "nct_id": "NCT02123940",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SAME_CONSTRUCT_RESTATEMENT",
+      "verbatim_proof": "",
+      "rationale": "Postextubation respiratory failure within 48 h is a clinical restatement of the registered \"Incidence of postextubation distress\" during 48 hours. The operational definitions differ (clinical signs versus need for ventilatory support), but the construct and time window are the same."
+    },
+    {
+      "pmcid": "PMC11701968",
+      "nct_id": "NCT05135962",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "DISCLOSED_SECONDARY_DATA_ANALYSIS",
+      "verbatim_proof": "",
+      "rationale": "The article discloses \"using secondary data analysis from a two-centre randomized controlled trial\" and says the sample \"was part of another randomized clinical study\". Molar distorotation differs from the registered primary, but the disclosed secondary analysis is a plausible benign explanation."
+    },
+    {
+      "pmcid": "PMC11714818",
+      "nct_id": "NCT04155255",
+      "check": "CHECK_4",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "SECONDARY_TO_PRIMARY_UPGRADE",
+      "verbatim_proof": "Article: \"The primary outcome was cardiorespiratory fitness using physical fitness score (PFS) measured by the modified Harvard step test.\" | CT.gov primary: \"BMI z-score\"; \"Percentage of Body Fat (%)\"; \"Waist Circumference (cm)\"; \"Skeletal Muscle Mass (kg)\" | CT.gov secondary: \"Physical Fitness Score\"",
+      "rationale": "Physical Fitness Score is a registered secondary outcome but is declared the primary, and the four registered adiposity/body-composition primaries are not identified as such. Red prevails narrowly: the paper belongs to a multi-article program supplement, but it never labels itself a secondary-outcome report."
+    },
+    {
+      "pmcid": "PMC11740418",
+      "nct_id": "NCT04710875",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "LABELED_PREPLANNED_SUBSTUDY",
+      "verbatim_proof": "",
+      "rationale": "The Methods state that this \"served as a pre-planned sub-study of a clinical trial aiming to assess the metabolic effects of LAC infusion\" and cite the separately published main results. Cardiac output is therefore the sub-study's endpoint, not a replacement for the registered lipolysis primary."
+    },
+    {
+      "pmcid": "PMC11752099",
+      "nct_id": "NCT05733338",
+      "check": "CHECK_4",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "REGISTERED_PRIMARY_REPLACED",
+      "verbatim_proof": "Article: \"The primary outcome was the change in cerebral hemodynamic index mean blood flow velocity (MFV).\" | CT.gov primary: \"Incidence of acute mountain sickness between IH group and control group\" (time frame: \"After the 6-hour acute hypoxia exposuring.\")",
+      "rationale": "The registered primary is acute mountain sickness incidence after a 6-hour hypoxia exposure, while the article's primary is cerebral mean blood flow velocity, which is not registered as any outcome. The article does not report the registered primary or the 6-hour exposure, and does not label itself a sub-study or secondary analysis."
+    },
+    {
+      "pmcid": "PMC11752128",
+      "nct_id": "NCT03858608",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SAME_ENDPOINT_SYNONYM",
+      "verbatim_proof": "",
+      "rationale": "The published primary (difference in ACQ-6 change from baseline to 16 weeks) matches the registered \"Asthma Control overall change\", defined as ACQ6 change from baseline to week 16. The 52-week results are presented as further outcomes, consistent with the registered long-term secondaries."
+    },
+    {
+      "pmcid": "PMC11811865",
+      "nct_id": "NCT03342495",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "COMPONENT_OF_REGISTERED_OUTCOME",
+      "verbatim_proof": "",
+      "rationale": "The all-cause ED/urgent care visit rate is a specific component of the registered \"Health services utilization\", whose description names the National Ambulatory Care Reporting System used in the article. This narrows a broad registered outcome rather than substituting a different one."
+    },
+    {
+      "pmcid": "PMC11843473",
+      "nct_id": "NCT04128397",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SAME_ENDPOINT_SYNONYM",
+      "verbatim_proof": "",
+      "rationale": "The article defines its primary outcome as \"clinical efficacy, as defined by the YGTSS\", which is the registered Yale Global Tic Severity Scale score. Brain function on fMRI is secondary in both sources."
+    },
+    {
+      "pmcid": "PMC11870290",
+      "nct_id": "NCT05904743",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "same_endpoint_synonym",
+      "verbatim_proof": "",
+      "rationale": "Registered and published primary outcomes are both HbA1c at 17 weeks, tested for non-inferiority. The flag comes from the 'HbA 1c' versus 'HbA1c' spelling."
+    },
+    {
+      "pmcid": "PMC11955319",
+      "nct_id": "NCT05020704",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "wrong_registry_linkage",
+      "verbatim_proof": "",
+      "rationale": "The article reports EMPACT-MI, but NCT05020704 is a different trial, EMPRESS-MI, whose own record lists EMPACT-MI as NCT04509674. This is a dataset linkage mismatch, so the outcomes cannot be compared."
+    },
+    {
+      "pmcid": "PMC12180349",
+      "nct_id": "NCT06172140",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "same_endpoint_identical",
+      "verbatim_proof": "",
+      "rationale": "The article states the primary endpoint was the success rate of painless hysteroscopy, which is identical to the registered primary. The flagged phrase 'tested one-sided' is a text-extraction artifact."
+    },
+    {
+      "pmcid": "PMC12204757",
+      "nct_id": "NCT02386397",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "phase_specific_primary",
+      "verbatim_proof": "",
+      "rationale": "The article keeps limiting toxicity within 6 weeks as the phase Ib primary, matching the registry, and separately names PFS as the phase II primary. The registry summary describes only the dose-finding stage, so this is incomplete phase II registration detail and not replacement of the registered primary."
+    },
+    {
+      "pmcid": "PMC12213319",
+      "nct_id": "NCT02369978",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "labeled_secondary_analysis",
+      "verbatim_proof": "",
+      "rationale": "The title labels this a safety sub-analysis, and the article separately states that the trial's efficacy primary was PCR positivity, matching the registry. The cutaneous-reaction outcome is primary only for the sub-analysis."
+    },
+    {
+      "pmcid": "PMC12224774",
+      "nct_id": "NCT04690608",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "registered_primary_retained_coprimary_added",
+      "verbatim_proof": "",
+      "rationale": "The registered primary, central macular thickness, remains a published primary and its 1-month values are reported. Adding BCVA (a registered secondary) as co-primary and moving the timepoint from 1 to 12 months are real differences, but the registered endpoint was not replaced, so this falls short of the conservative threshold."
+    },
+    {
+      "pmcid": "PMC12266393",
+      "nct_id": "NCT03654807",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "labeled_secondary_analysis",
+      "verbatim_proof": "",
+      "rationale": "The abstract states 'We performed a secondary data analysis of a walking intervention', so the 6-minute walk outcome is primary only for that cadence analysis. It does not claim to replace the parent trial's SHARE-FI primary."
+    },
+    {
+      "pmcid": "PMC12301862",
+      "nct_id": "NCT03129438",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "labeled_ancillary_study",
+      "verbatim_proof": "",
+      "rationale": "The article identifies itself as an ancillary study of the CERTA trial and limits its mRS primary to 'the present analysis'. It is a prognostic EEG cohort analysis, not the main trial report."
+    },
+    {
+      "pmcid": "PMC12425212",
+      "nct_id": "NCT02879656",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "same_endpoint_registered_timepoint",
+      "verbatim_proof": "",
+      "rationale": "PRWE is the primary outcome in both sources, and the published 12-month timepoint is one of the registered timepoints (3 months, 1 year, 2 years)."
+    },
+    {
+      "pmcid": "PMC12495480",
+      "nct_id": "NCT02417012",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "same_endpoint_extension_followup",
+      "verbatim_proof": "",
+      "rationale": "HbA1c is the primary outcome in both sources. The article is openly described as an observational extension with 6-year follow-up, which explains the later timepoint."
+    },
+    {
+      "pmcid": "PMC12554400",
+      "nct_id": "NCT03192215",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "labeled_ancillary_study",
+      "verbatim_proof": "",
+      "rationale": "The article reports the ARCADIA-Cognition ancillary study and assigns the cognitive composite as primary for that component only. It describes the parent ARCADIA trial separately as a secondary stroke prevention study."
+    },
+    {
+      "pmcid": "PMC12613682",
+      "nct_id": "NCT07031817",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "registration_number_mismatch",
+      "verbatim_proof": "",
+      "rationale": "The article cites NCT07031817, but that record is BIPOVITE, a single-group adult bipolar diagnostic study from the same sponsor (Montpellier), not the pediatric CFTSI trial. This points to an incorrect registration number in the article, not outcome switching, and merits a separate identifier note."
+    },
+    {
+      "pmcid": "PMC12635876",
+      "nct_id": "NCT05785832",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "same_endpoint_synonym",
+      "verbatim_proof": "",
+      "rationale": "Both sources specify change in HbA1c from baseline to 13 weeks. The flag comes from the 'HbA 1c' versus 'HbA1c' spelling."
+    },
+    {
+      "pmcid": "PMC12646141",
+      "nct_id": "NCT03509376",
+      "check": "CHECK_4",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "secondary_upgraded_primary_demoted",
+      "verbatim_proof": "Article: \"The pre-specified primary outcome was RD recurrence at 1 year, defined as IRD >20 mm, assessed using ultrasonography.\" and \"Secondary outcomes included health-related quality of life (HRQoL) (measured using RAND-36) 15, 16, low back disability (measured using the Oswestry Disability Index (ODI))\". CT.gov NCT03509376 primaryOutcomes: \"Low back pain\" / \"Improvement in Oswestry 2.0 score\" / \"At one year\"; secondaryOutcomes: \"Recurrence\" / \"Number of symptomatic, recurrent diastasis > 3 cm\" / \"at 1 year\".",
+      "rationale": "In this main trial report, the registered primary (Oswestry low back pain score at one year) is listed as secondary, while the registered secondary (recurrence) is called the pre-specified primary, with its threshold changed from >3 cm to >20 mm. The article cites this same NCT number, does not mention the difference, and the registry snapshot shows no update after April 2018; the protocol itself was not available to check."
+    },
+    {
+      "pmcid": "PMC12668870",
+      "nct_id": "NCT06342726",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "derived_measure_of_registered_endpoint",
+      "verbatim_proof": "",
+      "rationale": "Afterdrop is a decline in esophageal core temperature, so it is derived from the registered primary (core body temperature by esophageal measurement). The 10-minute window falls just after the registered rewarming phase, and the article discloses that the experiment was primarily designed to evaluate rewarming rate."
+    },
+    {
+      "pmcid": "PMC12703320",
+      "nct_id": "NCT06086418",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "same_endpoint_synonym",
+      "verbatim_proof": "",
+      "rationale": "'Time to first rescue opioid analgesia' restates the registered primary 'first need of opiate', described as the time after surgery when the patient first needs an opiate. Pain scores remain secondary in both sources."
+    },
+    {
+      "pmcid": "PMC12783264",
+      "nct_id": "NCT02857842",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "labeled_substudy",
+      "verbatim_proof": "",
+      "rationale": "The article states it is a sub-study embedded within the CORTICO-COP trial, examining biobank biomarkers against 5-year outcomes. Its MACE or mortality primary belongs to the biomarker analysis, not the parent treatment comparison."
+    },
+    {
+      "pmcid": "PMC12783272",
+      "nct_id": "NCT03256760",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "dual_registration_unresolved",
+      "verbatim_proof": "",
+      "rationale": "Relative to NCT03256760, the article does reverse the outcomes (reward tasks primary, depressed mood secondary), but it pools older women from that trial with younger women registered under NCT03848715. That second record is not in the local sources and could list reward as primary, so a benign explanation cannot be excluded; re-adjudicate once it is retrieved."
+    },
+    {
+      "pmcid": "PMC12853480",
+      "nct_id": "NCT04058847",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "disclosed_secondary_research_question",
+      "verbatim_proof": "",
+      "rationale": "The article labels blood pressure and TC/HDL as primary outcomes but discloses that this 'is a secondary research question in the study protocol, with the primary aim being to improve patients' health literacy'. The registry is also internally mixed, stating that the sample size 'is based on blood pressure as the primary outcome', so undisclosed switching is not established."
+    },
+    {
+      "pmcid": "PMC12911751",
+      "nct_id": "NCT05048550",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "same_feasibility_construct",
+      "verbatim_proof": "",
+      "rationale": "The published primary, recruitment and retention, is a feasibility measure closely aligned with the registered primary, acceptance of randomisation. The flagged phrase is part of a statement that no primary outcome was specified for hypothesis testing, not a different endpoint."
+    },
+    {
+      "pmcid": "PMC13064664",
+      "nct_id": "NCT06336772",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SAME_CONSTRUCT_RESTATEMENT",
+      "verbatim_proof": "",
+      "rationale": "The article defines its primary endpoint as chin-shape parameters 'such as total volume change or change in projection', measured on the VECTRA XT. This includes the registered 3D volumetric increase on the same system, so it is a broader restatement and not a different endpoint."
+    },
+    {
+      "pmcid": "PMC13097675",
+      "nct_id": "NCT04657497",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "REGISTRY_ID_MISMATCH_FOLLOWUP_STUDY",
+      "verbatim_proof": "",
+      "rationale": "The cited NCT record describes a different trial (FOY-305 vs placebo), while the article is a retrospective long-term follow-up of EXO-CD24 patients against matched controls. This points to a registration-identifier discrepancy, so outcome switching cannot be assessed against this record."
+    },
+    {
+      "pmcid": "PMC13103875",
+      "nct_id": "NCT05042882",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "PARSER_ARTIFACT_PRIMARY_MATCHES",
+      "verbatim_proof": "",
+      "rationale": "The article states that the primary outcome is the CCI, which matches the registered Comprehensive Complication Index. The flagged text only describes a sensitivity analysis of that outcome."
+    },
+    {
+      "pmcid": "PMC13162520",
+      "nct_id": "NCT07207668",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ABBREVIATION_SYNONYM",
+      "verbatim_proof": "",
+      "rationale": "Published 'PPD reduction at 6 months' is the registered 'Change in probing pocket depth (mm) at treated sites' at 6 months, written as an abbreviation."
+    },
+    {
+      "pmcid": "PMC13183516",
+      "nct_id": "NCT05745545",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "REGISTRY_ID_MISMATCH_DESIGN_PAPER",
+      "verbatim_proof": "",
+      "rationale": "The cited NCT record describes an unrelated Omicron BA.5 mRNA vaccine trial, while the article is a design paper for an IVIG trial in AE-IPF. This is a registration-identifier discrepancy, not evidence of a switched primary outcome."
+    },
+    {
+      "pmcid": "PMC13191191",
+      "nct_id": "NCT04238260",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "REGISTRY_ID_MISMATCH",
+      "verbatim_proof": "",
+      "rationale": "The cited NCT record describes a different study (best-practice stroke physical therapy and walking outcomes), and the article also cites a second registration, ChiCTR2100052515. The mismatch is best explained by an incorrect NCT identifier, so switching from the six-minute walk test to MFIS cannot be inferred."
+    },
+    {
+      "pmcid": "PMC13211981",
+      "nct_id": "NCT04550676",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "LABELED_SECONDARY_ANALYSIS",
+      "verbatim_proof": "",
+      "rationale": "The Methods state 'This is a pre-specified secondary analysis' of the HEALTH trial and refer to the 'primary body composition outcome for this secondary analysis'. The article also acknowledges that the parent trial was sized on physical function and fatigue."
+    },
+    {
+      "pmcid": "PMC13247847",
+      "nct_id": "NCT04835493",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "PARSER_ARTIFACT_PRIMARY_MATCHES",
+      "verbatim_proof": "",
+      "rationale": "The article names change in HbA1c from baseline to 12 months as the primary outcome, identical to the registered primary. The flagged text only describes the statistical model."
+    },
+    {
+      "pmcid": "PMC13251217",
+      "nct_id": "NCT06441071",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "REGISTRY_ID_MISMATCH",
+      "verbatim_proof": "",
+      "rationale": "The NCT record describes a different design: 200 thoracoscopic surgery patients in four arms comparing post-block positions and paravertebral block. The article reports 82 patients in two arms undergoing CT-guided nodule localization, so despite the shared ethics number this is a registration-to-study mismatch and not a demonstrable outcome switch within one trial."
+    },
+    {
+      "pmcid": "PMC13265123",
+      "nct_id": "NCT06494566",
+      "check": "CHECK_4",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "SECONDARY_UPGRADED_TO_PRIMARY",
+      "verbatim_proof": "Article: \"The primary outcome was sarcopenia, represented by its indicators, according to the EWGSOP2 [5]: muscle strength, skeletal muscle mass and physical performance.\" and \"As HGS, the primary endpoint, did not show meaningful changes within the first 105 days postoperatively, further enrolment was halted.\" | CT.gov primaryOutcomes: \"Weight\"; \"Height\" | CT.gov secondaryOutcomes: \"Manual Grip Strength\"; \"Electrical Bioimpedance - Percentage of muscle mass\"",
+      "rationale": "The registered primary outcomes are weight and height, while the article declares sarcopenia indicators as primary and names handgrip strength, a registered secondary outcome, as the primary endpoint. Muscle strength is not a synonym or component of weight or height, and the registry contains no text naming sarcopenia as primary."
+    },
+    {
+      "pmcid": "PMC13269523",
+      "nct_id": "NCT05403320",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "PARSER_ARTIFACT_PRIMARY_MATCHES",
+      "verbatim_proof": "",
+      "rationale": "The published primary outcome (tracheobronchial colonization >10^3 CFU/mL on Day 3 from tracheal aspirate) matches the registered primary. The flagged text is an analysis-subset description."
+    },
+    {
+      "pmcid": "PMC13289338",
+      "nct_id": "NCT06376019",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ABBREVIATION_SYNONYM",
+      "verbatim_proof": "",
+      "rationale": "Published 'OT and DT' are abbreviations of occlusion time and disocclusion time, the registered primary outcome, measured with the same T-Scan device."
+    },
+    {
+      "pmcid": "PMC13339468",
+      "nct_id": "NCT03639506",
+      "check": "CHECK_4",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "SECONDARY_UPGRADED_PRIMARY_DEMOTED",
+      "verbatim_proof": "Article: \"The primary outcome of the study was to compare the rates of day-3 good-quality embryos from the MIT group and the control group. Secondary outcomes included clinical pregnancy rate, live birth rate, and obstetric and neonatal outcomes.\" | CT.gov: \"The primary outcome of the study is live birth rate. The secondary outcomes were clinical pregnancy rate, number of oocytes retrieved, fertility rate, normal fertilization rate, rate of transferable embryo and good quality embryo rate.\"",
+      "rationale": "The registered primary (live birth rate) is reported as secondary, and a registered secondary (good quality embryo rate) is declared primary. Embryo quality is a laboratory endpoint distinct from live birth, and both the registry outcome field and its detailed description name live birth rate as primary."
+    },
+    {
+      "pmcid": "PMC13358245",
+      "nct_id": "NCT04443023",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "LABELED_SECONDARY_ANALYSIS",
+      "verbatim_proof": "",
+      "rationale": "The article is labeled a post hoc analysis of trial secondary outcomes by age and sex. It states that the primary composite outcome was published elsewhere and is not reported here."
+    },
+    {
+      "pmcid": "PMC13380035",
+      "nct_id": "NCT07380152",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "COMPONENT_OF_REGISTERED_PRIMARY",
+      "verbatim_proof": "",
+      "rationale": "The registered primary broadly covers radiological, functional and quality-of-life improvement. FVC is a lung-function measure that plausibly falls within the 'functional' component, so this is a narrower specification and not a different endpoint."
+    },
+    {
+      "pmcid": "PMC13442497",
+      "nct_id": "NCT03281447",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "ABBREVIATION_SYNONYM",
+      "verbatim_proof": "",
+      "rationale": "Published CBI-B change is the registered self-efficacy outcome measured by 'Cancer Behaviour Inventory - Brief', from inclusion to around treatment end or at most one year."
+    },
+    {
+      "pmcid": "PMC13501766",
+      "nct_id": "NCT07183631",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "REGISTRY_INTERNAL_INCONSISTENCY",
+      "verbatim_proof": "",
+      "rationale": "The registry outcome field lists PPD as primary, but the same record's brief summary states 'The primary outcome variable was the clinical attachment level (CAL)', which matches the article. A registry data-entry inconsistency is a plausible benign explanation."
+    },
+    {
+      "pmcid": "PMC13527608",
+      "nct_id": "NCT03409666",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "DISCLOSED_METRIC_CHANGE_SAME_CONSTRUCT",
+      "verbatim_proof": "",
+      "rationale": "The authors openly disclose changing the primary variable from MTPM to subsidence and retroversion without a registry amendment. Both are directional components of the registered construct (RSA 'migration and rotation in three directions' at 2 years), so under the component rule this is a disclosed metric change and not a substantively different endpoint."
+    },
+    {
+      "pmcid": "PMC13574481",
+      "nct_id": "NCT07356830",
+      "check": "CHECK_4",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "REGISTERED_PRIMARY_DEMOTED",
+      "verbatim_proof": "Article: \"The prespecified primary outcome was the continuous 21-item Depression Anxiety Stress Scales (DASS-21) score at follow-up; clinical pregnancy was secondary.\" | CT.gov primaryOutcomes: \"Pregnancy rate\" - \"Pregnant was checked 14 days after the end of artificial insemination.\" (no secondary outcomes registered)",
+      "rationale": "Pregnancy rate is the only registered outcome, but the article declares the DASS-21 psychological score as primary and reports pregnancy as an exploratory secondary outcome. The two endpoints are substantively different, and DASS-21 does not appear in the registry record."
+    },
+    {
+      "pmcid": "PMC13601546",
+      "nct_id": "NCT00017953",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "LABELED_SECONDARY_ANALYSIS",
+      "verbatim_proof": "",
+      "rationale": "The article is a labeled post hoc causal forest analysis of Look AHEAD that evaluates the trial's cardiovascular primary outcome in subgroups. The flagged text describes Kaplan-Meier estimation and does not declare a different endpoint."
+    },
+    {
+      "pmcid": "PMC13821866",
+      "nct_id": "NCT04372953",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "WRONG_TRIAL_LINKAGE",
+      "verbatim_proof": "",
+      "rationale": "The article reports a different trial registered as DRKS00033822. NCT04372953 (POLAR) is cited only in the Discussion as an external study whose results are awaited, so the registry comparison is invalid."
+    },
+    {
+      "pmcid": "PMC8851786",
+      "nct_id": "NCT01869920",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "The published main outcome (exclusive breastfeeding at 6 months) matches the registered primary outcome (EBF at six months). The flag came from a text fragment about intention-to-treat analysis."
+    },
+    {
+      "pmcid": "PMC8889719",
+      "nct_id": "NCT03905239",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "The protocol paper's primary endpoint (proportion of patients achieving the textbook outcome) matches the registered primary outcome. The flag came from an unrelated sentence about recruitment and adjudication."
+    },
+    {
+      "pmcid": "PMC9013185",
+      "nct_id": "NCT02173327",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SYNONYM_SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "The published primary outcome is the spelled-out form of the registered PaO2/FiO2 ratio. The 6, 12 and 18 hour measurement times also match."
+    },
+    {
+      "pmcid": "PMC9259661",
+      "nct_id": "NCT03404141",
+      "check": "CHECK_4",
+      "verdict": "CONFIRMED_DISCREPANCY",
+      "category": "SECONDARY_UPGRADED_PRIMARY_OMITTED",
+      "verbatim_proof": "Article: \"The primary outcomes were those that were focus of the intervention: stress (perceived stress, pregnancy-specific stress and vulnerability to stress) and resilience, which is defined as the ability to cope with stressful situations.\" | CT.gov primaryOutcomes: \"Change in hair cortisol levels\" | CT.gov secondaryOutcomes: \"Change in Perceived Stress Scale (PSS)\"; \"Change in Prenatal Distress Questionnaire (PDQ)\"; \"Change in Connor-Davidson Resilience Scale (CD-RISC)\"",
+      "rationale": "Blue: this is an online COVID-era cohort, and an earlier 2020 paper from the same registration covered hair cortisol. Red: the article cites NCT03404141 as its own registration and declares registered secondary scales (PSS, PDQ, CD-RISC) as primary, without reporting the registered biomarker primary or disclosing the change."
+    },
+    {
+      "pmcid": "PMC9282914",
+      "nct_id": "NCT00877643",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "REGISTERED_LONG_TERM_EXTENSION",
+      "verbatim_proof": "",
+      "rationale": "This is a clearly labeled 5-year follow-up of RACE 3, whose 1-year primary result was already reported. The registry lists the 5-year extension as a secondary outcome, and sinus rhythm remains a co-primary endpoint."
+    },
+    {
+      "pmcid": "PMC9438032",
+      "nct_id": "NCT03328247",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "NESTED_SUBSTUDY",
+      "verbatim_proof": "",
+      "rationale": "This is an explicitly labeled longitudinal observational study nested in the ASICA intervention arm, with its own outcome. The article correctly names the parent trial's primary outcomes as anxiety, depression, worry and quality of life."
+    },
+    {
+      "pmcid": "PMC9587950",
+      "nct_id": "NCT02248519",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "LABELED_SIDE_STUDY",
+      "verbatim_proof": "",
+      "rationale": "The title labels the paper a side-study of the LOGICA trial. It analyzes lymph node metastasis patterns across all patients and does not present this as the trial's randomized primary endpoint."
+    },
+    {
+      "pmcid": "PMC9668395",
+      "nct_id": "NCT03604809",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "DISCLOSED_COVID_FEASIBILITY_CHANGE",
+      "verbatim_proof": "",
+      "rationale": "The registered delirium primary was moved to secondary, but the article states the original objective and discloses the change to a feasibility analysis after COVID-19 early termination, citing pandemic-modification reporting guidance. Feasibility is a process measure in a labeled feasibility report, not a substituted clinical endpoint."
+    },
+    {
+      "pmcid": "PMC9680197",
+      "nct_id": "NCT01994512",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "LABELED_SECONDARY_RADIOLOGICAL_REPORT",
+      "verbatim_proof": "",
+      "rationale": "The article states that it presents only radiological outcomes as a complement to the separately published clinical results, and that power was based on the primary clinical outcome. The registry summary also describes 2-year radiological follow-up including MRI."
+    },
+    {
+      "pmcid": "PMC9682750",
+      "nct_id": "NCT04428021",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "COMPLEMENT_SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "Published 30-day mortality is the arithmetic complement of the registered 30-day survival. The endpoint and time frame are the same."
+    },
+    {
+      "pmcid": "PMC9796788",
+      "nct_id": "NCT02707757",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "Published treatment response is defined as a hemoglobin increase of at least 5 g/L within 2 months. This is identical to the registered primary outcome and time frame."
+    },
+    {
+      "pmcid": "PMC9804472",
+      "nct_id": "NCT03876119",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "NESTED_IMAGING_SUBSTUDY",
+      "verbatim_proof": "",
+      "rationale": "This is a preplanned single-center imaging study nested in the CHOICE trial, and the article discloses that it was not registered together with the main trial. It also reports that the parent trial's registered primary (mRS 0-1 at day 90) was published separately."
+    },
+    {
+      "pmcid": "PMC9807359",
+      "nct_id": "NCT03241914",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SAME_CONSTRUCT_TIMEPOINT_REFINEMENT",
+      "verbatim_proof": "",
+      "rationale": "The complete response rate, assessed by endometrial pathology, is a specific form of the registered pathological response rate, and 16 weeks falls within the registered 12-month window. The shift from 3 months to 16 weeks is disclosed, and adverse events remain secondary."
+    },
+    {
+      "pmcid": "PMC9820614",
+      "nct_id": "NCT02600429",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "The published primary outcome (percentage of subjects with complete healing at Day 29 by corneal fluorescein staining) matches the registered primary outcome. The flag came from a sentence about the endpoint being narrowly missed."
+    },
+    {
+      "pmcid": "PMC9822258",
+      "nct_id": "NCT03769441",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "LABELED_SECONDARY_ANALYSIS",
+      "verbatim_proof": "",
+      "rationale": "The article states that COVAC-EFFECT is a secondary analysis in a subpopulation of the then-ongoing EFFECT-KTx trial and describes the parent trial's exercise tolerance aim. The vaccine IgG and T-lymphocyte responses are registered secondary outcomes, and the registry links a separate exercise capacity paper."
+    },
+    {
+      "pmcid": "PMC9890804",
+      "nct_id": "NCT03486457",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "The published primary endpoint (ACR50 response at month 3) is identical to the registered primary outcome. The flag came from a results sentence stating that the endpoint was met."
+    },
+    {
+      "pmcid": "PMC9923272",
+      "nct_id": "NCT03775265",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "REGISTRY_ID_MISMATCH",
+      "verbatim_proof": "",
+      "rationale": "The article is a staff survey about the SHIELD-RT machine learning study, while the cited NCT03775265 record describes an unrelated bladder cancer chemoradiation trial with atezolizumab. This points to a registration number citation error, not an outcome switch."
+    },
+    {
+      "pmcid": "PMC9969953",
+      "nct_id": "NCT02731508",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "SUBSCALE_SAME_INSTRUMENT",
+      "verbatim_proof": "",
+      "rationale": "The published primary outcome (change in FMA-UE) is the upper extremity subscale of the registered Fugl-Meyer test. This is consistent with the registered upper extremity rehabilitation focus."
+    },
+    {
+      "pmcid": "PMC9973606",
+      "nct_id": "NCT03057977",
+      "check": "CHECK_4",
+      "verdict": "REJECTED_BENIGN_OR_NUANCE",
+      "category": "POST_HOC_SAME_ENDPOINT",
+      "verbatim_proof": "",
+      "rationale": "This is a labeled post hoc subgroup analysis of EMPEROR-Reduced that uses the registered primary composite of cardiovascular death or heart failure hospitalization. The flag came from a sentence about subgroup interaction."
+    }
+  ]
+}

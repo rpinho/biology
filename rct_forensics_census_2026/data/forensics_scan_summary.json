@@ -1,0 +1,30 @@
+{
+  "cohort_n": 4612,
+  "parse_errors": 0,
+  "audited_n": 4612,
+  "check_4_evaluable_n": 1603,
+  "total_unique_flagged_trials": 266,
+  "check_1_flagged_trials": 22,
+  "check_2_flagged_trials": 135,
+  "check_3_flagged_trials": 20,
+  "check_4_flagged_trials": 100,
+  "check_1_subtypes": {
+    "EST_OUTSIDE_CI": 17,
+    "INVERTED_CI": 11
+  },
+  "check_2_subtypes": {
+    "TABLE_PCT_BELOW_LOWER_BOUND": 459,
+    "INLINE_FRACTION_PCT": 37,
+    "TABLE_PCT_GT_100": 3
+  },
+  "check_3_subtypes": {
+    "SIG_TO_NONSIG_2X2": 15,
+    "SIG_TO_NONSIG_TTEST": 2,
+    "NONSIG_TO_SIG_TTEST": 3,
+    "NONSIG_TO_SIG_2X2": 5
+  },
+  "check_4_subtypes": {
+    "ZERO_OVERLAP_PRIMARY_CANDIDATE": 74,
+    "SECONDARY_TO_PRIMARY_UPGRADE_CANDIDATE": 26
+  }
+}

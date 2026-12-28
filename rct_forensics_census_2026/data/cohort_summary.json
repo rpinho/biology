@@ -1,0 +1,84 @@
+{
+  "epmc_total_raw": 23105,
+  "eligible_pool": 20998,
+  "excluded_pre_sample": {
+    "excluded_title_type": 1822,
+    "year_out_of_range": 20,
+    "overlap_trial_outcome_drift_2026": 173,
+    "excluded_pubtype": 77,
+    "non_english": 13,
+    "duplicate_pmcid": 2
+  },
+  "seed": 20261228,
+  "sampled_count": 5200,
+  "xml_download_stats": {
+    "cached": 60,
+    "downloaded_ncbi": 5138,
+    "missing_or_no_body": 2
+  },
+  "nct_link_stats": {
+    "unique_xml": 4463,
+    "multi_nct_3": 50,
+    "multi_nct_2": 144,
+    "unique_registration_stmt": 173,
+    "unique_abstract": 322,
+    "multi_nct_4": 21,
+    "multi_nct_5": 10,
+    "multi_nct_7": 3,
+    "multi_nct_6": 5,
+    "multi_nct_8": 5,
+    "multi_nct_16": 1,
+    "no_xml": 2,
+    "multi_nct_19": 1
+  },
+  "duplicate_nct_dropped": 216,
+  "ctgov_download_stats": {
+    "downloaded_ctgov": 4735,
+    "not_found": 7
+  },
+  "ct_filter_stats": {
+    "included": 4612,
+    "non_interventional_OBSERVATIONAL": 80,
+    "non_randomized_NON_RANDOMIZED": 42,
+    "missing_ctgov_json": 7,
+    "non_interventional_": 1
+  },
+  "final_cohort_n": 4612,
+  "by_year": {
+    "2022": 731,
+    "2023": 764,
+    "2024": 803,
+    "2025": 1202,
+    "2026": 1112
+  },
+  "by_journal_tier": {
+    "Tier 3: Peer-Reviewed Specialty": 2661,
+    "Tier 4: Broad / Mega-OA": 1311,
+    "Tier 2: High-Impact Specialty": 574,
+    "Tier 1: Top General Medical": 66
+  },
+  "by_specialty": {
+    "Oncology": 660,
+    "Cardiology & Vascular": 657,
+    "Other Clinical": 618,
+    "Neurology & Psychiatry": 600,
+    "Infectious Disease": 533,
+    "Endocrinology & Metabolic": 370,
+    "Surgery & Anesthesiology": 346,
+    "Pediatrics & OB-GYN": 275,
+    "Public Health & Behavioral": 174,
+    "Musculoskeletal & Rehab": 157,
+    "Respiratory & Critical Care": 127,
+    "Gastroenterology & Hepatology": 95
+  },
+  "by_phase": {
+    "NA": 2798,
+    "PHASE3": 684,
+    "PHASE2": 429,
+    "PHASE4": 297,
+    "PHASE1": 205,
+    "PHASE2/PHASE3": 95,
+    "PHASE1/PHASE2": 73,
+    "EARLY_PHASE1": 31
+  }
+}

@@ -9,3 +9,9 @@ trial_outcome_drift_2026/raw_sources/
 trial_outcome_drift_2026/data/ctgov_census_2024_2026.json
 trial_outcome_drift_2026/data/cohort_linked_oa.json
 trial_outcome_drift_2026/data/forensics_raw_candidates.json
+
+rct_forensics_census_2026/raw_sources/
+rct_forensics_census_2026/data/forensics_all_candidates_raw.json
+rct_forensics_census_2026/data/sampled_candidates_5200.json
+rct_forensics_census_2026/data/court_dossier_check_*.json
+rct_forensics_census_2026/referee/chunks/
