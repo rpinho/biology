@@ -1,5 +1,7 @@
 # Human Proteome AlphaFold DB vs. 2024-2026 Experimental RCSB PDB Structural Audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25704899.svg)](https://doi.org/10.5281/zenodo.25704899)
+
 **One-sentence summary:** Across **2,093** reference-mapped high-resolution (`<= 2.0 A`) human crystal and cryo-EM chains (**835** unique human UniProt proteins) deposited in 2024-2026, PAE-clustered domain alignment (average-linkage `<= 5.0 A`) cuts high-confidence (`pLDDT >= 90`) `> 3.0 A` C-alpha RMSD disagreements 3.2-fold from **4.00%** (32/800) to **1.26%** (10/796), and **10/10** surviving primary PAE-cluster disagreements are associated with quaternary assembly or crystallographic exchange (**9** domain-swapped/strand-exchanged structures with **68.0-97.9%** exact same-entity CA-CA interchain contact replacement, plus **1** patient-derived ALECT2 amyloid fibril fold-switch), with **0** demonstrated native-monomer misfolds (95% Wilson upper bound **0.48%** for this observed sample).
 
 ![Human Proteome AlphaFold DB vs. 2024-2026 Experimental Structures](figures/human_afdb_vs_pdb_audit_v1_pal256.png)
