@@ -3,7 +3,7 @@
 ![2022-2026 Open-Access Biomedical RCT Statistical Forensics Census Summary](figures/rct_forensics_census_summary_v1.png)
 
 > **Status:** Cross-lab blind-refereed (`2/2` unanimous Blue/Red Adversarial Court: `Claude Opus 5.6` + `Codex GPT-6.3 Astra`, `92.78%` exact agreement, `Cohen's kappa = 0.8280`).
-> **Zenodo DOI:** *(Pending minting; badge updated immediately after Zenodo HTTP-200 verification.)*
+> **Zenodo DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25703687.svg)](https://doi.org/10.5281/zenodo.25703687) (`10.5281/zenodo.25703687`; concept DOI `10.5281/zenodo.25703686`)
 > **Scope & Framing:** This study reports strictly objective, deterministic mathematical and registry-vs-publication discrepancies identified from official primary-source APIs (Europe PMC / NCBI PMC JATS XML and ClinicalTrials.gov v2). It makes no allegation of fraud, fabrication, or misconduct against any author, journal, sponsor, or institution.
 
 ## Headline Finding
