@@ -1,0 +1,28 @@
+{
+  "topic": "Biomedical RCT statistical forensics audit (N = 4,612)",
+  "scraped_at": "2026-12-28",
+  "source": "api.vxtwitter.com (live verbatim scrape)",
+  "benchmarks": [
+    {
+      "url": "https://x.com/rpinho_sci/status/2133198187334623675",
+      "author": "@rpinho_sci",
+      "likes": 3931,
+      "retweets": 808,
+      "replies": 121,
+      "text": "I audited 31,545 recent clinical trials and found that roughly 1 in 5 checkable papers print numbers that cannot arithmetically exist.",
+      "slop_score": 1
+    },
+    {
+      "url": "https://x.com/rpinho_sci/status/2135171229220839880",
+      "author": "@rpinho_sci",
+      "likes": 7,
+      "retweets": 0,
+      "replies": 3,
+      "text": "Are Anthropic's Claude Conjectures real biology or just trivia? I audited 100 of the 270 against raw public sequencing data.\n\n52 hold up in sequence and 0 were falsified, yet ~80% are narrow curiosities in obscure species. Only 13-19 are high-impact human or immune leads.",
+      "slop_score": 1
+    }
+  ],
+  "draft_slop_score": 1,
+  "reply_slop_scores": [1, 1],
+  "notes": "Plain-English finding-first clinical trial audit. Strictly objective printed math and registry discrepancies; zero misconduct accusations, zero em dashes, zero AI slop."
+}

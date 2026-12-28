@@ -1,0 +1,29 @@
+{
+  "study_id": "rct-forensics-census-4612-2026",
+  "findings": [
+    {
+      "headline": "4,612 recent medical trials audited against ClinicalTrials.gov: 70 print bulletproof math or outcome errors confirmed by two independent AI models, including identical 3/35 vs 3/35 groups printed as p = 0.022. Top journals had the same error rate as small ones.",
+      "detail": "Unanimous 2/2 cross-lab consensus (Opus 5.6 + GPT-6.3 Astra, kappa = 0.83) across 4,612 strictly new 2022-2026 OA PMC RCTs.",
+      "has_number": true,
+      "visual_05s": true
+    },
+    {
+      "headline": "Top medical journals had the same clinical trial error rate as small open-access journals (Tier 1: 3.03% vs Tier 4: 1.37%, chi-square p = 0.725).",
+      "detail": "Uniform discrepancy prevalence across all 4 journal tiers and across 2022-2026 (p = 0.384).",
+      "has_number": true,
+      "visual_05s": true
+    },
+    {
+      "headline": "A 2024 clinical trial printed identical 3/35 (8.6%) vs 3/35 (8.6%) arm counts with p = 0.022 (exact math p = 1.000).",
+      "detail": "PMC11700878 / NCT04601350 in Clinical Interventions in Aging Table 4.",
+      "has_number": true,
+      "visual_05s": true
+    },
+    {
+      "headline": "11 of 1,603 evaluable medical trials switched their pre-registered ClinicalTrials.gov primary outcome in the published paper.",
+      "detail": "Unanimous 2/2 Check 4 findings (95.0% exact agreement, kappa = 0.786).",
+      "has_number": true,
+      "visual_05s": false
+    }
+  ]
+}

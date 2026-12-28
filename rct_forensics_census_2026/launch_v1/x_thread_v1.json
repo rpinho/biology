@@ -1,0 +1,27 @@
+{
+  "study_id": "rct-forensics-census-4612-2026",
+  "account": "@rpinho_sci",
+  "zenodo_doi": "10.5281/zenodo.25703687",
+  "github_url": "https://github.com/rpinho/biology/tree/main/rct_forensics_census_2026",
+  "status": "READY_TO_LAUNCH",
+  "posts": [
+    {
+      "index": 1,
+      "role": "Post 1 (Top-Level Launch)",
+      "text": "I audited 4,612 medical trials from the past 5 years against ClinicalTrials.gov: 70 print bulletproof math or outcome errors confirmed by two independent AI models, including identical 3/35 vs 3/35 groups printed as p = 0.022. Top journals had the same rate as small ones.",
+      "media": "launch_v1/card1_rct_4612_eli5_pal256.png"
+    },
+    {
+      "index": 2,
+      "role": "Reply 1 (4-Check Breakdown + Multi-Panel Figure)",
+      "text": "73 errors in 70 trials: 42 impossible table %, 17 outside 95% CIs, 11/1,603 primary-outcome switches, 3 p-value flips. Flat across journal tiers (p = 0.725).",
+      "media": "figures/rct_forensics_census_summary_v1.png"
+    },
+    {
+      "index": 3,
+      "role": "Reply 2 (Cross-Lab Verification + Code + Zenodo DOI)",
+      "text": "Opus 5.6 and GPT-6.3 Astra independently audited all 277 raw flags (92.8% agreement, kappa = 0.83), rejecting 66.4% as benign.\n\nAll 70 XML/JSON sources, code, and CSV:\nhttps://github.com/rpinho/biology/tree/main/rct_forensics_census_2026\nhttps://doi.org/10.5281/zenodo.25703687",
+      "media": null
+    }
+  ]
+}
