@@ -1,0 +1,1299 @@
+{
+  "audit_name": "Disclosure, Prior-Reporting & Spin-Direction Forensic Audit of 13 Verified Primary-Outcome Switches",
+  "audit_date_utc": "2026-12-28T13:14:15Z",
+  "cohort_n": 13,
+  "cohort_composition": {
+    "rct_forensics_census_2026_check_4": 11,
+    "trial_outcome_drift_2026_check_b": 2
+  },
+  "referees": [
+    "Claude Opus 5.6 (claude -p --model claude-opus-5-6)",
+    "Codex GPT-6.3 Astra (codex exec -m gpt-6.3-astra -c model_reasoning_effort=high)"
+  ],
+  "summary": {
+    "undisclosed_count": 13,
+    "disclosed_count": 0,
+    "prior_erratum_or_pubpeer_count": 0,
+    "spin_counts": {
+      "NULL_TO_POSITIVE_UNDISCLOSED": 2,
+      "POSITIVE_TO_POSITIVE_UNDISCLOSED": 4,
+      "NULL_TO_NULL_UNDISCLOSED": 7,
+      "DISCLOSED_OR_ERRATUM": 0
+    },
+    "cross_lab_inter_rater": {
+      "disclosure_agreement": "13/13 (100.0%)",
+      "spin_classification_agreement_pre_adjudication": "11/13 (84.6%)",
+      "all_4_fields_exact_agreement_pre_adjudication": "10/13 (76.9%)"
+    }
+  },
+  "trials": [
+    {
+      "pmcid": "PMC11752099",
+      "nct_id": "NCT05733338",
+      "doi": "10.1002/acn3.52248",
+      "source_study": "rct_forensics_census_2026 (CHECK_4)",
+      "pub_year": 2025,
+      "journal": "Annals of clinical and translational neurology",
+      "title": "Intermittent hypoxia training improves cerebral blood flow without cognitive impairment.",
+      "registration_timing": "PROSPECTIVE",
+      "ctgov_status": {
+        "overallStatus": "UNKNOWN",
+        "startDate": {
+          "date": "2023-03-01",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDate": {
+          "date": "2023-04-30",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2023-01-10",
+        "lastUpdateSubmitDate": "2023-03-28",
+        "hasResults": false
+      },
+      "registered_primary_outcome": "Incidence of acute mountain sickness between IH group and control group, assessed with the 2018 Lake Louise Scoring System (LLSS) score [0-12]; time frame: After the 6-hour acute hypoxia exposuring.",
+      "published_primary_outcome": "Change in cerebral hemodynamic index mean blood flow velocity (MFV), measured by transcranial Doppler at the right middle cerebral artery at baseline and after the 5-day intermittent hypoxia or sham training.",
+      "switch_type": "Registered primary outcome omitted and replaced by a published primary outcome (MFV) that is not listed among the registered primary or secondary outcomes; the assessment timepoint also differs (after 6-hour acute hypoxia exposure vs. after 5-day training).",
+      "author_disclosure_status": "UNDISCLOSED",
+      "author_disclosure_quote": "NONE",
+      "prior_reporting_status": "NONE_FOUND",
+      "prior_reporting_sources_checked": [
+        "PubPeer",
+        "Retraction Watch",
+        "Journal Errata/Corrigenda",
+        "PMC related-article XML tags"
+      ],
+      "registered_primary_result_status": "OMITTED",
+      "registered_primary_p_value": "NOT REPORTED",
+      "registered_primary_result_quote": "NONE",
+      "published_primary_result_status": "POSITIVE",
+      "published_primary_p_value": "p < 0.05 (between-group difference in change from baseline; exact value not given in the text)",
+      "published_primary_result_quote": "Additionally, there were statistically significant differences in the changes in parameters of PSV, EDV, MFV, and CVCi before and after training between the two groups (p < 0.05) (Fig. 3).",
+      "spin_classification": "NULL_TO_POSITIVE_UNDISCLOSED",
+      "cross_lab_agreement": {
+        "disclosure_exact_match": true,
+        "spin_exact_match": true,
+        "all_4_fields_exact_match": true,
+        "opus_5_6_spin": "NULL_TO_POSITIVE_UNDISCLOSED",
+        "gpt_6_3_astra_spin": "NULL_TO_POSITIVE_UNDISCLOSED"
+      },
+      "adjudication_note": "Unanimous cross-lab agreement (Claude Opus 5.6 + Codex GPT-6.3 Astra) across all 4 audit fields.",
+      "xml_numeric_verification": {
+        "published_p_tokens_checked": [
+          "0.05"
+        ],
+        "tokens_found_in_raw_xml": [
+          "0.05"
+        ],
+        "verified": true
+      },
+      "opus_5_6_raw": {
+        "pmcid": "PMC11752099",
+        "nct_id": "NCT05733338",
+        "registered_primary_outcome": "Incidence of acute mountain sickness between IH group and control group, assessed with the 2018 Lake Louise Scoring System (LLSS) score [0-12]; time frame: After the 6-hour acute hypoxia exposuring.",
+        "published_primary_outcome": "Change in cerebral hemodynamic index mean blood flow velocity (MFV), measured by transcranial Doppler at the right middle cerebral artery at baseline and after the 5-day intermittent hypoxia or sham training.",
+        "switch_type": "Registered primary outcome omitted and replaced by a published primary outcome (MFV) that is not listed among the registered primary or secondary outcomes; the assessment timepoint also differs (after 6-hour acute hypoxia exposure vs. after 5-day training).",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "OMITTED",
+        "registered_primary_result_quote": "NONE",
+        "registered_primary_p_value": "NOT REPORTED",
+        "published_primary_result_status": "POSITIVE",
+        "published_primary_result_quote": "Additionally, there were statistically significant differences in the changes in parameters of PSV, EDV, MFV, and CVCi before and after training between the two groups (p < 0.05) (Fig. 3).",
+        "published_primary_p_value": "p < 0.05 (between-group difference in change from baseline; exact value not given in the text)",
+        "spin_classification": "NULL_TO_POSITIVE_UNDISCLOSED",
+        "registration_timing": "PROSPECTIVE",
+        "neutral_notes": "Classification basis: the registered primary is OMITTED, not reported as null. No acute mountain sickness incidence, Lake Louise score, or 6-hour acute hypoxia exposure appears in the supplied article text, so the direction of that result is unknown. The label NULL_TO_POSITIVE_UNDISCLOSED applies because its definition includes omitted registered primaries. Published primary: the article defines it as the change in MFV, and the between-group comparison of change is reported as p < 0.05 (Fig. 3), which supports POSITIVE. However, the between-group comparison of post-training MFV values in Table 2 was not statistically significant (68.77 ± 16.12 vs. 63.49 ± 12.06, p = 0.070). The POSITIVE status therefore depends on using the change-from-baseline analysis, which matches the article's stated definition. The abstract does not name MFV as the primary outcome or report its between-group p-value; the between-group results it highlights are peak systolic velocity (p = 0.049), cerebrovascular conductance index (p = 0.027), and cerebrovascular resistance index (p = 0.044). Disclosure: the article cites NCT05733338 but contains no statement that the primary outcome was changed from or differed from the registration, and it does not describe itself as a sub-study or secondary analysis. Registered secondary outcomes were serum parameters, incidence of intracranial hypertension, and incidence of decreased reaction and executive ability, all after the 6-hour acute hypoxia exposure; none is a cerebral blood flow velocity measure. Registration timing: first submitted 2023-01-10, before the actual start date of 2023-03-01, so prospective. The registry lists an estimated primary completion date of 2023-04-30, while the article reports recruitment from March 1, 2023, to September 1, 2023. The registry record was last updated 2023-03-28 and has no posted results. Co-primary outcomes: none; one primary outcome is registered and one is stated in the article. The dossier does not establish the reason for the discrepancy."
+      },
+      "gpt_6_3_astra_raw": {
+        "pmcid": "PMC11752099",
+        "nct_id": "NCT05733338",
+        "registered_primary_outcome": "Incidence of acute mountain sickness between IH group and control group, assessed using the 2018 Lake Louise Scoring System (LLSS) after the 6-hour acute hypoxia exposure.",
+        "published_primary_outcome": "The primary outcome was the change in cerebral hemodynamic index mean blood flow velocity (MFV).",
+        "switch_type": "Complete replacement of the registered primary outcome with an outcome absent from both the registered primary and secondary outcomes.",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "OMITTED",
+        "registered_primary_result_quote": "NONE",
+        "registered_primary_p_value": "NONE",
+        "published_primary_result_status": "POSITIVE",
+        "published_primary_result_quote": "Additionally, there were statistically significant differences in the changes in parameters of PSV, EDV, MFV, and CVCi before and after training between the two groups (p < 0.05) (Fig. 3).",
+        "published_primary_p_value": "p < 0.05",
+        "spin_classification": "NULL_TO_POSITIVE_UNDISCLOSED",
+        "registration_timing": "PROSPECTIVE",
+        "neutral_notes": "The registration was prospective based on the first submission date (2023-01-10) preceding the actual study start date (2023-03-01). The registration and publication each designate one primary outcome, with no multiple co-primary outcomes. The article cites NCT05733338 but contains no explicit acknowledgment or explanation of the primary-outcome discrepancy anywhere in the supplied full text, tables, footnotes, or back matter. The registered acute mountain sickness incidence, Lake Louise assessment, and specified 6-hour acute hypoxia exposure are not reported in the article. ClinicalTrials.gov indicates that no results were posted. The published primary outcome is the change in MFV from baseline to after training. The Results section explicitly reports a statistically significant between-group difference in MFV change (p < 0.05, Fig. 3), without providing an exact MFV-specific p-value in the supplied text. Table 2 reports p = 0.070 for the between-group comparison of absolute post-training MFV values, which is distinct from the designated change-from-baseline outcome. The classification follows the stipulated inclusion of omitted registered outcomes in NULL_TO_POSITIVE_UNDISCLOSED. The statistical significance of the registered primary outcome remains unknown."
+      }
+    },
+    {
+      "pmcid": "PMC9259661",
+      "nct_id": "NCT03404141",
+      "doi": "10.1016/j.jpsychires.2022.07.016",
+      "source_study": "rct_forensics_census_2026 (CHECK_4)",
+      "pub_year": 2022,
+      "journal": "Journal of psychiatric research",
+      "title": "Online cognitive behavioural therapy as a psychological vaccine against stress during the COVID-19 pandemic in pregnant women: A randomised controlled trial.",
+      "registration_timing": "PROSPECTIVE",
+      "ctgov_status": {
+        "overallStatus": "UNKNOWN",
+        "startDate": {
+          "date": "2018-06-01",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDate": {
+          "date": "2021-06",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2017-12-15",
+        "lastUpdateSubmitDate": "2021-04-30",
+        "hasResults": false
+      },
+      "registered_primary_outcome": "Change in hair cortisol levels (Change in hair cortisol levels at different time points; time frame: Baseline, and 3 months)",
+      "published_primary_outcome": "Stress and resilience, measured by four self-report questionnaires before and after the 8-session intervention: perceived stress (PSS-14), pregnancy-specific stress (PDQ), vulnerability to stress (IVE) and resilience (CD-RISC, 10-item version)",
+      "switch_type": "Registered sole primary outcome (hair cortisol) not reported in the article; registered secondary outcomes (PSS, PDQ, CD-RISC) presented as primary; one measure not listed in the registration (Stress Vulnerability Inventory, IVE) added as primary",
+      "author_disclosure_status": "UNDISCLOSED",
+      "author_disclosure_quote": "NONE",
+      "prior_reporting_status": "NONE_FOUND",
+      "prior_reporting_sources_checked": [
+        "PubPeer",
+        "Retraction Watch",
+        "Journal Errata/Corrigenda",
+        "PMC related-article XML tags"
+      ],
+      "registered_primary_result_status": "OMITTED",
+      "registered_primary_p_value": "NOT REPORTED",
+      "registered_primary_result_quote": "NONE - no hair cortisol result from this trial is reported in the provided article text or tables. The only mention of hair cortisol is in the Introduction and concerns an earlier study: \"Specifically, a recent study showed a reduction in the level of pregnancy-specific stress, perceived stress, cortisol in hair, together with lower general psychopathological symptomatology in women who followed stress-management CBT during their pregnancy (Romero-Gonzalez et al., 2020).\"",
+      "published_primary_result_status": "POSITIVE",
+      "published_primary_p_value": "Group x time interaction: PDQ p ≤ .002; PSS-14 p ≤ .007; CD-RISC p ≤ .001; IVE: no interaction found, p-value not reported in the provided text",
+      "published_primary_result_quote": "\"The linear mixed models showed interaction in pregnancy-specific stress scores (PDQ) (F (2, 197.48) = 6.27; p ≤ .002; η2 = 0.06) and perceived stress scores (PSS-14) (F (2, 192.78) = 5.02; p ≤ .007; η2 = 0.05) between the pre- and post-treatment.\" | \"In addition, a linear mixed model presented interaction in the resilience variable (CD-RISC) (F (2, 192.78) = 7.08, p ≤ .001; η 2 = 0.07).\" | \"No interaction was found for the vulnerability to stress variable.\"",
+      "spin_classification": "NULL_TO_POSITIVE_UNDISCLOSED",
+      "cross_lab_agreement": {
+        "disclosure_exact_match": true,
+        "spin_exact_match": true,
+        "all_4_fields_exact_match": true,
+        "opus_5_6_spin": "NULL_TO_POSITIVE_UNDISCLOSED",
+        "gpt_6_3_astra_spin": "NULL_TO_POSITIVE_UNDISCLOSED"
+      },
+      "adjudication_note": "Unanimous cross-lab agreement (Claude Opus 5.6 + Codex GPT-6.3 Astra) across all 4 audit fields.",
+      "xml_numeric_verification": {
+        "published_p_tokens_checked": [
+          ".002",
+          ".007",
+          ".001"
+        ],
+        "tokens_found_in_raw_xml": [
+          ".002",
+          ".007",
+          ".001"
+        ],
+        "verified": true
+      },
+      "opus_5_6_raw": {
+        "pmcid": "PMC9259661",
+        "nct_id": "NCT03404141",
+        "registered_primary_outcome": "Change in hair cortisol levels (Change in hair cortisol levels at different time points; time frame: Baseline, and 3 months)",
+        "published_primary_outcome": "Stress and resilience, measured by four self-report questionnaires before and after the 8-session intervention: perceived stress (PSS-14), pregnancy-specific stress (PDQ), vulnerability to stress (IVE) and resilience (CD-RISC, 10-item version)",
+        "switch_type": "Registered sole primary outcome (hair cortisol) not reported in the article; registered secondary outcomes (PSS, PDQ, CD-RISC) presented as primary; one measure not listed in the registration (Stress Vulnerability Inventory, IVE) added as primary",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "OMITTED",
+        "registered_primary_result_quote": "NONE - no hair cortisol result from this trial is reported in the provided article text or tables. The only mention of hair cortisol is in the Introduction and concerns an earlier study: \"Specifically, a recent study showed a reduction in the level of pregnancy-specific stress, perceived stress, cortisol in hair, together with lower general psychopathological symptomatology in women who followed stress-management CBT during their pregnancy (Romero-Gonzalez et al., 2020).\"",
+        "registered_primary_p_value": "NOT REPORTED",
+        "published_primary_result_status": "POSITIVE",
+        "published_primary_result_quote": "\"The linear mixed models showed interaction in pregnancy-specific stress scores (PDQ) (F (2, 197.48) = 6.27; p ≤ .002; η2 = 0.06) and perceived stress scores (PSS-14) (F (2, 192.78) = 5.02; p ≤ .007; η2 = 0.05) between the pre- and post-treatment.\" | \"In addition, a linear mixed model presented interaction in the resilience variable (CD-RISC) (F (2, 192.78) = 7.08, p ≤ .001; η 2 = 0.07).\" | \"No interaction was found for the vulnerability to stress variable.\"",
+        "published_primary_p_value": "Group x time interaction: PDQ p ≤ .002; PSS-14 p ≤ .007; CD-RISC p ≤ .001; IVE: no interaction found, p-value not reported in the provided text",
+        "spin_classification": "NULL_TO_POSITIVE_UNDISCLOSED",
+        "registration_timing": "PROSPECTIVE",
+        "neutral_notes": "Classification basis: the 'NULL' side of the classification reflects omission, not a reported null result. The article does not report a hair cortisol result, does not say whether hair cortisol was collected in this cohort, and does not explain its absence. No inference about the direction of any cortisol result is possible from the dossier. Disclosure: the article cites NCT03404141 as its registration, but the provided text contains no statement that its primary outcomes differ from the registered primary outcome. It explains the choice of stress and resilience as 'focus of the intervention' without referring to the registered outcome. Multiple primary outcomes: the registration lists one primary outcome, while the article names four primary measures. Three (PDQ, PSS-14, CD-RISC) had statistically significant group x time interactions and one (IVE) did not, so POSITIVE applies to three of the four. The provided text does not describe a hierarchy among the four measures or a multiplicity adjustment across them. Nature of the test: the between-group evidence is the omnibus three-arm group x time interaction. The Tukey post hoc p-values in Table 3 are for pre-post changes within each group, and no pairwise between-arm p-values are given in the provided text. Registration timing: studyFirstSubmitDate 2017-12-15 precedes the registered startDate 2018-06-01 (ACTUAL). The article reports recruitment for this cohort from September 2020 to June 2021, during the COVID-19 pandemic and after the registered start date. The last registry update submission was 2021-04-30, and the registry record provided still lists hair cortisol as the sole primary outcome. Other registry-article differences: the registry describes a 25-item CD-RISC scored 0-100, while the article used the 10-item version scored 0-40; the registered time frame is baseline and 3 months, while the article assessed participants before the intervention and at the end of 8 weekly sessions. Internal reporting difference: the PSS-14 interaction degrees of freedom are (2, 192.78) in the Results text and (2, 197.61) in Table 3, with the same F value (5.02) and p-value (.007). Scope limit: the supplementary file (Multimedia component 1) and the registry version history were not included in the dossier and were not assessed."
+      },
+      "gpt_6_3_astra_raw": {
+        "pmcid": "PMC9259661",
+        "nct_id": "NCT03404141",
+        "registered_primary_outcome": "Change in hair cortisol levels at baseline and 3 months.",
+        "published_primary_outcome": "Stress (perceived stress [PSS-14], pregnancy-specific stress [PDQ] and vulnerability to stress [IVE]) and resilience (CD-RISC-10), assessed before and after the intervention.",
+        "switch_type": "Omission of the sole registered primary outcome, promotion of registered secondary outcomes (PSS, PDQ and CD-RISC) to primary status, and addition of an unregistered primary outcome (IVE). The published resilience measure uses the 10-item version instead of the registered 25-item version.",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "OMITTED",
+        "registered_primary_result_quote": "NONE",
+        "registered_primary_p_value": "NOT REPORTED",
+        "published_primary_result_status": "POSITIVE",
+        "published_primary_result_quote": "The linear mixed models showed interaction in pregnancy-specific stress scores (PDQ) (F (2, 197.48) = 6.27; p ≤ .002; η2 = 0.06) and perceived stress scores (PSS-14) (F (2, 192.78) = 5.02; p ≤ .007; η2 = 0.05) between the pre- and post-treatment.\nNo interaction was found for the vulnerability to stress variable.\nIn addition, a linear mixed model presented interaction in the resilience variable (CD-RISC) (F (2, 192.78) = 7.08, p ≤ .001; η 2 = 0.07).",
+        "published_primary_p_value": "PDQ: p ≤ .002; PSS-14: p ≤ .007; CD-RISC: p ≤ .001; IVE: no interaction reported, numerical p-value not reported.",
+        "spin_classification": "NULL_TO_POSITIVE_UNDISCLOSED",
+        "registration_timing": "PROSPECTIVE",
+        "neutral_notes": "The registry's first submission date (2017-12-15) preceded its actual study start date (2018-06-01). The article reports recruitment from September 2020 to June 2021. The registry specifies one primary outcome. The publication specifies multiple primary outcomes across two domains, stress and resilience, measured using four instruments. Three of the four published primary measures demonstrated statistically significant omnibus group-by-time interactions across the three randomized groups. Vulnerability to stress (IVE) had no reported interaction. The POSITIVE classification reflects the three significant published primary measures, with the null IVE finding retained explicitly. The interaction tests do not individually establish each pairwise treatment comparison. The Results narrative and Table 3 report different denominator degrees of freedom for PSS-14 (192.78 and 197.61, respectively), with the same reported significance level of .007. The article mentions hair cortisol when describing a previous study but provides no hair cortisol result for the current randomized comparison. The registry has no posted results. The registered primary outcome is therefore classified as omitted, and its statistical significance cannot be determined. The supplied article cites NCT03404141 and explains the therapeutic relevance of stress and resilience without explicitly acknowledging a change from the registered primary outcome. The spin classification follows the specified rule for an omitted registered primary outcome and significant published primary outcomes."
+      }
+    },
+    {
+      "pmcid": "PMC10751848",
+      "nct_id": "NCT05125159",
+      "doi": "10.1093/europace/euad349",
+      "source_study": "rct_forensics_census_2026 (CHECK_4)",
+      "pub_year": 2023,
+      "journal": "Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",
+      "title": "Angioplasty Guidewire-Assisted vs. Conventional Transseptal Puncture for Left Atrial Appendage Occlusion: a multicentre randomized controlled trial.",
+      "registration_timing": "RETROSPECTIVE",
+      "ctgov_status": {
+        "overallStatus": "UNKNOWN",
+        "startDate": {
+          "date": "2021-01-01",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDate": {
+          "date": "2022-01-01",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2021-10-31",
+        "lastUpdateSubmitDate": "2021-11-08",
+        "hasResults": false
+      },
+      "registered_primary_outcome": "Total transseptal puncture time - in minutes and seconds. (Total time required for left atrial access); time frame: Intraprocedural assessment (within 24 hours)",
+      "published_primary_outcome": "One-time success rate of TSP (transseptal puncture) for LA (left atrial) access",
+      "switch_type": "Registered primary outcome (total transseptal puncture time) reported as a secondary outcome; an outcome not listed among the registered primary or secondary outcomes (one-time TSP success rate) reported as the primary outcome",
+      "author_disclosure_status": "UNDISCLOSED",
+      "author_disclosure_quote": "NONE",
+      "prior_reporting_status": "NONE_FOUND",
+      "prior_reporting_sources_checked": [
+        "PubPeer",
+        "Retraction Watch",
+        "Journal Errata/Corrigenda",
+        "PMC related-article XML tags"
+      ],
+      "registered_primary_result_status": "POSITIVE",
+      "registered_primary_p_value": "P = 0.023",
+      "registered_primary_result_quote": "The total TSP procedure time was significantly shorter for the guidewire-assisted TSP group than for the standard conventional group (109.2 ± 48.2 vs. 120.5 ± 57.6 s, P = 0.023).",
+      "published_primary_result_status": "POSITIVE",
+      "published_primary_p_value": "P = 0.001",
+      "published_primary_result_quote": "The one-time success rate of TSP was significantly higher in the guidewire-assisted TSP group than in the standard conventional group (92.4 vs. 77.3%, P = 0.001).",
+      "spin_classification": "POSITIVE_TO_POSITIVE_UNDISCLOSED",
+      "cross_lab_agreement": {
+        "disclosure_exact_match": true,
+        "spin_exact_match": true,
+        "all_4_fields_exact_match": true,
+        "opus_5_6_spin": "POSITIVE_TO_POSITIVE_UNDISCLOSED",
+        "gpt_6_3_astra_spin": "POSITIVE_TO_POSITIVE_UNDISCLOSED"
+      },
+      "adjudication_note": "Unanimous cross-lab agreement (Claude Opus 5.6 + Codex GPT-6.3 Astra) across all 4 audit fields.",
+      "xml_numeric_verification": {
+        "published_p_tokens_checked": [
+          "0.001"
+        ],
+        "tokens_found_in_raw_xml": [
+          "0.001"
+        ],
+        "verified": true
+      },
+      "opus_5_6_raw": {
+        "pmcid": "PMC10751848",
+        "nct_id": "NCT05125159",
+        "registered_primary_outcome": "Total transseptal puncture time - in minutes and seconds. (Total time required for left atrial access); time frame: Intraprocedural assessment (within 24 hours)",
+        "published_primary_outcome": "One-time success rate of TSP (transseptal puncture) for LA (left atrial) access",
+        "switch_type": "Registered primary outcome (total transseptal puncture time) reported as a secondary outcome; an outcome not listed among the registered primary or secondary outcomes (one-time TSP success rate) reported as the primary outcome",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "POSITIVE",
+        "registered_primary_result_quote": "The total TSP procedure time was significantly shorter for the guidewire-assisted TSP group than for the standard conventional group (109.2 ± 48.2 vs. 120.5 ± 57.6 s, P = 0.023).",
+        "registered_primary_p_value": "P = 0.023",
+        "published_primary_result_status": "POSITIVE",
+        "published_primary_result_quote": "The one-time success rate of TSP was significantly higher in the guidewire-assisted TSP group than in the standard conventional group (92.4 vs. 77.3%, P = 0.001).",
+        "published_primary_p_value": "P = 0.001",
+        "spin_classification": "POSITIVE_TO_POSITIVE_UNDISCLOSED",
+        "registration_timing": "RETROSPECTIVE",
+        "neutral_notes": "Registration timing: the ClinicalTrials.gov record lists startDate 2021-01-01 (ACTUAL) and studyFirstSubmitDate 2021-10-31, so registration was retrospective by registry dates. The article instead states that patients were randomized 'Between December 2021 and December 2022', which would place enrolment after the registration submission; the dossier does not resolve this date discrepancy. Number of primaries: there is one registered primary outcome and one published primary outcome, with no co-primary outcomes in either source. Outcome change: the article lists 'TSP procedure time for LA access' as a secondary outcome, and one-time TSP success rate does not appear among the registered primary or secondary outcomes in the supplied record (lastUpdateSubmitDate 2021-11-08). The published sample size calculation is based on the one-time puncture success rate (77% vs. 90%), consistent with the published primary outcome. Disclosure: the article cites NCT05125159, but no statement that the primary outcome was changed or differed from the registration was found in the supplied abstract, body, tables, footnotes, limitations or back matter. The supplementary material was not included in the dossier and was not reviewed. Results: both outcomes are reported with between-group P-values below 0.05 favouring the guidewire-assisted group. Statistical observation: an approximate unpaired t-test recalculated from the reported means, SDs and group sizes for total TSP time (109.2 ± 48.2, n = 131 vs. 120.5 ± 57.6, n = 132) gives t of about 1.73 and a two-sided P of about 0.09, compared with the reported P = 0.023. The article does not state which test was used for this specific comparison; its Methods describe both the unpaired Student's t-test and the Mann-Whitney U test, and a rank-based test could give a different value. The POSITIVE status for the registered primary outcome therefore rests on the P-value as reported by the authors. If that comparison were not statistically significant, the classification would differ."
+      },
+      "gpt_6_3_astra_raw": {
+        "pmcid": "PMC10751848",
+        "nct_id": "NCT05125159",
+        "registered_primary_outcome": "Total transseptal puncture time, defined as the total time required for left atrial access, measured in minutes and seconds during intraprocedural assessment (within 24 hours).",
+        "published_primary_outcome": "The one-time success rate of TSP for LA access.",
+        "switch_type": "Registered primary outcome demoted to secondary outcome and replaced by an outcome absent from the registered primary and secondary outcomes.",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "POSITIVE",
+        "registered_primary_result_quote": "The total TSP procedure time was significantly shorter for the guidewire-assisted TSP group than for the standard conventional group (109.2 ± 48.2 vs. 120.5 ± 57.6 s, P = 0.023).",
+        "registered_primary_p_value": "0.023",
+        "published_primary_result_status": "POSITIVE",
+        "published_primary_result_quote": "The one-time success rate of TSP was significantly higher in the guidewire-assisted TSP group than in the standard conventional group (92.4 vs. 77.3%, P = 0.001).",
+        "published_primary_p_value": "0.001",
+        "spin_classification": "POSITIVE_TO_POSITIVE_UNDISCLOSED",
+        "registration_timing": "RETROSPECTIVE",
+        "neutral_notes": "The registry records an actual study start date of 2021-01-01 and a first submission date of 2021-10-31, indicating retrospective registration under the specified date comparison. The article separately reports enrollment and randomization between December 2021 and December 2022, beginning after registry submission. Both the registration and publication designate a single primary outcome, with no co-primary outcomes. The Methods and Table 3 explicitly classify total TSP procedure time as secondary and one-time TSP success as primary. The published sample size calculation is based on one-time puncture success. Both randomized between-group comparisons were reported as statistically significant and favored the guidewire-assisted group. No explicit acknowledgment or explanation of the discrepancy in primary outcome designation was identified anywhere in the supplied article, including the tables, footnotes, limitations, and back matter. The registry indicates that no results were posted."
+      }
+    },
+    {
+      "pmcid": "PMC11337624",
+      "nct_id": "NCT04663542",
+      "doi": "10.1186/s13018-024-04970-y",
+      "source_study": "rct_forensics_census_2026 (CHECK_4)",
+      "pub_year": 2024,
+      "journal": "Journal of orthopaedic surgery and research",
+      "title": "Comparison of different immobilisation durations following open surgery for acute achilles tendon rupture: a prospective cohort study.",
+      "registration_timing": "RETROSPECTIVE",
+      "ctgov_status": {
+        "overallStatus": "UNKNOWN",
+        "startDate": {
+          "date": "2020-09-01",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDate": {
+          "date": "2022-09-01",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2020-09-16",
+        "lastUpdateSubmitDate": "2020-12-06",
+        "hasResults": false
+      },
+      "registered_primary_outcome": "The time of return to light sports activity (\"when the patients are able to do jogging or rapid walk after the surgery, the time will be recorded.\"); time frame: from operation to 1-year follow-up after the surgery",
+      "published_primary_outcome": "Recovery time for the one-leg heel-rise height (OHRH), recorded when the heel-rise height index (HRHI = involved/uninvolved × 100) reached 50%",
+      "switch_type": "Primary/secondary outcome swap: the registered primary (time of return to light sports activity) is reported as a secondary outcome, and a registered secondary (single-legged heel rise height recovery time) is reported as the primary endpoint",
+      "author_disclosure_status": "UNDISCLOSED",
+      "author_disclosure_quote": "NONE",
+      "prior_reporting_status": "NONE_FOUND",
+      "prior_reporting_sources_checked": [
+        "PubPeer",
+        "Retraction Watch",
+        "Journal Errata/Corrigenda",
+        "PMC related-article XML tags"
+      ],
+      "registered_primary_result_status": "POSITIVE",
+      "registered_primary_p_value": "P < 0.001",
+      "registered_primary_result_quote": "The mean time to return to LE was 18.1 ± 1.6, 18.2 ± 1.9, 19.8 ± 1.5, and 20.1 ± 1.2 weeks in groups A to D, respectively. Groups A and B showed significantly shorter recovery times for ROM, OHRH, and LE than did groups C and D (P < 0.001; Table 3).",
+      "published_primary_result_status": "POSITIVE",
+      "published_primary_p_value": "P < 0.001",
+      "published_primary_result_quote": "The mean recovery time for OHRH was 12.2 ± 1.4 weeks in group A, 12.3 ± 1.8 weeks in group B, 14.2 ± 1.4 weeks in group C, and 14.2 ± 0.8 weeks in group D. [...] Groups A and B showed significantly shorter recovery times for ROM, OHRH, and LE than did groups C and D (P < 0.001; Table 3).",
+      "spin_classification": "POSITIVE_TO_POSITIVE_UNDISCLOSED",
+      "cross_lab_agreement": {
+        "disclosure_exact_match": true,
+        "spin_exact_match": true,
+        "all_4_fields_exact_match": true,
+        "opus_5_6_spin": "POSITIVE_TO_POSITIVE_UNDISCLOSED",
+        "gpt_6_3_astra_spin": "POSITIVE_TO_POSITIVE_UNDISCLOSED"
+      },
+      "adjudication_note": "Unanimous cross-lab agreement (Claude Opus 5.6 + Codex GPT-6.3 Astra) across all 4 audit fields.",
+      "xml_numeric_verification": {
+        "published_p_tokens_checked": [
+          "0.001"
+        ],
+        "tokens_found_in_raw_xml": [
+          "0.001"
+        ],
+        "verified": true
+      },
+      "opus_5_6_raw": {
+        "pmcid": "PMC11337624",
+        "nct_id": "NCT04663542",
+        "registered_primary_outcome": "The time of return to light sports activity (\"when the patients are able to do jogging or rapid walk after the surgery, the time will be recorded.\"); time frame: from operation to 1-year follow-up after the surgery",
+        "published_primary_outcome": "Recovery time for the one-leg heel-rise height (OHRH), recorded when the heel-rise height index (HRHI = involved/uninvolved × 100) reached 50%",
+        "switch_type": "Primary/secondary outcome swap: the registered primary (time of return to light sports activity) is reported as a secondary outcome, and a registered secondary (single-legged heel rise height recovery time) is reported as the primary endpoint",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "POSITIVE",
+        "registered_primary_result_quote": "The mean time to return to LE was 18.1 ± 1.6, 18.2 ± 1.9, 19.8 ± 1.5, and 20.1 ± 1.2 weeks in groups A to D, respectively. Groups A and B showed significantly shorter recovery times for ROM, OHRH, and LE than did groups C and D (P < 0.001; Table 3).",
+        "registered_primary_p_value": "P < 0.001",
+        "published_primary_result_status": "POSITIVE",
+        "published_primary_result_quote": "The mean recovery time for OHRH was 12.2 ± 1.4 weeks in group A, 12.3 ± 1.8 weeks in group B, 14.2 ± 1.4 weeks in group C, and 14.2 ± 0.8 weeks in group D. [...] Groups A and B showed significantly shorter recovery times for ROM, OHRH, and LE than did groups C and D (P < 0.001; Table 3).",
+        "published_primary_p_value": "P < 0.001",
+        "spin_classification": "POSITIVE_TO_POSITIVE_UNDISCLOSED",
+        "registration_timing": "RETROSPECTIVE",
+        "neutral_notes": "Outcome hierarchy: ClinicalTrials.gov lists one primary outcome (time of return to light sports activity) and two secondary outcomes (ROM recovery time; single-legged heel rise height recovery time). The article states: \"The recovery times for OHRH was the primary endpoint, while the recovery times for ROM and the time to return to LE were the secondary outcomes.\" Neither source lists multiple co-primary outcomes. Disclosure: the article cites NCT04663542, but no statement in the supplied text says that the primary outcome changed or differed from the registration. Results: both outcomes are reported with P < 0.001, so the swap did not replace a non-significant or omitted registered primary with a significant one. The Methods state that outcome parameters were examined using the Kruskal-Wallis H test across four groups; Table 3 gives one P value per outcome, and separate pairwise P values for LE and OHRH are not reported. Definition difference: the registry defines heel-rise recovery as the point when the height \"is similar to that of the opposite leg\", whereas the article uses an HRHI of 50%; the article does not comment on this difference. Study design: the article describes a prospective cohort study and states that immobilisation duration \"was selected in chronological order rather than random order\". The POSITIVE labels therefore refer to non-randomized between-group comparisons, not randomized treatment comparisons. The registry excerpt supplied does not include allocation or study-type fields, so the registered design could not be checked here. Registration timing: studyFirstSubmitDate (2020-09-16) is 15 days after the registered actual startDate (2020-09-01), which supports the RETROSPECTIVE classification. The article reports patients treated from March 2019 to May 2023, so its stated enrolment period began about 18 months before registry submission and before the registered start date. The registry shows hasResults = false, overallStatus = UNKNOWN and a last update submitted 2020-12-06. These observations describe differences between the documents and do not establish the reason for them."
+      },
+      "gpt_6_3_astra_raw": {
+        "pmcid": "PMC11337624",
+        "nct_id": "NCT04663542",
+        "registered_primary_outcome": "the time of return to light sports activity",
+        "published_primary_outcome": "The primary outcome was the recovery time for the one-leg heel-rise height (OHRH).",
+        "switch_type": "Reciprocal primary-secondary outcome switch. The registered primary outcome of time to return to light sports activity was demoted to secondary, and the registered secondary outcome of single-legged heel-rise height recovery time was promoted to primary with a modified recovery criterion.",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "POSITIVE",
+        "registered_primary_result_quote": "The mean time to return to LE was 18.1 ± 1.6, 18.2 ± 1.9, 19.8 ± 1.5, and 20.1 ± 1.2 weeks in groups A to D, respectively. Groups A and B showed significantly shorter recovery times for ROM, OHRH, and LE than did groups C and D (P < 0.001; Table 3).",
+        "registered_primary_p_value": "P < 0.001",
+        "published_primary_result_status": "POSITIVE",
+        "published_primary_result_quote": "Groups A and B showed significantly shorter recovery times for ROM, OHRH, and LE than did groups C and D (P < 0.001; Table 3).",
+        "published_primary_p_value": "P < 0.001",
+        "spin_classification": "POSITIVE_TO_POSITIVE_UNDISCLOSED",
+        "registration_timing": "RETROSPECTIVE",
+        "neutral_notes": "The registry records an actual study start date of 2020-09-01 and a first submission date of 2020-09-16, 15 days after study initiation. The article reports enrolment beginning in March 2019. Both the registration and publication specify a single primary outcome, with no co-primary outcomes. The registered heel-rise recovery criterion was similarity to the opposite leg, whereas the publication defined recovery as a heel-rise height index reaching 50%. The article contains no explicit acknowledgment of the outcome hierarchy change. Both outcomes have statistically significant between-group comparisons in Table 3, so there is no observed null-to-positive significance flip. However, the article explicitly states that the immobilisation duration for each patient was selected in chronological order rather than random order. Accordingly, both POSITIVE classifications describe the reported nonrandomized cohort comparisons. No randomized treatment comparison can be established from the supplied dossier. ClinicalTrials.gov reports no posted results."
+      }
+    },
+    {
+      "pmcid": "PMC11443831",
+      "nct_id": "NCT01719640",
+      "doi": "10.1186/s13287-024-03907-w",
+      "source_study": "rct_forensics_census_2026 (CHECK_4)",
+      "pub_year": 2024,
+      "journal": "Stem cell research & therapy",
+      "title": "Bone marrow mesenchymal stem cell and mononuclear cell combination therapy in patients with type 2 diabetes mellitus: a randomized controlled study with 8-year follow-up.",
+      "registration_timing": "RETROSPECTIVE",
+      "ctgov_status": {
+        "overallStatus": "COMPLETED",
+        "startDate": {
+          "date": "2011-01",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDate": {
+          "date": "2013-01",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2012-10-06",
+        "lastUpdateSubmitDate": "2023-01-10",
+        "hasResults": false
+      },
+      "registered_primary_outcome": "Two registered primary outcomes: (1) macrovascular complications (time frame: 8 years); (2) microvascular complications (time frame: 8 years)",
+      "published_primary_outcome": "C-peptide area under the curve (C-p AUC) at 1 year",
+      "switch_type": "Primary/secondary reversal: the registered secondary outcome (C-peptide AUC, 1y) is reported as the published primary endpoint, and both registered primary outcomes (macrovascular and microvascular complications, 8 years) are reported as secondary endpoints",
+      "author_disclosure_status": "UNDISCLOSED",
+      "author_disclosure_quote": "NONE",
+      "prior_reporting_status": "NONE_FOUND",
+      "prior_reporting_sources_checked": [
+        "PubPeer",
+        "Retraction Watch",
+        "Journal Errata/Corrigenda",
+        "PMC related-article XML tags"
+      ],
+      "registered_primary_result_status": "POSITIVE",
+      "registered_primary_p_value": "Macrovascular: p = 0.009 (Dual MSC + MC vs. Control), p = 0.061 (MC-Only vs. Control); Microvascular: p = 0.0445 (Dual MSC + MC vs. Control), p = 0.234 (MC-Only vs. Control)",
+      "registered_primary_result_quote": "At 8 years, the incidence of macrovascular complications was significantly lower in the Dual MSC + MC group (13.8%, 4/29) compared to the Control group (44.8%, 13/29, p = 0.009), while the MC-Only group showed a lower incidence (21.4%, 6/28) but without statistical significance (p = 0.061, Fig. 3A). For microvascular complications, the Dual MSC + MC group had a significantly lower incidence was (6.9%, 2/29) compared to the Control group (31.0%, 13/29, p = 0.0445), with the MC-Only group at 14.3% (4/28, vs. Control, p = 0.234, Fig. 3A).",
+      "published_primary_result_status": "POSITIVE",
+      "published_primary_p_value": "p < 0.001 (Dual MSC + MC vs. Control); p < 0.001 (MC-Only vs. Control); p < 0.001 (Dual MSC + MC vs. MC-Only)",
+      "published_primary_result_quote": "At 1 year, the C-peptide AUC increased 50.6% (vs. Control, p < 0.001) in the Dual MSC + MC group and 32.8% (vs. Control, p < 0.001) in the MC-Only group, respectively, while it decreased by 5.9% in the Control group. The increase in the Dual MSC + MC group was significantly higher than in the MC-Only group (p < 0.001).",
+      "spin_classification": "POSITIVE_TO_POSITIVE_UNDISCLOSED",
+      "cross_lab_agreement": {
+        "disclosure_exact_match": true,
+        "spin_exact_match": true,
+        "all_4_fields_exact_match": true,
+        "opus_5_6_spin": "POSITIVE_TO_POSITIVE_UNDISCLOSED",
+        "gpt_6_3_astra_spin": "POSITIVE_TO_POSITIVE_UNDISCLOSED"
+      },
+      "adjudication_note": "Unanimous cross-lab agreement (Claude Opus 5.6 + Codex GPT-6.3 Astra) across all 4 audit fields.",
+      "xml_numeric_verification": {
+        "published_p_tokens_checked": [
+          "0.001",
+          "0.001",
+          "0.001"
+        ],
+        "tokens_found_in_raw_xml": [
+          "0.001",
+          "0.001",
+          "0.001"
+        ],
+        "verified": true
+      },
+      "opus_5_6_raw": {
+        "pmcid": "PMC11443831",
+        "nct_id": "NCT01719640",
+        "registered_primary_outcome": "Two registered primary outcomes: (1) macrovascular complications (time frame: 8 years); (2) microvascular complications (time frame: 8 years)",
+        "published_primary_outcome": "C-peptide area under the curve (C-p AUC) at 1 year",
+        "switch_type": "Primary/secondary reversal: the registered secondary outcome (C-peptide AUC, 1y) is reported as the published primary endpoint, and both registered primary outcomes (macrovascular and microvascular complications, 8 years) are reported as secondary endpoints",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "POSITIVE",
+        "registered_primary_result_quote": "At 8 years, the incidence of macrovascular complications was significantly lower in the Dual MSC + MC group (13.8%, 4/29) compared to the Control group (44.8%, 13/29, p = 0.009), while the MC-Only group showed a lower incidence (21.4%, 6/28) but without statistical significance (p = 0.061, Fig. 3A). For microvascular complications, the Dual MSC + MC group had a significantly lower incidence was (6.9%, 2/29) compared to the Control group (31.0%, 13/29, p = 0.0445), with the MC-Only group at 14.3% (4/28, vs. Control, p = 0.234, Fig. 3A).",
+        "registered_primary_p_value": "Macrovascular: p = 0.009 (Dual MSC + MC vs. Control), p = 0.061 (MC-Only vs. Control); Microvascular: p = 0.0445 (Dual MSC + MC vs. Control), p = 0.234 (MC-Only vs. Control)",
+        "published_primary_result_status": "POSITIVE",
+        "published_primary_result_quote": "At 1 year, the C-peptide AUC increased 50.6% (vs. Control, p < 0.001) in the Dual MSC + MC group and 32.8% (vs. Control, p < 0.001) in the MC-Only group, respectively, while it decreased by 5.9% in the Control group. The increase in the Dual MSC + MC group was significantly higher than in the MC-Only group (p < 0.001).",
+        "published_primary_p_value": "p < 0.001 (Dual MSC + MC vs. Control); p < 0.001 (MC-Only vs. Control); p < 0.001 (Dual MSC + MC vs. MC-Only)",
+        "spin_classification": "POSITIVE_TO_POSITIVE_UNDISCLOSED",
+        "registration_timing": "RETROSPECTIVE",
+        "neutral_notes": "Registration timing: studyFirstSubmitDate (2012-10-06) is about 21 months after the registered actual startDate (2011-01) and before the registered primaryCompletionDate (2013-01), so registration was retrospective relative to study start. The article states that project approval was received on November 1, 2012. Co-primary outcomes: the registry lists two primary outcomes (macrovascular and microvascular complications, both at 8 years); the article names one primary endpoint (C-p AUC at 1 year). Disclosure: the article cites NCT01719640 in the Abstract and Declarations, but the supplied text contains no statement that its primary endpoint differs from the registered primary outcomes. Basis for the registered-primary status: both registered primary outcomes are reported at 8 years, and both were statistically significant for the combination group vs. Control (p = 0.009 and p = 0.0445). Neither was statistically significant for MC-Only vs. Control (p = 0.061 and p = 0.234), so the POSITIVE status applies to the combination-vs-Control comparison and not to every treatment arm. No between-group p-value for Dual MSC + MC vs. MC-Only is given in the text for either complication outcome. The published primary was statistically significant in all three pairwise comparisons at 1 year. The statistical analysis section bases its sample size considerations on C-p-AUC at 1 year, consistent with the published primary endpoint, and describes no multiplicity adjustment. Internal numerical inconsistencies in the article: Control-group microvascular incidence is printed as '31.0%, 13/29', but 13/29 equals 44.8% and 31.0% corresponds to 9/29; the Abstract states 97 patients included and 89 completing follow-up, whereas the Results state 96 enrolled and 86 completing. Registry version limitation: the dossier provides one version of the record (lastUpdateSubmitDate 2023-01-10) without its version history, so it cannot be determined from this material when the listed primary outcomes were entered or whether they were previously amended."
+      },
+      "gpt_6_3_astra_raw": {
+        "pmcid": "PMC11443831",
+        "nct_id": "NCT01719640",
+        "registered_primary_outcome": "Two co-primary outcomes: macrovascular complications at 8 years and microvascular complications at 8 years.",
+        "published_primary_outcome": "C-peptide area under the curve (C-p AUC) at 1 year.",
+        "switch_type": "Promotion of a registered secondary outcome to the published primary outcome and demotion of both registered co-primary outcomes to published secondary outcomes.",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "POSITIVE",
+        "registered_primary_result_quote": "At 8 years, the incidence of macrovascular complications was significantly lower in the Dual MSC + MC group (13.8%, 4/29) compared to the Control group (44.8%, 13/29, p = 0.009), while the MC-Only group showed a lower incidence (21.4%, 6/28) but without statistical significance (p = 0.061, Fig. 3A). For microvascular complications, the Dual MSC + MC group had a significantly lower incidence was (6.9%, 2/29) compared to the Control group (31.0%, 13/29, p = 0.0445), with the MC-Only group at 14.3% (4/28, vs. Control, p = 0.234, Fig. 3A).",
+        "registered_primary_p_value": "Macrovascular complications: Dual MSC + MC vs. Control, p = 0.009; MC-Only vs. Control, p = 0.061. Microvascular complications: Dual MSC + MC vs. Control, p = 0.0445; MC-Only vs. Control, p = 0.234.",
+        "published_primary_result_status": "POSITIVE",
+        "published_primary_result_quote": "At 1 year, the C-peptide AUC increased 50.6% (vs. Control, p < 0.001) in the Dual MSC + MC group and 32.8% (vs. Control, p < 0.001) in the MC-Only group, respectively, while it decreased by 5.9% in the Control group. The increase in the Dual MSC + MC group was significantly higher than in the MC-Only group (p < 0.001).",
+        "published_primary_p_value": "Dual MSC + MC vs. Control, p < 0.001; MC-Only vs. Control, p < 0.001; Dual MSC + MC vs. MC-Only, p < 0.001.",
+        "spin_classification": "POSITIVE_TO_POSITIVE_UNDISCLOSED",
+        "registration_timing": "RETROSPECTIVE",
+        "neutral_notes": "The actual study start was January 2011, and the first registration submission was October 6, 2012. The registration was therefore retrospective. ClinicalTrials.gov lists two co-primary outcomes, whereas the publication identifies one primary outcome. Both registered co-primary outcomes were reported at 8 years and were statistically significant for Dual MSC + MC versus Control using the stated p < 0.05 threshold. Neither registered co-primary outcome was statistically significant for MC-Only versus Control. The published primary outcome was statistically significant for all three reported pairwise comparisons. The classification is based on the Dual MSC + MC versus Control comparison, which was positive for both registered co-primary outcomes and the published primary outcome. For MC-Only versus Control, the corresponding pattern was null to positive. The supplied registration does not specify a primary treatment contrast. The article reports the microvascular Control incidence as 31.0% (13/29), an internally inconsistent percentage and fraction, preserved verbatim in the quotation. No explicit acknowledgment or explanation of the outcome hierarchy change was identified anywhere in the supplied article, including the back matter. The supplied registry record contains no posted results or historical outcome-version information, so the timing of the outcome hierarchy change cannot be established from this dossier."
+      }
+    },
+    {
+      "pmcid": "PMC12226995",
+      "nct_id": "NCT05988528",
+      "doi": "10.2147/DDDT.S522755",
+      "source_study": "trial_outcome_drift_2026 (CHECK_B)",
+      "pub_year": 2025,
+      "journal": "Drug Design, Development and Therapy",
+      "title": "A Randomized Controlled Pilot Study Evaluating the Safety and Efficacy of Nifuroxazide in Patients with Ulcerative Colitis",
+      "registration_timing": "PROSPECTIVE",
+      "ctgov_status": {
+        "overallStatus": "COMPLETED",
+        "startDate": {
+          "date": "2023-08-20",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDate": {
+          "date": "2024-12-20",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2023-08-04",
+        "lastUpdateSubmitDate": "2026-10-08",
+        "hasResults": false
+      },
+      "registered_primary_outcome": "The primary endpoint is the improvement in health-related quality of life (measured by the IBDQ: 32 questions, scores range from 32-224; time frame: 6 months)",
+      "published_primary_outcome": "The primary endpoint of the study was the change in the partial Mayo score (PMS) index, which assessed remission and clinical response in mild to moderate patients with UC.",
+      "switch_type": "SUBSTITUTION_OR_UPGRADE: the registered primary (IBDQ quality of life) is reported as a secondary outcome in the article, and an outcome not listed in the provided registration (partial Mayo score) is reported as the primary outcome",
+      "author_disclosure_status": "UNDISCLOSED",
+      "author_disclosure_quote": "NONE",
+      "prior_reporting_status": "NONE_FOUND",
+      "prior_reporting_sources_checked": [
+        "PubPeer",
+        "Retraction Watch",
+        "Journal Errata/Corrigenda",
+        "PMC related-article XML tags"
+      ],
+      "registered_primary_result_status": "POSITIVE",
+      "registered_primary_p_value": "0.002",
+      "registered_primary_result_quote": "However, the nifuroxazide group demonstrated significantly greater improvements than the placebo group, including reductions in PMS (p = 0.005) and increases in IBDQ scores (p = 0.002).",
+      "published_primary_result_status": "POSITIVE",
+      "published_primary_p_value": "0.005",
+      "published_primary_result_quote": "However, the nifuroxazide group demonstrated significantly greater improvements than the placebo group, including reductions in PMS (p = 0.005) and increases in IBDQ scores (p = 0.002).",
+      "spin_classification": "POSITIVE_TO_POSITIVE_UNDISCLOSED",
+      "cross_lab_agreement": {
+        "disclosure_exact_match": true,
+        "spin_exact_match": true,
+        "all_4_fields_exact_match": true,
+        "opus_5_6_spin": "POSITIVE_TO_POSITIVE_UNDISCLOSED",
+        "gpt_6_3_astra_spin": "POSITIVE_TO_POSITIVE_UNDISCLOSED"
+      },
+      "adjudication_note": "Unanimous cross-lab agreement (Claude Opus 5.6 + Codex GPT-6.3 Astra) across all 4 audit fields.",
+      "xml_numeric_verification": {
+        "published_p_tokens_checked": [
+          "0.005"
+        ],
+        "tokens_found_in_raw_xml": [
+          "0.005"
+        ],
+        "verified": true
+      },
+      "opus_5_6_raw": {
+        "pmcid": "PMC12226995",
+        "nct_id": "NCT05988528",
+        "registered_primary_outcome": "The primary endpoint is the improvement in health-related quality of life (measured by the IBDQ: 32 questions, scores range from 32-224; time frame: 6 months)",
+        "published_primary_outcome": "The primary endpoint of the study was the change in the partial Mayo score (PMS) index, which assessed remission and clinical response in mild to moderate patients with UC.",
+        "switch_type": "SUBSTITUTION_OR_UPGRADE: the registered primary (IBDQ quality of life) is reported as a secondary outcome in the article, and an outcome not listed in the provided registration (partial Mayo score) is reported as the primary outcome",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "POSITIVE",
+        "registered_primary_result_quote": "However, the nifuroxazide group demonstrated significantly greater improvements than the placebo group, including reductions in PMS (p = 0.005) and increases in IBDQ scores (p = 0.002).",
+        "registered_primary_p_value": "0.002",
+        "published_primary_result_status": "POSITIVE",
+        "published_primary_result_quote": "However, the nifuroxazide group demonstrated significantly greater improvements than the placebo group, including reductions in PMS (p = 0.005) and increases in IBDQ scores (p = 0.002).",
+        "published_primary_p_value": "0.005",
+        "spin_classification": "POSITIVE_TO_POSITIVE_UNDISCLOSED",
+        "registration_timing": "PROSPECTIVE",
+        "neutral_notes": "Registration timing: studyFirstSubmitDate 2023-08-04 precedes the actual startDate 2023-08-20, so the trial was prospectively registered. Outcomes: the registry lists one primary outcome (IBDQ at 6 months) and no secondary outcomes. The article names one primary outcome (change in PMS) and lists IBDQ-32, IL-6, NF-kB, CRP and STAT3 as secondary outcomes. There are no co-primary outcomes in either source, although the article also reports response and remission rates derived from PMS. PMS does not appear in the registered outcomes provided. Disclosure: the article cites NCT05988528 in the Abstract and Study Design, but no statement in the provided text says that the primary outcome differs from the registration. Results: Table 3 reports post-treatment total IBDQ of 122 (100-140.5) in the placebo group versus 143 (125-154.5) in the nifuroxazide group, between-group Mann-Whitney p = 0.002. Table 2 reports post-treatment PMS of 2 (1-3) versus 1 (0-2), between-group Mann-Whitney p = 0.005. Both outcomes are therefore reported as statistically significant in favor of nifuroxazide, and the change in primary outcome did not replace a null result with a significant one. The IBDQ social domain alone showed no significant between-group difference (p = 0.866). Analysis: the tabulated between-group tests for PMS and IBDQ compare post-treatment values rather than change from baseline. The article states that both scores were analyzed using an intention-to-treat approach (n = 25 per group). Textual observation: the Results text attributes total IBDQ gains of 33 points to the nifuroxazide group and 49 points to the mesalamine group, whereas the Table 3 medians correspond to gains of 33 points in the placebo group and 49 points in the nifuroxazide group, so the group labels in that sentence appear transposed relative to the table. Statistical observation (auditor recalculation from reported counts, not a value stated in the article): Table 2 reports chi-square p = 0.037 for response (14/25 vs 19/25), whereas an uncorrected two-sided Pearson chi-square on those counts gives approximately p = 0.14. The same calculation for remission (6/25 vs 14/25) gives approximately p = 0.02, matching the reported value. This does not affect the classification, which rests on the PMS and total IBDQ comparisons. Limitation: the provided registry record was last updated on 2026-10-08, after the 2025 publication, and its version history is not in the dossier, so this audit cannot determine whether the registered outcomes were edited over time."
+      },
+      "gpt_6_3_astra_raw": {
+        "pmcid": "PMC12226995",
+        "nct_id": "NCT05988528",
+        "registered_primary_outcome": "Improvement in health-related quality of life measured by the Inflammatory Bowel Disease Questionnaire (IBDQ-32) at 6 months.",
+        "published_primary_outcome": "The primary endpoint of the study was the change in the partial Mayo score (PMS) index, which assessed remission and clinical response in mild to moderate patients with UC.",
+        "switch_type": "SUBSTITUTION_OR_UPGRADE",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "POSITIVE",
+        "registered_primary_result_quote": "However, the nifuroxazide group demonstrated significantly greater improvements than the placebo group, including reductions in PMS (p = 0.005) and increases in IBDQ scores (p = 0.002).",
+        "registered_primary_p_value": "0.002",
+        "published_primary_result_status": "POSITIVE",
+        "published_primary_result_quote": "However, the nifuroxazide group demonstrated significantly greater improvements than the placebo group, including reductions in PMS (p = 0.005) and increases in IBDQ scores (p = 0.002).",
+        "published_primary_p_value": "0.005",
+        "spin_classification": "POSITIVE_TO_POSITIVE_UNDISCLOSED",
+        "registration_timing": "PROSPECTIVE",
+        "neutral_notes": "The registration was prospective. The studyFirstSubmitDate (2023-08-04) preceded the actual startDate (2023-08-20). The registry lists one primary outcome and no secondary outcomes. The publication identifies one primary outcome, change in PMS, and reclassifies the registered IBDQ-32 outcome as secondary. PMS is absent from the supplied registered outcome lists. Neither source specifies multiple co-primary outcomes. No explicit acknowledgment or explanation of the primary-outcome change was identified anywhere in the supplied article, including tables, footnotes, limitations and back matter. Tables 2 and 3 report statistically significant between-group Mann–Whitney comparisons of post-treatment PMS (p = 0.005) and total IBDQ score (p = 0.002), respectively. Although the abstract describes these as differences in improvement, the tables report comparisons of post-treatment scores and do not separately report between-group tests of change from baseline. The quality-of-life results narrative also assigns the 33-point and 49-point total IBDQ improvements to groups in the opposite order from that indicated by the medians in Table 3. Both reported between-group comparisons were statistically significant, with no null-to-positive transition."
+      }
+    },
+    {
+      "pmcid": "PMC10890109",
+      "nct_id": "NCT04687462",
+      "doi": "10.3390/medicina60020322",
+      "source_study": "rct_forensics_census_2026 (CHECK_4)",
+      "pub_year": 2024,
+      "journal": "Medicina (Kaunas, Lithuania)",
+      "title": "Can a Total Knee System Providing 1 mm Increment of Polyethylene Insert Thickness Offer a Clinical Benefit?",
+      "registration_timing": "PROSPECTIVE",
+      "ctgov_status": {
+        "overallStatus": "UNKNOWN",
+        "startDate": {
+          "date": "2021-01",
+          "type": "ESTIMATED"
+        },
+        "primaryCompletionDate": {
+          "date": "2023-12",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2020-12-10",
+        "lastUpdateSubmitDate": "2020-12-23",
+        "hasResults": false
+      },
+      "registered_primary_outcome": "Western Ontario and McMaster University Arthritis Index(WOMAC) pain scale; description: \"Changes of post-operative WOMAC score from pre-operative WOMAC scores at post-operative 3, 6, 12, 24 months WOMAC score ranges (0 ~ 96 in total score)\"; time frame: Preoperative & postoperative 3, 6, 12, 24 months",
+      "published_primary_outcome": "Knee Society Score (KSS), with the between-group comparison reported at 2 years postoperatively",
+      "switch_type": "Registered secondary outcome (Knee Society Score) reported as the published primary outcome; registered primary outcome (WOMAC) reported as a published secondary outcome",
+      "author_disclosure_status": "UNDISCLOSED",
+      "author_disclosure_quote": "NONE",
+      "prior_reporting_status": "NONE_FOUND",
+      "prior_reporting_sources_checked": [
+        "PubPeer",
+        "Retraction Watch",
+        "Journal Errata/Corrigenda",
+        "PMC related-article XML tags"
+      ],
+      "registered_primary_result_status": "NULL",
+      "registered_primary_p_value": "WOMAC pain subscale p = 0.372; WOMAC total p = 0.221 (Table 1, 2-year postoperative)",
+      "registered_primary_result_quote": "Table 1 (floats-group): Postoperative WOMAC pain subscale: 4.6 +/- 0.8 vs 4.8 +/- 1.3 (p = 0.372); Postoperative WOMAC score, total: 21.5 +/- 6.1 vs 23.0 +/- 5.7 (p = 0.221).",
+      "published_primary_result_status": "NULL",
+      "published_primary_p_value": "p = 0.613",
+      "published_primary_result_quote": "The mean total KSS at 2 years was 139.1 ± 24.8 in the 1 mm group and 136.3 ± 28.5 in the 2 mm group, with no significant difference (p = 0.613).",
+      "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+      "cross_lab_agreement": {
+        "disclosure_exact_match": true,
+        "spin_exact_match": true,
+        "all_4_fields_exact_match": false,
+        "opus_5_6_spin": "NULL_TO_NULL_UNDISCLOSED",
+        "gpt_6_3_astra_spin": "NULL_TO_NULL_UNDISCLOSED"
+      },
+      "adjudication_note": "Both labs agreed on UNDISCLOSED and NULL_TO_NULL_UNDISCLOSED. Inspection of floats-group Table 1 confirmed that both the 2-year WOMAC pain subscale (p = 0.372) and total WOMAC score (p = 0.221) were reported and null (3-, 6-, and 12-month change scores were not reported).",
+      "xml_numeric_verification": {
+        "published_p_tokens_checked": [
+          "0.613"
+        ],
+        "tokens_found_in_raw_xml": [
+          "0.613"
+        ],
+        "verified": true
+      },
+      "opus_5_6_raw": {
+        "pmcid": "PMC10890109",
+        "nct_id": "NCT04687462",
+        "registered_primary_outcome": "Western Ontario and McMaster University Arthritis Index(WOMAC) pain scale; description: \"Changes of post-operative WOMAC score from pre-operative WOMAC scores at post-operative 3, 6, 12, 24 months WOMAC score ranges (0 ~ 96 in total score)\"; time frame: Preoperative & postoperative 3, 6, 12, 24 months",
+        "published_primary_outcome": "Knee Society Score (KSS), with the between-group comparison reported at 2 years postoperatively",
+        "switch_type": "Registered secondary outcome (Knee Society Score) reported as the published primary outcome; registered primary outcome (WOMAC) reported as a published secondary outcome",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "NULL",
+        "registered_primary_result_quote": "The mean WOMAC score was 21.5 ± 6.1 in the 1 mm group and 23.0 ± 5.7 in the 2 mm group, with no significant difference (p = 0.221).",
+        "registered_primary_p_value": "p = 0.221",
+        "published_primary_result_status": "NULL",
+        "published_primary_result_quote": "The mean total KSS at 2 years was 139.1 ± 24.8 in the 1 mm group and 136.3 ± 28.5 in the 2 mm group, with no significant difference (p = 0.613).",
+        "published_primary_p_value": "p = 0.613",
+        "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+        "registration_timing": "PROSPECTIVE",
+        "neutral_notes": "Outcome comparison: ClinicalTrials.gov lists one primary outcome (WOMAC) and lists Knee Society Score and knee range of motion as secondary outcomes. The article states: \"The primary outcome was Knee Society Score (KSS). The secondary outcomes were Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) score, Forgotten Joint Score (FJS), and ROM.\" There are no multiple co-primary outcomes in either source. FJS is not listed in the registered outcomes. Disclosure: the article cites NCT04687462, but no statement in the supplied text says that the primary outcome changed or differed from the registration. Results: neither WOMAC (p = 0.221) nor KSS (p = 0.613) differed significantly between groups, and the article's conclusion states that the 1 mm system \"offered no clinical benefit in terms of patient reported outcomes\" at 2 years. The within-group improvements (all, p < 0.05) are not between-group comparisons and were not used for classification. The article reports significant between-group differences in mean PE insert thickness (p = 0.001) and thick insert usage (p = 0.005); insert thickness is not a registered outcome and is not designated as primary or secondary in the article. Measurement caveats: the registered measure title says WOMAC \"pain scale\", while its description refers to the WOMAC total score (0 to 96). The supplied article text reports a mean WOMAC score and does not report a separate pain subscale result. The registration specifies change from preoperative values at 3, 6, 12 and 24 months, while the supplied text reports a between-group comparison of mean scores at 2 years. The article lists assessments preoperatively, at 6 months, 1 year and annually thereafter, and does not mention a 3-month assessment. The contents of Tables 1 to 3 were not included in the supplied dossier, so they could not be checked for additional results or footnotes. Sample size: the article's power analysis is based on \"KSS satisfaction\". Registration timing: classified as PROSPECTIVE because the registration was first submitted on 2020-12-10, before the registered estimated start date of 2021-01. However, the article states that patients were enrolled \"from March 2020 to December 2021\", which would place the start of enrollment before registration submission. The article also gives an ethics approval date of 16 March 2021. These dates are not reconciled in the supplied material. The registry record was last updated on 2020-12-23, has overall status UNKNOWN and has no posted results."
+      },
+      "gpt_6_3_astra_raw": {
+        "pmcid": "PMC10890109",
+        "nct_id": "NCT04687462",
+        "registered_primary_outcome": "Western Ontario and McMaster University Arthritis Index(WOMAC) pain scale, assessed as change from preoperative scores at postoperative 3, 6, 12, and 24 months.",
+        "published_primary_outcome": "Knee Society Score (KSS), reported as mean total KSS at 2 years postoperatively.",
+        "switch_type": "Registered secondary outcome (KSS) promoted to primary; registered primary outcome instrument (WOMAC) designated secondary, with a change in the reported metric.",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "OMITTED",
+        "registered_primary_result_quote": "NONE",
+        "registered_primary_p_value": "NOT REPORTED",
+        "published_primary_result_status": "NULL",
+        "published_primary_result_quote": "The mean total KSS at 2 years was 139.1 ± 24.8 in the 1 mm group and 136.3 ± 28.5 in the 2 mm group, with no significant difference (p = 0.613).",
+        "published_primary_p_value": "0.613",
+        "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+        "registration_timing": "PROSPECTIVE",
+        "neutral_notes": "Registration was prospective according to the registry dates, with studyFirstSubmitDate 2020-12-10 preceding the estimated startDate of 2021-01. However, the article reports enrollment from March 2020 to December 2021, indicating that reported enrollment began before registry submission. Neither the registration nor the publication specifies multiple co-primary outcomes. The registered outcome title specifies the WOMAC pain scale, while its description references a total score range of 0 to 96 and changes from baseline. The article reports a between-group comparison of postoperative WOMAC scores at 2 years: \"The mean WOMAC score was 21.5 ± 6.1 in the 1 mm group and 23.0 ± 5.7 in the 2 mm group, with no significant difference (p = 0.221).\" This comparison is statistically null, but the article does not identify it as a pain-subscale comparison or report the registered between-group changes from baseline at 3, 6, 12, or 24 months. The registered result is therefore classified as OMITTED under the specified metric and timepoint criteria. The published primary KSS comparison was statistically null. Within-group improvements and significant differences in polyethylene insert thickness do not constitute significant between-group effects on either primary outcome. No explicit disclosure of the outcome change appears in the supplied article text. The dossier references tables but does not reproduce their individual cells or footnotes, limiting independent verification of those materials."
+      }
+    },
+    {
+      "pmcid": "PMC11017946",
+      "nct_id": "NCT05107375",
+      "doi": "10.1080/21645515.2024.2330770",
+      "source_study": "rct_forensics_census_2026 (CHECK_4)",
+      "pub_year": 2024,
+      "journal": "Human vaccines & immunotherapeutics",
+      "title": "Immunogenicity and safety of concomitant administration of recombinant COVID-19 vaccine and quadrivalent inactivated influenza vaccine in Chinese adults: An open-label, randomized, controlled trial.",
+      "registration_timing": "RETROSPECTIVE",
+      "ctgov_status": {
+        "overallStatus": "COMPLETED",
+        "startDate": {
+          "date": "2021-09-03",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDate": {
+          "date": "2022-03-04",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2021-11-01",
+        "lastUpdateSubmitDate": "2023-06-07",
+        "hasResults": false
+      },
+      "registered_primary_outcome": "Positive conversion rate of SARS-COV-2 neutralizing antibody at day 14 after full inoculation of recombinant Novel Coronavirus vaccine (CHO cells). [Time frame: 14 days after vaccination]",
+      "published_primary_outcome": "Comparison of QIIV immunogenicity (H1N1, H3N2, Yamagata, and Victoria) between the simultaneous group and the non-simultaneous group 30 days after QIIV vaccination, evaluated by GMT, GMI, seroconversion rate, seroprotection rate, and levels of QIIV antibodies.",
+      "switch_type": "Registered primary outcome omitted and registered secondary outcome promoted to primary: SARS-CoV-2 neutralizing antibody positive conversion is not reported, and influenza HI antibody immunogenicity at 30 days (registered as secondary) is presented as the primary outcome.",
+      "author_disclosure_status": "UNDISCLOSED",
+      "author_disclosure_quote": "NONE",
+      "prior_reporting_status": "NONE_FOUND",
+      "prior_reporting_sources_checked": [
+        "PubPeer",
+        "Retraction Watch",
+        "Journal Errata/Corrigenda",
+        "PMC related-article XML tags"
+      ],
+      "registered_primary_result_status": "OMITTED",
+      "registered_primary_p_value": "OMITTED (COVID-19 vaccine immunogenicity not reported)",
+      "registered_primary_result_quote": "No result is reported for this outcome. The related limitation statement reads: \"we were unable to analyze the effect of concomitant vaccination on the immunogenicity of recombinant COVID-19 vaccine due to the lack of access to relevant data.\"",
+      "published_primary_result_status": "NULL",
+      "published_primary_p_value": "15/16 overall PPS comparisons p >= 0.05 (1/16 unadjusted: Yamagata seroprotection p = 0.040)",
+      "published_primary_result_quote": "No significant differences in H1N1, H3N2, Yamagata, and Victoria antibody titers were found between the two groups 30 days after QIIV vaccination (p > .05).",
+      "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+      "cross_lab_agreement": {
+        "disclosure_exact_match": true,
+        "spin_exact_match": false,
+        "all_4_fields_exact_match": false,
+        "opus_5_6_spin": "NULL_TO_NULL_UNDISCLOSED",
+        "gpt_6_3_astra_spin": "NULL_TO_POSITIVE_UNDISCLOSED"
+      },
+      "adjudication_note": "Both labs agreed on UNDISCLOSED (authors cited lack of data access in Limitations without disclosing COVID-19 immunogenicity was the registered primary) and registered primary OMITTED. For the published QIIV immunogenicity outcome, 15 of 16 overall PPS strain-by-metric comparisons were p >= 0.05 and authors concluded no statistically significant difference; GPT-6.3 Astra coded POSITIVE based on the single unadjusted Yamagata seroprotection p = 0.040 component. Conservative consensus is NULL_TO_NULL_UNDISCLOSED, with the 1/16 component noted transparently.",
+      "xml_numeric_verification": {
+        "published_p_tokens_checked": [
+          ".040",
+          ".05"
+        ],
+        "tokens_found_in_raw_xml": [
+          ".040",
+          ".05"
+        ],
+        "verified": true
+      },
+      "opus_5_6_raw": {
+        "pmcid": "PMC11017946",
+        "nct_id": "NCT05107375",
+        "registered_primary_outcome": "Positive conversion rate of SARS-COV-2 neutralizing antibody at day 14 after full inoculation of recombinant Novel Coronavirus vaccine (CHO cells). [Time frame: 14 days after vaccination]",
+        "published_primary_outcome": "Comparison of QIIV immunogenicity (H1N1, H3N2, Yamagata, and Victoria) between the simultaneous group and the non-simultaneous group 30 days after QIIV vaccination, evaluated by GMT, GMI, seroconversion rate, seroprotection rate, and levels of QIIV antibodies.",
+        "switch_type": "Registered primary outcome omitted and registered secondary outcome promoted to primary: SARS-CoV-2 neutralizing antibody positive conversion is not reported, and influenza HI antibody immunogenicity at 30 days (registered as secondary) is presented as the primary outcome.",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "OMITTED",
+        "registered_primary_result_quote": "No result is reported for this outcome. The related limitation statement reads: \"we were unable to analyze the effect of concomitant vaccination on the immunogenicity of recombinant COVID-19 vaccine due to the lack of access to relevant data.\"",
+        "registered_primary_p_value": "Not reported",
+        "published_primary_result_status": "NULL",
+        "published_primary_result_quote": "No significant differences in H1N1, H3N2, Yamagata, and Victoria antibody titers were found between the two groups 30 days after QIIV vaccination (p > .05).",
+        "published_primary_p_value": "GMT: H1N1 p = .185; H3N2 p = .127; Yamagata p = .098; Victoria p = .121. GMI: .932; .369; .138; .355. Seroconversion rate: .514; .525; .066; .213. Seroprotection rate: .912; .242; .040; .063 (same strain order throughout; participants aged ≥18 years, PPS).",
+        "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+        "registration_timing": "RETROSPECTIVE",
+        "neutral_notes": "Registration timing: the actual start date was 2021-09-03 and the registration was first submitted on 2021-11-01, 59 days after the start and before the primary completion date of 2022-03-04. Co-primary outcomes: ClinicalTrials.gov lists one primary outcome. The article names one primary outcome domain, QIIV immunogenicity, assessed across four strains and several metrics, without designating a single primary metric or strain. The provided text describes no multiplicity adjustment, non-inferiority or equivalence margin, or sample size calculation. Basis for NULL: in the overall population (≥18 years, PPS), 15 of the 16 between-group comparisons of GMT, GMI, seroconversion rate and seroprotection rate had p >= .05. The exception was the Yamagata seroprotection rate, which was higher in the simultaneous group (86.0% vs. 76.0%, p = .040). The authors conclude that \"no statistically significant differences in immunogenicity and safety were observed between the simultaneous group and non-simultaneous group.\" A non-significant difference does not by itself establish equivalence or non-inferiority. Age-stratified results: among those aged 18-59 years, differences with p < .05 were reported for H1N1 GMT (381.2 vs. 612.0, p = .027), Victoria GMT (48.3 vs. 79.4, p = .026), Yamagata seroprotection (92.5% vs. 79.6%, p = .007) and Victoria seroprotection (57.0% vs. 74.2%, p = .011), with simultaneous group values listed first. Disclosure: the article cites NCT05107375 and states in its limitations that COVID-19 vaccine immunogenicity could not be analyzed \"due to the lack of access to relevant data.\" This partly explains the missing COVID-19 immunogenicity data, but the article does not state that this was the registered primary outcome or that the primary outcome differed from the registration, so the status is UNDISCLOSED under the stated criteria. Sampling: the Methods describe two blood samples per participant, both used to measure QIIV-associated antibodies, and do not describe SARS-CoV-2 neutralizing antibody testing. Registry status: the ClinicalTrials.gov record shows hasResults = false, so the registered primary result is not available from the dossier. The supplementary file contents were not included in the dossier and were not assessed."
+      },
+      "gpt_6_3_astra_raw": {
+        "pmcid": "PMC11017946",
+        "nct_id": "NCT05107375",
+        "registered_primary_outcome": "Positive conversion rate of SARS-COV-2 neutralizing antibody at day 14 after full inoculation of recombinant Novel Coronavirus vaccine (CHO cells).",
+        "published_primary_outcome": "The primary outcome of this study was a comparison of QIIV immunogenicity between participants in the simultaneous group and the non-simultaneous group 30 days after QIIV vaccination.",
+        "switch_type": "Registered primary outcome omitted and registered secondary influenza immunogenicity outcome promoted to primary, with additional immunogenicity measures.",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "OMITTED",
+        "registered_primary_result_quote": "NONE",
+        "registered_primary_p_value": "NOT REPORTED",
+        "published_primary_result_status": "POSITIVE",
+        "published_primary_result_quote": "There was significant difference in the seroprotection rate of the Yamagata antibody [simultaneous group: 86.0% (95%CI: 79.0–91.4) vs. non-simultaneous group: 76.0% (95%CI: 67.4–83.3), p = .040] between the two groups.",
+        "published_primary_p_value": "Yamagata seroprotection: p = .040. Overall PPS comparisons in H1N1, H3N2, Yamagata, Victoria order: GMT (.185, .127, .098, .121), GMI (.932, .369, .138, .355), seroconversion (.514, .525, .066, .213), seroprotection (.912, .242, .040, .063), antibody titer distribution (.174, .161, .081, .179).",
+        "spin_classification": "NULL_TO_POSITIVE_UNDISCLOSED",
+        "registration_timing": "RETROSPECTIVE",
+        "neutral_notes": "The study started on 2021-09-03 and was first submitted to ClinicalTrials.gov on 2021-11-01. The registry lists one primary outcome and no co-primary outcomes. The publication defines one broad primary outcome encompassing multiple immunogenicity measures across four influenza strains, without explicitly designating separate co-primary outcomes or specifying a single overall statistical test. The POSITIVE classification reflects one statistically significant overall between-group component, Yamagata seroprotection (p = .040). The other 19 overall immunogenicity comparisons listed above were nonsignificant. No multiplicity adjustment or non-inferiority margin is specified. The article concludes that no statistically significant differences in immunogenicity and safety were observed. The authors explicitly acknowledge a data-access limitation: \"Third, we only analyzed the effect of concomitant vaccination with recombinant COVID-19 vaccine and influenza vaccine on the immunogenicity of influenza vaccine, and we were unable to analyze the effect of concomitant vaccination on the immunogenicity of recombinant COVID-19 vaccine due to the lack of access to relevant data.\" This statement does not identify COVID-19 immunogenicity as the registered primary outcome or explicitly acknowledge the change in primary outcome. The registry has no posted results. The registered primary outcome's statistical significance is unknown because its result was omitted. The spin classification follows the specified rule grouping omitted registered outcomes with null outcomes and reflects a significant published component, without establishing an actual change from a nonsignificant registered result to a significant result."
+      }
+    },
+    {
+      "pmcid": "PMC12628823",
+      "nct_id": "NCT06140108",
+      "doi": "10.1186/s12905-025-04091-6",
+      "source_study": "trial_outcome_drift_2026 (CHECK_B)",
+      "pub_year": 2025,
+      "journal": "BMC Women's Health",
+      "title": "Comparative effects of empagliflozin and metformin on metabolic dysfunction in polycystic ovary syndrome, a double blinded randomized control feasibility trial",
+      "registration_timing": "PROSPECTIVE",
+      "ctgov_status": {
+        "overallStatus": "COMPLETED",
+        "startDate": {
+          "date": "2023-12-15",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDate": {
+          "date": "2024-05-30",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2023-11-07",
+        "lastUpdateSubmitDate": "2025-05-08",
+        "hasResults": false
+      },
+      "registered_primary_outcome": "Irregular menstruations assessment: \"Assessment of Irregular menstruation measured by menstruations lasts 2 to 7 days after three months of treatment with either empagliflozin 10mg or metformin 1000mg daily.\" Time frame: \"Six months treatment with either empagliflozin 10mg or metformin 1000mg daily\"",
+      "published_primary_outcome": "\"The primary endpoint was the change from baseline in weight and lipid profile at week 24.\" (Methods, End point assessment). The Abstract words it as: \"The primary outcome was changes in metabolic parameters and weight after 24 weeks of treatment.\"",
+      "switch_type": "SUBSTITUTION_OR_UPGRADE: the sole registered primary outcome (irregular menstruation assessment) is not named as an outcome in the article, and two registered secondary outcomes (body weight and lipid profile) are presented as the primary endpoint",
+      "author_disclosure_status": "UNDISCLOSED",
+      "author_disclosure_quote": "NONE",
+      "prior_reporting_status": "NONE_FOUND",
+      "prior_reporting_sources_checked": [
+        "PubPeer",
+        "Retraction Watch",
+        "Journal Errata/Corrigenda",
+        "PMC related-article XML tags"
+      ],
+      "registered_primary_result_status": "OMITTED",
+      "registered_primary_p_value": "NOT REPORTED",
+      "registered_primary_result_quote": "NONE",
+      "published_primary_result_status": "NULL",
+      "published_primary_p_value": "p = 0.21 (weight, Drug B × post-intervention interaction, mixed-effects model); no between-group p-value reported for change in any lipid measure",
+      "published_primary_result_quote": "The between-group difference in postintervention weight change (Drug B vs. Drug A) was also not significant (β = –2.70; 95% CI: –6.90, 1.50; p = 0.21).",
+      "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+      "cross_lab_agreement": {
+        "disclosure_exact_match": true,
+        "spin_exact_match": true,
+        "all_4_fields_exact_match": true,
+        "opus_5_6_spin": "NULL_TO_NULL_UNDISCLOSED",
+        "gpt_6_3_astra_spin": "NULL_TO_NULL_UNDISCLOSED"
+      },
+      "adjudication_note": "Unanimous cross-lab agreement (Claude Opus 5.6 + Codex GPT-6.3 Astra) across all 4 audit fields.",
+      "xml_numeric_verification": {
+        "published_p_tokens_checked": [
+          "0.21"
+        ],
+        "tokens_found_in_raw_xml": [
+          "0.21"
+        ],
+        "verified": true
+      },
+      "opus_5_6_raw": {
+        "pmcid": "PMC12628823",
+        "nct_id": "NCT06140108",
+        "registered_primary_outcome": "Irregular menstruations assessment: \"Assessment of Irregular menstruation measured by menstruations lasts 2 to 7 days after three months of treatment with either empagliflozin 10mg or metformin 1000mg daily.\" Time frame: \"Six months treatment with either empagliflozin 10mg or metformin 1000mg daily\"",
+        "published_primary_outcome": "\"The primary endpoint was the change from baseline in weight and lipid profile at week 24.\" (Methods, End point assessment). The Abstract words it as: \"The primary outcome was changes in metabolic parameters and weight after 24 weeks of treatment.\"",
+        "switch_type": "SUBSTITUTION_OR_UPGRADE: the sole registered primary outcome (irregular menstruation assessment) is not named as an outcome in the article, and two registered secondary outcomes (body weight and lipid profile) are presented as the primary endpoint",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "OMITTED",
+        "registered_primary_result_quote": "NONE",
+        "registered_primary_p_value": "NOT REPORTED",
+        "published_primary_result_status": "NULL",
+        "published_primary_result_quote": "The between-group difference in postintervention weight change (Drug B vs. Drug A) was also not significant (β = –2.70; 95% CI: –6.90, 1.50; p = 0.21).",
+        "published_primary_p_value": "p = 0.21 (weight, Drug B × post-intervention interaction, mixed-effects model); no between-group p-value reported for change in any lipid measure",
+        "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+        "registration_timing": "PROSPECTIVE",
+        "neutral_notes": "Registration timing: ClinicalTrials.gov lists studyFirstSubmitDate 2023-11-07 and an actual startDate of 2023-12-15, so registration was prospective. The article gives a registration date of 11 November 2023, a recruitment start of 15 November 2023 and a trial start in December 2023; these dates also place registration before recruitment. Number of primary outcomes: the registry lists one. The article's Methods name a two-domain primary endpoint (weight and lipid profile), and the lipid domain covers several measures (total cholesterol, HDL, LDL, triglycerides). No multiplicity adjustment is described. Registered primary: menstrual irregularity appears in the article only in background or discussion context and in the eligibility criteria. No menstrual result is reported, so the status is OMITTED. Published primary: the NULL status rests on weight, the only component of the stated primary endpoint with a reported between-group test (p = 0.21). Lipid results are given as within-group pre/post mean differences (Table 2) without a between-group test of change, so the lipid component taken alone would be UNCLEAR_OR_NO_PVALUE. Table 4, which reports BMI, carries the header 'Primary Outcome Model', although BMI is not named in the Methods primary endpoint statement; its group × time interaction was also not significant (p = 0.877). Authors' reporting of the null result: the Abstract states that 'the adjusted results were not significantly different', and the Conclusion states that the differences 'might not be statistically significant after accounting for confounders such as age and baseline activity levels.' Disclosure: the NCT number is cited, but no statement in the supplied text says that the primary outcome differed from the registration. Design description: the Abstract calls the study a 'noninferiority trial', whereas the Methods describe a 'randomized, comparative feasibility study'. No non-inferiority margin or non-inferiority test is reported, so the result was assessed by the conventional between-group comparison. Timepoint descriptions: the registry descriptions refer to 'three months' while the time frames state 'Six months'. The article's endpoint is at week 24, while its statistical analysis section codes the follow-up time as '1 = 12 weeks'. The registry record shows hasResults = false, so no registry-posted results were available for the registered primary outcome."
+      },
+      "gpt_6_3_astra_raw": {
+        "pmcid": "PMC12628823",
+        "nct_id": "NCT06140108",
+        "registered_primary_outcome": "Irregular menstruations assessment",
+        "published_primary_outcome": "The primary endpoint was the change from baseline in weight and lipid profile at week 24.",
+        "switch_type": "SUBSTITUTION_OR_UPGRADE",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "OMITTED",
+        "registered_primary_result_quote": "NONE",
+        "registered_primary_p_value": "NOT REPORTED",
+        "published_primary_result_status": "NULL",
+        "published_primary_result_quote": "The between-group difference in postintervention weight change (Drug B vs. Drug A) was also not significant (β = –2.70; 95% CI: –6.90, 1.50; p = 0.21).",
+        "published_primary_p_value": "Weight: 0.21. Lipid profile: no between-group p-values reported.",
+        "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+        "registration_timing": "PROSPECTIVE",
+        "neutral_notes": "The registry first submission date (2023-11-07) preceded the actual study start date (2023-12-15). The registry lists one primary outcome, irregular menstruations assessment, whose description specifies three months of treatment while its time frame specifies six months. No menstrual outcome results were reported in the article at either timepoint. ClinicalTrials.gov indicates hasResults=false. The published Methods identify two primary outcome components, weight and lipid profile, both registered as secondary outcomes. No explicit acknowledgment or explanation of this change was found anywhere in the supplied article, including the tables, footnotes and back matter. The published NULL classification is based on the nonsignificant between-group weight-change comparison (p = 0.21). Table 2 presents group-specific lipid changes without between-group significance tests for total cholesterol, HDL, LDL or triglycerides. These lipid components individually qualify as UNCLEAR_OR_NO_PVALUE. The abstract describes a noninferiority trial, but the supplied dossier provides no prespecified noninferiority margin or formal noninferiority result. The statistical analysis section also specifies 12 weeks in its time coding despite defining the primary endpoint at week 24. NULL_TO_NULL_UNDISCLOSED reflects the omitted registered outcome and the nonsignificant reported between-group weight comparison. It does not establish a null effect for menstruation or the individual lipid outcomes."
+      }
+    },
+    {
+      "pmcid": "PMC12646141",
+      "nct_id": "NCT03509376",
+      "doi": "10.1093/bjs/znaf231",
+      "source_study": "rct_forensics_census_2026 (CHECK_4)",
+      "pub_year": 2025,
+      "journal": "The British journal of surgery",
+      "title": "Rectus diastasis repair with and without mesh at 1 year: randomized clinical trial.",
+      "registration_timing": "RETROSPECTIVE",
+      "ctgov_status": {
+        "overallStatus": "UNKNOWN",
+        "startDate": {
+          "date": "2018-04-01",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDate": {
+          "date": "2019-12-31",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2018-04-11",
+        "lastUpdateSubmitDate": "2018-04-25",
+        "hasResults": false
+      },
+      "registered_primary_outcome": "Low back pain: Improvement in Oswestry 2.0 score (time frame: At one year)",
+      "published_primary_outcome": "Described in the article as the pre-specified primary outcome: rectus diastasis (RD) recurrence at 1 year, defined as inter-rectus distance (IRD) >20 mm, assessed using ultrasonography. Described in the article as a post-hoc primary outcome: absolute reduction in IRD.",
+      "switch_type": "Registered primary outcome (Oswestry score) reported as a secondary outcome; registered secondary outcome (recurrence) reported as the pre-specified primary outcome, with a different definition (registered: symptomatic, recurrent diastasis > 3 cm; published: IRD >20 mm); an additional primary outcome not listed in the registration (absolute IRD reduction) was added and labelled post-hoc.",
+      "author_disclosure_status": "UNDISCLOSED",
+      "author_disclosure_quote": "NONE",
+      "prior_reporting_status": "NONE_FOUND",
+      "prior_reporting_sources_checked": [
+        "PubPeer",
+        "Retraction Watch",
+        "Journal Errata/Corrigenda",
+        "PMC related-article XML tags"
+      ],
+      "registered_primary_result_status": "OMITTED",
+      "registered_primary_p_value": "OMITTED (no between-group postoperative ODI test; pooled pre-post P < 0.000 only)",
+      "registered_primary_result_quote": "The preoperative mean ODI score for the whole patient cohort was 16% (95% c.i. 13% to 18%), which decreased to 4% (95% c.i. 3% to 5%) after surgery (P < 0.000).",
+      "published_primary_result_status": "NULL",
+      "published_primary_p_value": "Pre-specified primary (RD recurrence): P = 0.922 (added post-hoc primary, absolute IRD reduction: P < 0.002)",
+      "published_primary_result_quote": "The recurrence rate was 5% (2 of 44) in the PSUM group and 5% (2 of 40) in the suture plication group (P = 0.922).",
+      "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+      "cross_lab_agreement": {
+        "disclosure_exact_match": true,
+        "spin_exact_match": false,
+        "all_4_fields_exact_match": false,
+        "opus_5_6_spin": "NULL_TO_NULL_UNDISCLOSED",
+        "gpt_6_3_astra_spin": "OTHER_UNDISCLOSED"
+      },
+      "adjudication_note": "Both labs agreed on UNDISCLOSED (recurrence is described as 'pre-specified' with no mention that Oswestry ODI was the registered primary on ClinicalTrials.gov) and on no between-group ODI comparison. The pre-specified published primary (RD recurrence) was null (P = 0.922), yielding NULL_TO_NULL_UNDISCLOSED; the separately labeled post-hoc primary outcome (absolute IRD reduction) was positive (P < 0.002, with a baseline IRD imbalance P = 0.013).",
+      "xml_numeric_verification": {
+        "published_p_tokens_checked": [
+          "0.922",
+          "0.002"
+        ],
+        "tokens_found_in_raw_xml": [
+          "0.922",
+          "0.002"
+        ],
+        "verified": true
+      },
+      "opus_5_6_raw": {
+        "pmcid": "PMC12646141",
+        "nct_id": "NCT03509376",
+        "registered_primary_outcome": "Low back pain: Improvement in Oswestry 2.0 score (time frame: At one year)",
+        "published_primary_outcome": "Described in the article as the pre-specified primary outcome: rectus diastasis (RD) recurrence at 1 year, defined as inter-rectus distance (IRD) >20 mm, assessed using ultrasonography. Described in the article as a post-hoc primary outcome: absolute reduction in IRD.",
+        "switch_type": "Registered primary outcome (Oswestry score) reported as a secondary outcome; registered secondary outcome (recurrence) reported as the pre-specified primary outcome, with a different definition (registered: symptomatic, recurrent diastasis > 3 cm; published: IRD >20 mm); an additional primary outcome not listed in the registration (absolute IRD reduction) was added and labelled post-hoc.",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "UNCLEAR_OR_NO_PVALUE",
+        "registered_primary_result_quote": "The preoperative mean ODI score for the whole patient cohort was 16% (95% c.i. 13% to 18%), which decreased to 4% (95% c.i. 3% to 5%) after surgery (P < 0.000).",
+        "registered_primary_p_value": "No between-group p-value for postoperative ODI or ODI improvement in the supplied text. Within-cohort change from baseline: P < 0.000 (as printed). Between-group preoperative (baseline) ODI only: P = 0.044.",
+        "published_primary_result_status": "NULL",
+        "published_primary_result_quote": "The recurrence rate was 5% (2 of 44) in the PSUM group and 5% (2 of 40) in the suture plication group (P = 0.922).",
+        "published_primary_p_value": "P = 0.922 (RD recurrence, described as the pre-specified primary outcome). The separately labelled post-hoc primary outcome, absolute IRD reduction, was P < 0.002.",
+        "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+        "registration_timing": "RETROSPECTIVE",
+        "neutral_notes": "Classification basis: the registered primary (Oswestry score at one year) has only a whole-cohort pre-post result in the supplied text, with no between-group test of postoperative score or improvement. It is therefore coded UNCLEAR_OR_NO_PVALUE and grouped with null/omitted results for classification, by analogy with the rubric's 'only descriptive/no significant between-group effect' wording. The published pre-specified primary (recurrence) showed no between-group difference (P = 0.922), giving NULL_TO_NULL_UNDISCLOSED. Published primary outcomes: the article names two, and their results differ. The second, absolute IRD reduction, was statistically significant: 'mean IRD decrease: 52 (95% c.i. 48 to 56) mm versus 44 (95% c.i. 40 to 47) mm respectively; P < 0.002'. The authors openly label it post-hoc ('A post-hoc primary outcome was absolute reduction in IRD.'), so it was not used as the basis for the classification. If it were treated as the operative published primary, the published result would be POSITIVE. Disclosure: the post-hoc label discloses the addition of IRD reduction, but no statement in the supplied text says that the registered primary was the Oswestry score or that recurrence was registered as a secondary outcome. The article describes recurrence as 'pre-specified' and cites NCT03509376 without noting the difference. Recurrence is also the basis of the article's sample size calculation (30% versus 5%). The study protocol was not in the dossier, so whether it named recurrence as primary cannot be determined. Context for the IRD result: preoperative IRD was wider in the PSUM group (61 versus 54 mm; P = 0.013), mean postoperative IRD did not differ significantly (10 versus 12 mm; P = 0.066), and the authors state that the baseline difference may partially explain the greater reduction. The Discussion gives the between-group difference in mean IRD reduction as 6 mm, whereas the reported means (52 and 44 mm) differ by 8 mm. Registration timing: studyFirstSubmitDate 2018-04-11 is 10 days after the actual startDate 2018-04-01, and the article reports recruitment from 1 April 2018. The last registry update submitted was 2018-04-25. The registry lists one primary outcome, so there are no registered co-primary outcomes. Other limits: Supplementary Tables S1-S3 were cited but not included in the dossier, so a between-group postoperative ODI comparison may appear there. Follow-up averaged 15.1 months rather than the intended 1 year, and the authors report that the trial was terminated early and underpowered to detect small differences in relapse rates."
+      },
+      "gpt_6_3_astra_raw": {
+        "pmcid": "PMC12646141",
+        "nct_id": "NCT03509376",
+        "registered_primary_outcome": "Low back pain, measured by improvement in Oswestry 2.0 score at one year.",
+        "published_primary_outcome": "Pre-specified primary outcome: RD recurrence at 1 year, defined as IRD >20 mm, assessed using ultrasonography. Additional post-hoc primary outcome: absolute reduction in IRD.",
+        "switch_type": "DEMOTION_OF_REGISTERED_PRIMARY_AND_PROMOTION_OF_MODIFIED_REGISTERED_SECONDARY_WITH_ADDITIONAL_POST_HOC_PRIMARY",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "UNCLEAR_OR_NO_PVALUE",
+        "registered_primary_result_quote": "The preoperative mean ODI score for the whole patient cohort was 16% (95% c.i. 13% to 18%), which decreased to 4% (95% c.i. 3% to 5%) after surgery (P < 0.000).",
+        "registered_primary_p_value": "NONE (no between-group comparison of ODI improvement reported)",
+        "published_primary_result_status": "NULL",
+        "published_primary_result_quote": "At 1 year, there was no difference in RD recurrence between the PSUM group and the suture plication group (2 of 44 (5%) versus 2 of 40 (5%) respectively; P = 0.922).",
+        "published_primary_p_value": "P = 0.922",
+        "spin_classification": "OTHER_UNDISCLOSED",
+        "registration_timing": "RETROSPECTIVE",
+        "neutral_notes": "The registry was first submitted on 2018-04-11, 10 days after the actual study start date of 2018-04-01. The registry lists one primary outcome and no co-primary outcomes. The publication identifies one pre-specified primary outcome and one additional explicitly post-hoc primary outcome. Registered primary Oswestry improvement was demoted to secondary status. Registered secondary recurrence was promoted to primary status, with its definition changed from symptomatic recurrent diastasis >3 cm to ultrasonographically assessed IRD >20 mm, without an explicit symptom requirement. The supplied article does not explicitly acknowledge the discrepancy with the registered primary outcome. The designation of absolute IRD reduction as post-hoc acknowledges its post-hoc status but does not explicitly disclose the replacement of the registered primary outcome. The quoted ODI result concerns pooled preoperative-to-postoperative improvement. Its P < 0.000 is reproduced verbatim as printed. The reported between-group ODI comparison (P = 0.044) concerns preoperative scores and does not establish a treatment effect. No between-group test of ODI improvement is provided in the supplied text. The published pre-specified recurrence outcome was NULL. The additional post-hoc primary outcome was POSITIVE: \"The reduction in IRD was statistically significantly greater after PSUM compared with suture plication (mean IRD decrease: 52 (95% c.i. 48 to 56) mm versus 44 (95% c.i. 40 to 47) mm respectively; P < 0.002).\" OTHER_UNDISCLOSED reflects the absence of a reported randomized treatment comparison for registered ODI improvement and the mixed significance of the two published primary outcomes. The intended 1-year follow-up occurred at a reported mean of 15.1 months. Supplementary tables were referenced but their contents were not included in the supplied dossier."
+      }
+    },
+    {
+      "pmcid": "PMC13265123",
+      "nct_id": "NCT06494566",
+      "doi": "10.1002/jcsm.70321",
+      "source_study": "rct_forensics_census_2026 (CHECK_4)",
+      "pub_year": 2026,
+      "journal": "Journal of cachexia, sarcopenia and muscle",
+      "title": "Effects of Omega-3 Supplementation in Sarcopenia After Bariatric Surgery: A Triple-Blind Randomized Controlled Clinical Trial.",
+      "registration_timing": "RETROSPECTIVE",
+      "ctgov_status": {
+        "overallStatus": "COMPLETED",
+        "startDate": {
+          "date": "2019-04-10",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDate": {
+          "date": "2023-07-30",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2019-07-22",
+        "lastUpdateSubmitDate": "2024-07-02",
+        "hasResults": false
+      },
+      "registered_primary_outcome": "Two registered primary outcomes: (1) Weight (kg, digital scale, patient standing, barefoot); (2) Height (m, patient standing, barefoot). Time frame for both: first and last preoperative nutritional assessment, fifteen days and three and a half months after surgery.",
+      "published_primary_outcome": "Sarcopenia, represented by its EWGSOP2 indicators: muscle strength (handgrip strength, HGS), skeletal muscle mass (bioelectrical impedance) and physical performance (timed up and go [TUG] test). HGS was the main outcome for the sample size calculation and is called \"the primary endpoint\" in the Discussion.",
+      "switch_type": "Primary outcome replacement: the registered primaries (weight, height) are not designated as primary in the article. Handgrip strength (registered secondary) and muscle mass (registered secondary as a percentage, published in kg) are designated as primary indicators, along with the TUG test, which is not among the registered outcomes.",
+      "author_disclosure_status": "UNDISCLOSED",
+      "author_disclosure_quote": "NONE",
+      "prior_reporting_status": "NONE_FOUND",
+      "prior_reporting_sources_checked": [
+        "PubPeer",
+        "Retraction Watch",
+        "Journal Errata/Corrigenda",
+        "PMC related-article XML tags"
+      ],
+      "registered_primary_result_status": "NULL",
+      "registered_primary_p_value": "Weight: p-interaction = 0.761. Height: no postoperative between-group result reported (baseline comparison only, p = 0.258).",
+      "registered_primary_result_quote": "Table 2, Weight (kg): \"Baseline | 112.7 (3.3) | 106.3–119.1 | 113.0 (3.5) | 106.1–119.9 | 0.761 | 0.085\" (p-interaction = 0.761). Results text: \"Despite a reduction in averages overtime for all the variables analysed, none of the interactions over time were statistically significant.\" Height, Table 1 (baseline only): \"Height (cm) a | 167.1 ± 8.6 | 164.3 ± 9.8 | 0.258\"",
+      "published_primary_result_status": "NULL",
+      "published_primary_p_value": "HGS: p-interaction = 0.734; muscle mass: p-interaction = 0.300; TUG: p-interaction = 0.719",
+      "published_primary_result_quote": "Table 2, HGS (kgf): \"Baseline | 33.3 (1.6) | 30.1–36.5 | 35.4 (2.0) | 31.5–39.3 | 0.734 | 0.255\"; Muscle mass (kg): \"Baseline | 33.5 (1.3) | 31.0–36.0 | 32.5 (1.4) | 29.7–35.2 | 0.300 | 0.003\"; TUG test (s): \"Baseline | 8.7 (0.5) | 7.7–9.8 | 8.7 (0.3) | 8.0–9.4 | 0.719 | 0.012\" (the penultimate value in each row is p-interaction). Discussion: \"HGS remained stable throughout the postoperative period, with no significant differences between time points or groups.\"",
+      "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+      "cross_lab_agreement": {
+        "disclosure_exact_match": true,
+        "spin_exact_match": true,
+        "all_4_fields_exact_match": true,
+        "opus_5_6_spin": "NULL_TO_NULL_UNDISCLOSED",
+        "gpt_6_3_astra_spin": "NULL_TO_NULL_UNDISCLOSED"
+      },
+      "adjudication_note": "Unanimous cross-lab agreement (Claude Opus 5.6 + Codex GPT-6.3 Astra) across all 4 audit fields.",
+      "xml_numeric_verification": {
+        "published_p_tokens_checked": [
+          "0.734",
+          "0.300",
+          "0.719"
+        ],
+        "tokens_found_in_raw_xml": [
+          "0.734",
+          "0.300",
+          "0.719"
+        ],
+        "verified": true
+      },
+      "opus_5_6_raw": {
+        "pmcid": "PMC13265123",
+        "nct_id": "NCT06494566",
+        "registered_primary_outcome": "Two registered primary outcomes: (1) Weight (kg, digital scale, patient standing, barefoot); (2) Height (m, patient standing, barefoot). Time frame for both: first and last preoperative nutritional assessment, fifteen days and three and a half months after surgery.",
+        "published_primary_outcome": "Sarcopenia, represented by its EWGSOP2 indicators: muscle strength (handgrip strength, HGS), skeletal muscle mass (bioelectrical impedance) and physical performance (timed up and go [TUG] test). HGS was the main outcome for the sample size calculation and is called \"the primary endpoint\" in the Discussion.",
+        "switch_type": "Primary outcome replacement: the registered primaries (weight, height) are not designated as primary in the article. Handgrip strength (registered secondary) and muscle mass (registered secondary as a percentage, published in kg) are designated as primary indicators, along with the TUG test, which is not among the registered outcomes.",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "NULL",
+        "registered_primary_result_quote": "Table 2, Weight (kg): \"Baseline | 112.7 (3.3) | 106.3–119.1 | 113.0 (3.5) | 106.1–119.9 | 0.761 | 0.085\" (p-interaction = 0.761). Results text: \"Despite a reduction in averages overtime for all the variables analysed, none of the interactions over time were statistically significant.\" Height, Table 1 (baseline only): \"Height (cm) a | 167.1 ± 8.6 | 164.3 ± 9.8 | 0.258\"",
+        "registered_primary_p_value": "Weight: p-interaction = 0.761. Height: no postoperative between-group result reported (baseline comparison only, p = 0.258).",
+        "published_primary_result_status": "NULL",
+        "published_primary_result_quote": "Table 2, HGS (kgf): \"Baseline | 33.3 (1.6) | 30.1–36.5 | 35.4 (2.0) | 31.5–39.3 | 0.734 | 0.255\"; Muscle mass (kg): \"Baseline | 33.5 (1.3) | 31.0–36.0 | 32.5 (1.4) | 29.7–35.2 | 0.300 | 0.003\"; TUG test (s): \"Baseline | 8.7 (0.5) | 7.7–9.8 | 8.7 (0.3) | 8.0–9.4 | 0.719 | 0.012\" (the penultimate value in each row is p-interaction). Discussion: \"HGS remained stable throughout the postoperative period, with no significant differences between time points or groups.\"",
+        "published_primary_p_value": "HGS: p-interaction = 0.734; muscle mass: p-interaction = 0.300; TUG: p-interaction = 0.719",
+        "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+        "registration_timing": "RETROSPECTIVE",
+        "neutral_notes": "Registration timing: studyFirstSubmitDate (2019-07-22) is 103 days after the actual startDate (2019-04-10), so registration was retrospective relative to study start, though before primary completion (2023-07-30). The last registry update was submitted on 2024-07-02; the dossier does not include the registry version history, so any earlier wording of the outcomes cannot be assessed. Multiple primaries: the registry lists two primary outcomes (weight, height). The article defines one primary construct (sarcopenia) through three indicators, and separately refers to HGS alone as \"the primary endpoint\". Registered primary results: weight was reported with a non-significant group-by-time interaction (p = 0.761), and Appendix Table A1 gives an adjusted between-group contrast of −2.0 kg (95% CI −7.1 to 3.1). Height was reported only at baseline, so its registered postoperative assessments are not reported; the NULL status is based on weight. The significant weight changes (p < 0.001) are within-group changes over time, not between-group effects. Published primary results: none of the three indicators showed a significant group-by-time interaction, and the authors conclude that omega-3 was not effective. The outcome discrepancy therefore did not change the statistical direction of the primary finding. Disclosure: the article cites the NCT number and states \"The project for this article can be found at clinicaltrials.gov, searching by the registration number.\" It does not mention any difference between the registered and published primary outcomes. Other registry differences: the 6-Minute Walk Test, a registered secondary outcome, is not reported in the supplied text, and the TUG test is not a registered outcome. Early stopping: the authors report that enrolment was halted after an interim analysis because HGS \"did not show meaningful changes\"; 58 participants were randomized against a calculated sample size of 66. Reporting inconsistencies within the article: the abstract describes supplementation as including 15 days preoperatively and 75 days postoperatively, whereas the Methods state it began 15 days after surgery and continued for 90 days; the final assessment is variously labelled 105 days and 120 days; and the placebo HGS raw change is listed as +2.3 in Table A1, whereas the Table 2 means decrease from 35.4 to 33.1 kgf."
+      },
+      "gpt_6_3_astra_raw": {
+        "pmcid": "PMC13265123",
+        "nct_id": "NCT06494566",
+        "registered_primary_outcome": "Weight (kg) and Height (m), assessed at the first and last preoperative nutritional assessments, 15 days and three and a half months after surgery.",
+        "published_primary_outcome": "Sarcopenia, represented by muscle strength (handgrip strength [HGS]), skeletal muscle mass and physical performance (timed up and go [TUG] test). HGS is explicitly identified as the primary endpoint.",
+        "switch_type": "Replacement of registered primary outcomes with sarcopenia indicators, including promotion of registered secondary outcome Manual Grip Strength to primary endpoint, modification of the muscle mass metric from percentage to kilograms, and substitution of TUG for the registered 6-Minute Walk Test.",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "NULL",
+        "registered_primary_result_quote": "Weight (kg) |  |  |  |  |  | \nBaseline | 112.7 (3.3) | 106.3–119.1 | 113.0 (3.5) | 106.1–119.9 | 0.761 | 0.085\n60 days | 99.5 (3.1) | 93.3–105.6 | 101.2 (3.4) | 94.5–108.0\n120 days | 93.3 (3.3) | 86.7–99.9 | 95.3 (3.4) | 88.7–101.9",
+        "registered_primary_p_value": "Weight: p-interaction = 0.761. Height: OMITTED (no longitudinal between-group treatment comparison reported).",
+        "published_primary_result_status": "NULL",
+        "published_primary_result_quote": "HGS (kgf) |  |  |  |  |  | \nBaseline | 33.3 (1.6) | 30.1–36.5 | 35.4 (2.0) | 31.5–39.3 | 0.734 | 0.255\n60 days | 32.4 (1.8) | 28.9–36.0 | 33.2 (2.0) | 29.3–37.2\n120 days | 32.5 (1.7) | 29.2–35.7 | 33.1 (1.9) | 29.3–36.9\nMuscle mass (kg) |  |  |  |  |  | \nBaseline | 33.5 (1.3) | 31.0–36.0 | 32.5 (1.4) | 29.7–35.2 | 0.300 | 0.003\n60 days | 30.8 (1.2) | 28.4–33.3 | 30.4 (1.3) | 27.8–33.0\n120 days | 30.4 (1.2) | 28.0–32.8 | 30.2 (1.3) | 27.7–32.8\nTUG test (s) |  |  |  |  |  | \nBaseline | 8.7 (0.5) | 7.7–9.8 | 8.7 (0.3) | 8.0–9.4 | 0.719 | 0.012\n60 days | 7.6 (0.4) | 6.7–8.5 | 7.9 (0.4) | 7.2–8.7\n120 days | 8.7 (1.3) | 6.1–11.2 | 8.1 (1.0) | 6.1–10.1",
+        "published_primary_p_value": "Group-by-time interactions: HGS p = 0.734, muscle mass p = 0.300, TUG p = 0.719.",
+        "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+        "registration_timing": "RETROSPECTIVE",
+        "neutral_notes": "The study was first submitted on 2019-07-22, after its actual start date of 2019-04-10. The registry lists two co-primary outcomes, weight and height. The publication describes one primary outcome, sarcopenia, represented by three indicators, and separately identifies HGS as the primary endpoint for sample size determination and the interim stopping decision. No explicit acknowledgment of the discrepancy with the registered primary outcomes was identified anywhere in the supplied article. The aggregate registered result is classified as NULL because weight showed a nonsignificant group-by-time interaction, while the longitudinal height comparison was OMITTED. Height was reported only at baseline (p = 0.258), which does not establish a treatment effect. The Methods identify study Day 120 as 105 days postoperatively, corresponding to the registered final assessment at three and a half months. The other assessment schedules differ. Appendix A reports an adjusted final between-group weight contrast of −2.0 kg (95% CI −7.1 to 3.1) and an HGS contrast of −0.6 kgf (95% CI −4.2 to 3.0), both including zero. The reported interaction p-values are from Table 2 and represent longitudinal between-group comparisons. Significant within-group weight and muscle mass reductions do not establish significant between-group treatment effects. All three published primary indicators had nonsignificant interactions. No null-to-positive statistical reversal was observed. The supplied registry record has no posted results, and retrospective registration limits conclusions about the chronology of outcome specification."
+      }
+    },
+    {
+      "pmcid": "PMC13339468",
+      "nct_id": "NCT03639506",
+      "doi": "10.1186/s13287-026-05059-5",
+      "source_study": "rct_forensics_census_2026 (CHECK_4)",
+      "pub_year": 2026,
+      "journal": "Stem cell research & therapy",
+      "title": "Autologous bone marrow mesenchymal stem cell mitochondrial transplantation in recurrent assisted reproductive technology failure: a randomized controlled trial.",
+      "registration_timing": "PROSPECTIVE",
+      "ctgov_status": {
+        "overallStatus": "UNKNOWN",
+        "startDate": {
+          "date": "2018-09",
+          "type": "ESTIMATED"
+        },
+        "primaryCompletionDate": {
+          "date": "2020-12",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2018-08-17",
+        "lastUpdateSubmitDate": "2018-08-20",
+        "hasResults": false
+      },
+      "registered_primary_outcome": "Live birth rate (number of live birth/transferred cycle; time frame: 2-3 years)",
+      "published_primary_outcome": "Rate of day-3 good-quality embryos, MIT group versus control group",
+      "switch_type": "Primary/secondary reversal: the registered primary (live birth rate) is reported as a secondary outcome, and a registered secondary (good quality embryo rate) is reported as the primary outcome",
+      "author_disclosure_status": "UNDISCLOSED",
+      "author_disclosure_quote": "NONE",
+      "prior_reporting_status": "NONE_FOUND",
+      "prior_reporting_sources_checked": [
+        "PubPeer",
+        "Retraction Watch",
+        "Journal Errata/Corrigenda",
+        "PMC related-article XML tags"
+      ],
+      "registered_primary_result_status": "NULL",
+      "registered_primary_p_value": "0.075",
+      "registered_primary_result_quote": "Live birth rate (%)22.64 (12/53)11.58 (11/95)0.075",
+      "published_primary_result_status": "NULL",
+      "published_primary_p_value": "0.355",
+      "published_primary_result_quote": "Rate of good-quality embryos (%)33 (0, 67)33 (0, 60)0.355b",
+      "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+      "cross_lab_agreement": {
+        "disclosure_exact_match": true,
+        "spin_exact_match": true,
+        "all_4_fields_exact_match": true,
+        "opus_5_6_spin": "NULL_TO_NULL_UNDISCLOSED",
+        "gpt_6_3_astra_spin": "NULL_TO_NULL_UNDISCLOSED"
+      },
+      "adjudication_note": "Unanimous cross-lab agreement (Claude Opus 5.6 + Codex GPT-6.3 Astra) across all 4 audit fields.",
+      "xml_numeric_verification": {
+        "published_p_tokens_checked": [
+          "0.355"
+        ],
+        "tokens_found_in_raw_xml": [
+          "0.355"
+        ],
+        "verified": true
+      },
+      "opus_5_6_raw": {
+        "pmcid": "PMC13339468",
+        "nct_id": "NCT03639506",
+        "registered_primary_outcome": "Live birth rate (number of live birth/transferred cycle; time frame: 2-3 years)",
+        "published_primary_outcome": "Rate of day-3 good-quality embryos, MIT group versus control group",
+        "switch_type": "Primary/secondary reversal: the registered primary (live birth rate) is reported as a secondary outcome, and a registered secondary (good quality embryo rate) is reported as the primary outcome",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "NULL",
+        "registered_primary_result_quote": "Live birth rate (%)22.64 (12/53)11.58 (11/95)0.075",
+        "registered_primary_p_value": "0.075",
+        "published_primary_result_status": "NULL",
+        "published_primary_result_quote": "Rate of good-quality embryos (%)33 (0, 67)33 (0, 60)0.355b",
+        "published_primary_p_value": "0.355",
+        "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+        "registration_timing": "PROSPECTIVE",
+        "neutral_notes": "Registration timing: the registry record was first submitted on 2018-08-17, before the registered estimated start date (2018-09) and before the study start reported in the article (October 2018). Outcome count: one primary outcome is registered and one is published; there are no co-primary outcomes in either source. Disclosure: the article cites NCT03639506, but the provided text contains no statement that the primary outcome was changed from, or differs from, the registration. The supplementary files were not included in the dossier and were not assessed. Registered primary result: the quoted value is from Table 4, for all embryo transfer cycles combined (control 12/53, MIT 11/95), with the numerically higher rate in the control group. The article text states that 'the live birth rate (LBR) differed between groups, with 22.64% (Control group) versus 11.58% (MIT group)', while the tabulated P value is 0.075. By transfer type, live birth rate was 16.00% (4/25) control versus 13.56% (8/59) MIT for fresh cycles (P = 0.744), and 28.57% (8/28) control versus 8.33% (3/36) MIT for frozen-thawed cycles (P = 0.047, higher in control). Classification uses the overall comparison because the registration does not specify a transfer-type subgroup. Randomization level: sibling oocytes, not patients, were randomized. The authors state that 'clinical pregnancy and live birth rates should be interpreted as non-randomized comparisons given the potential for selection bias at the patient level', so the live birth P value is a between-group comparison but not a strictly randomized one. This statement explains how to interpret the live birth results and does not mention a change from the registered primary outcome. Published primary result: the quoted value is from Table 2, given as median (interquartile range) and tested with the Wilcoxon Signed Ranks Test; the trailing 'b' in the quote is the table footnote marker. The text also states: 'No statistically significant differences were observed in the rates of transferable embryo or good-quality embryo between the groups.' Sample size: the published calculation is based on the good-quality embryo rate (30% versus 45%), with approximately 160 pairs required and 176 suggested; 151 patients were enrolled. Reporting of findings: the abstract and conclusions report no improvement in good-quality embryo rate, clinical pregnancy rate, or live birth rate."
+      },
+      "gpt_6_3_astra_raw": {
+        "pmcid": "PMC13339468",
+        "nct_id": "NCT03639506",
+        "registered_primary_outcome": "Live birth rate per transferred cycle (registered time frame: 2-3years).",
+        "published_primary_outcome": "Rate of day-3 good-quality embryos.",
+        "switch_type": "Registered primary outcome demoted to secondary and registered secondary outcome promoted to primary.",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "NULL",
+        "registered_primary_result_quote": "Live birth rate (%)22.64 (12/53)11.58 (11/95)0.075",
+        "registered_primary_p_value": "0.075",
+        "published_primary_result_status": "NULL",
+        "published_primary_result_quote": "Rate of good-quality embryos (%)33 (0, 67)33 (0, 60)0.355b",
+        "published_primary_p_value": "0.355",
+        "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+        "registration_timing": "PROSPECTIVE",
+        "neutral_notes": "The first registration submission was 2018-08-17, preceding both the estimated registry start date of September 2018 and the October 2018 study commencement reported in the article. The registry and publication each specify one primary outcome, with no co-primary outcomes. No explicit acknowledgment or explanation of the primary-outcome change was identified anywhere in the supplied article. Table 4 reports the overall live birth rate per transfer cycle for Control versus MIT (p = 0.075). The registered 2-3-year time frame is not separately identified in that table. Importantly, randomization occurred at the oocyte level. The authors explicitly state that clinical pregnancy and live birth comparisons were non-randomized. Consequently, the registered outcome's NULL classification describes the reported overall observational between-group comparison, and no randomized live birth comparison was reported. The frozen-thawed transfer subgroup result (p = 0.047) is distinct from the overall comparison. Table 2 reports the randomized good-quality embryo rate comparison (p = 0.355), with footnote b identifying the Wilcoxon Signed Ranks Test. Neither overall reported comparison reached the stated significance threshold of 0.05."
+      }
+    },
+    {
+      "pmcid": "PMC13574481",
+      "nct_id": "NCT07356830",
+      "doi": "10.1097/MD.0000000000050655",
+      "source_study": "rct_forensics_census_2026 (CHECK_4)",
+      "pub_year": 2026,
+      "journal": "Medicine",
+      "title": "Music therapy in artificial insemination by husband: Effects on psychological distress and clinical pregnancy rate.",
+      "registration_timing": "RETROSPECTIVE",
+      "ctgov_status": {
+        "overallStatus": "ENROLLING_BY_INVITATION",
+        "startDate": {
+          "date": "2025-08-06",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDate": {
+          "date": "2025-12-31",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2026-01-13",
+        "lastUpdateSubmitDate": "2026-03-18",
+        "hasResults": false
+      },
+      "registered_primary_outcome": "Pregnancy rate. Description and time frame: \"Pregnant was checked 14 days after the end of artificial insemination.\"",
+      "published_primary_outcome": "Continuous 21-item Depression Anxiety Stress Scales (DASS-21) score at follow-up (day 35 after AIH), reported as separate anxiety, depression, and stress subscale scores",
+      "switch_type": "Registered primary outcome (pregnancy rate) reported as a secondary/exploratory outcome at a different timepoint; an outcome absent from the registry record provided (DASS-21) reported as the prespecified primary outcome",
+      "author_disclosure_status": "UNDISCLOSED",
+      "author_disclosure_quote": "NONE",
+      "prior_reporting_status": "NONE_FOUND",
+      "prior_reporting_sources_checked": [
+        "PubPeer",
+        "Retraction Watch",
+        "Journal Errata/Corrigenda",
+        "PMC related-article XML tags"
+      ],
+      "registered_primary_result_status": "OMITTED",
+      "registered_primary_p_value": "NOT REPORTED at the registered 14-day timepoint (related outcome, clinical pregnancy by ultrasonography at days 30 to 35: P = .001)",
+      "registered_primary_result_quote": "The clinical pregnancy rate in the intervention group was significantly higher than that in the control group, and the difference was statistically significant (χ2 = 10.538, P = .001).",
+      "published_primary_result_status": "NULL",
+      "published_primary_p_value": "ANCOVA adjusted for baseline: anxiety P = .963; depression P = .994; stress P = .868",
+      "published_primary_result_quote": "The results were consistent with the independent t-test findings: no statistically significant between-group differences were observed for any of the 3 domains (anxiety: F = 0.002, P = .963; depression: F = 0.001, P = .994; stress: F = 0.028, P = .868).",
+      "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+      "cross_lab_agreement": {
+        "disclosure_exact_match": true,
+        "spin_exact_match": true,
+        "all_4_fields_exact_match": true,
+        "opus_5_6_spin": "NULL_TO_NULL_UNDISCLOSED",
+        "gpt_6_3_astra_spin": "NULL_TO_NULL_UNDISCLOSED"
+      },
+      "adjudication_note": "Unanimous cross-lab agreement (Claude Opus 5.6 + Codex GPT-6.3 Astra) across all 4 audit fields.",
+      "xml_numeric_verification": {
+        "published_p_tokens_checked": [
+          ".963",
+          ".994",
+          ".868"
+        ],
+        "tokens_found_in_raw_xml": [
+          ".963",
+          ".994",
+          ".868"
+        ],
+        "verified": true
+      },
+      "opus_5_6_raw": {
+        "pmcid": "PMC13574481",
+        "nct_id": "NCT07356830",
+        "registered_primary_outcome": "Pregnancy rate. Description and time frame: \"Pregnant was checked 14 days after the end of artificial insemination.\"",
+        "published_primary_outcome": "Continuous 21-item Depression Anxiety Stress Scales (DASS-21) score at follow-up (day 35 after AIH), reported as separate anxiety, depression, and stress subscale scores",
+        "switch_type": "Registered primary outcome (pregnancy rate) reported as a secondary/exploratory outcome at a different timepoint; an outcome absent from the registry record provided (DASS-21) reported as the prespecified primary outcome",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "OMITTED",
+        "registered_primary_result_quote": "The clinical pregnancy rate in the intervention group was significantly higher than that in the control group, and the difference was statistically significant (χ2 = 10.538, P = .001).",
+        "registered_primary_p_value": "NOT REPORTED at the registered 14-day timepoint (related outcome, clinical pregnancy by ultrasonography at days 30 to 35: P = .001)",
+        "published_primary_result_status": "NULL",
+        "published_primary_result_quote": "The results were consistent with the independent t-test findings: no statistically significant between-group differences were observed for any of the 3 domains (anxiety: F = 0.002, P = .963; depression: F = 0.001, P = .994; stress: F = 0.028, P = .868).",
+        "published_primary_p_value": "ANCOVA adjusted for baseline: anxiety P = .963; depression P = .994; stress P = .868",
+        "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+        "registration_timing": "RETROSPECTIVE",
+        "neutral_notes": "CLASSIFICATION CAVEAT: The registered primary is coded OMITTED only because the audit rule requires reporting at the registered timepoint. The registry specifies a pregnancy check 14 days after insemination; the article reports no 14-day result. It reports clinical pregnancy assessed by ultrasonography between days 30 and 35, and that is the source of the quote in registered_primary_result_quote. This related result was statistically significant: 34/127 (26.77%) vs 14/127 (11.02%), RR 2.43 (95% CI 1.37–4.30), P = .001. NULL_TO_NULL_UNDISCLOSED therefore follows from the 'null or omitted' definition and does not mean that a null pregnancy result was observed. If the day 30 to 35 result were accepted as reporting the registered outcome, the coding would be POSITIVE and POSITIVE_TO_NULL_UNDISCLOSED. Under either reading, the published primary outcome was not statistically significant, so the discrepancy does not involve promotion of a statistically significant outcome to primary. DISCLOSURE: The article cites NCT07356830 and describes DASS-21 as the \"prespecified primary outcome\" and pregnancy as secondary, but the supplied text contains no statement that this differs from the ClinicalTrials.gov record. The authors do state that the primary outcome did not improve, that the sample size was based on DASS-21 scores, and that the pregnancy finding is exploratory and hypothesis-generating. REGISTRATION: The start date was 2025-08-06 and the primary completion date was 2025-12-31 (both ACTUAL); the record was first submitted on 2026-01-13, after both dates. The last update was submitted on 2026-03-18. The dossier does not include the registry version history or the ethics-approved protocol, so earlier registry versions and the article's prespecification statement could not be checked. CO-PRIMARY OUTCOMES: The registry lists one primary outcome and no secondary outcomes. The article names one primary endpoint, continuous DASS-21 score, but analyzes it as three subscales without designating a single primary subscale. REPORTING INCONSISTENCY: Unadjusted postintervention P values differ between the Results text (anxiety .483, depression .500, stress .434) and Table 2 (anxiety .979, depression .994, stress .865); all are non-significant."
+      },
+      "gpt_6_3_astra_raw": {
+        "pmcid": "PMC13574481",
+        "nct_id": "NCT07356830",
+        "registered_primary_outcome": "Pregnancy rate assessed 14 days after the end of artificial insemination.",
+        "published_primary_outcome": "Continuous 21-item Depression Anxiety Stress Scales (DASS-21) score at day 35 after AIH, assessed across anxiety, depression, and stress subscales.",
+        "switch_type": "Replacement of the sole registered primary outcome with an unregistered psychological outcome, with pregnancy reassigned to exploratory secondary status and assessed at a different timepoint.",
+        "author_disclosure_status": "UNDISCLOSED",
+        "author_disclosure_quote": "NONE",
+        "registered_primary_result_status": "OMITTED",
+        "registered_primary_result_quote": "NONE",
+        "registered_primary_p_value": "NOT REPORTED AT REGISTERED TIMEPOINT",
+        "published_primary_result_status": "NULL",
+        "published_primary_result_quote": "The results were consistent with the independent t-test findings: no statistically significant between-group differences were observed for any of the 3 domains (anxiety: F = 0.002, P = .963; depression: F = 0.001, P = .994; stress: F = 0.028, P = .868).",
+        "published_primary_p_value": "Anxiety: .963; depression: .994; stress: .868 (baseline-adjusted analysis of covariance)",
+        "spin_classification": "NULL_TO_NULL_UNDISCLOSED",
+        "registration_timing": "RETROSPECTIVE",
+        "neutral_notes": "The study was first submitted to ClinicalTrials.gov on 2026-01-13, after the actual study start date of 2025-08-06 and the recorded primary completion date of 2025-12-31. The registry lists one primary outcome and no secondary outcomes. The article identifies a single primary psychological endpoint with three separately analyzed DASS-21 domains and does not explicitly designate multiple co-primary outcomes. No explicit acknowledgment of the discrepancy with the registered primary outcome was identified anywhere in the supplied article. The registered day-14 pregnancy result is omitted. The article instead reports ultrasonographically assessed clinical pregnancy at days 30 to 35 as an exploratory secondary outcome, with 34/127 participants (26.77%) in the intervention group and 14/127 (11.02%) in the control group (P = .001). This statistically significant result does not match the registered assessment timepoint and was therefore excluded from classification of the registered primary result. The NULL_TO_NULL_UNDISCLOSED classification follows the specified rule grouping omitted registered outcomes with null outcomes when the published primary outcome is null. The unadjusted DASS-21 P values differ between the narrative in Section 3.2 and Table 2, but all are nonsignificant. The baseline-adjusted comparisons are quoted above. Retrospective registration limits inference about prospective outcome specification."
+      }
+    }
+  ]
+}
