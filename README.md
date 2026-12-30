@@ -112,7 +112,7 @@ Scientists I know publish code with their papers. I asked each of them whether a
 Pull requests to biology code: AI-for-biology companies and open-source tools. Each bug was found by one model and confirmed by a referee from a different model family, with a failing test before the fix; speedups were checked for identical outputs. This table has the biology rows only. All my pull requests on other people's research code, in every field, are in [fixing-research-software](https://github.com/rpinho/fixing-research-software#pull-requests), which renders this table too (`tools/render_prs.py`, refreshed daily). "Replies" counts maintainers' comments and reviews, not bots.
 
 <!-- auto:bio-prs -->
-180 PRs to 52 repositories: 96 merged, 59 open, 25 closed.
+180 PRs to 52 repositories: 96 merged, 58 open, 26 closed.
 All fields, including physics, materials and general tools: [https://github.com/rpinho/fixing-research-software](https://github.com/rpinho/fixing-research-software#pull-requests).
 
 | Repo | PR | Type | What it does | Status |
@@ -278,7 +278,7 @@ All fields, including physics, materials and general tools: [https://github.com/
 | [nextstrain/augur](https://github.com/nextstrain/augur) | [#2079](https://github.com/nextstrain/augur/pull/2079) | bug fix | curate format-dates: accept native date cells in Excel and OpenOffice metadata | closed |
 | [nextstrain/augur](https://github.com/nextstrain/augur) | [#2080](https://github.com/nextstrain/augur/pull/2080) | bug fix | curate apply-geolocation-rules: honor --case-sensitive | closed |
 | [nextstrain/augur](https://github.com/nextstrain/augur) | [#2081](https://github.com/nextstrain/augur/pull/2081) | bug fix | curate abbreviate-authors: trim whitespace and use the default for blank authors | closed |
-| [MannLabs/alphadia](https://github.com/MannLabs/alphadia) | [#984](https://github.com/MannLabs/alphadia/pull/984) | bug fix | Recalculate precursor m/z for multiplexed channels | open, 1 reply |
+| [MannLabs/alphadia](https://github.com/MannLabs/alphadia) | [#984](https://github.com/MannLabs/alphadia/pull/984) | bug fix | Recalculate precursor m/z for multiplexed channels | closed |
 | [MannLabs/alphadia](https://github.com/MannLabs/alphadia) | [#985](https://github.com/MannLabs/alphadia/pull/985) | bug fix | Train the FDR classifier on small batches | closed |
 | [MannLabs/alphadia](https://github.com/MannLabs/alphadia) | [#986](https://github.com/MannLabs/alphadia/pull/986) | bug fix | Fix the top-3 b-ion and y-ion correlation in Python scoring | closed |
 | [MannLabs/alphadia](https://github.com/MannLabs/alphadia) | [#987](https://github.com/MannLabs/alphadia/pull/987) | bug fix | Fix the Gaussian kernel width and density in the Python backend | closed |
