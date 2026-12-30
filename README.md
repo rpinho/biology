@@ -4,7 +4,7 @@
 
 **AI for Biology & Drug Discovery.**
 
-Everything I've run on biology with AI agents, in one place. Three sponsored challenges, two tools, and bug reports for scientists' published software. Each section links to the code and results, says how it was checked, and says where a result is still a candidate.
+Everything I've run on biology with AI agents, in one place: sponsored challenges, structural and clinical-trial audits, open tools, and bug reports for scientists' published software. Each section links to the code and results, says how it was checked, and says where a result is still a candidate.
 
 My PhD was on the evolution of gene regulatory networks, in Marcus Feldman's lab at Stanford: evolutionary biology and population genetics. I came back to it in 2026 with AI agents. Biology has been the hardest of the three fields I've worked in this year, after math and physics. Why, in the [field retro](RETRO.md).
 
@@ -30,6 +30,8 @@ So each result here ships with what you need to rerun it and a separate referee'
 
 | Repo | What it is | Status / DOI |
 |---|---|---|
+| [human_afdb_vs_pdb_audit_2026](human_afdb_vs_pdb_audit_2026/) | Human proteome AlphaFold DB vs. 2024-2026 high-resolution (`<= 2.0 A`) RCSB PDB structural audit (`2,093` chains, `835` unique UniProt proteins): PAE-clustered domain alignment cuts high-confidence `> 3.0 A` RMSD disagreements 3.2-fold to `1.26%` (`10/796`), with `0` demonstrated native-monomer misfolds. | Zenodo [`10.5281/zenodo.25704899`](https://doi.org/10.5281/zenodo.25704899) |
+| [rct_forensics_census_2026](rct_forensics_census_2026/) | 2022-2026 Open-Access Biomedical RCT Statistical Forensics Census (`N = 4,612` ClinicalTrials.gov-linked full-text JATS XML RCTs): `70` unique trials (`1.52%`) with `73` unanimous (`2/2`) cross-lab verified discrepancies (`Claude Opus 5.6` + `GPT-6.3 Astra`, `kappa = 0.8280`). | Zenodo [`10.5281/zenodo.25703687`](https://doi.org/10.5281/zenodo.25703687) |
 | [trial_outcome_drift_2026](trial_outcome_drift_2026/) | Cross-lab refereed ClinicalTrials.gov v2 vs. PubMed Central arithmetic & primary-outcome audit of 293 open-access 2024-2026 Phase 3 RCTs (from N = 2,138 census): 8 unanimous bulletproof discrepancies (6 arithmetic/CI impossibilities, 2 primary-outcome substitutions; Opus 5.6 + GPT-6.3 Astra). | Zenodo [`10.5281/zenodo.25702912`](https://doi.org/10.5281/zenodo.25702912) |
 | [pdb_insilico_audit_2026](pdb_insilico_audit_2026/) | Global wwPDB validation audit of 43,501 released 2022-2026 RCSB PDB depositions comparing in-silico-seeded (84.6% AlphaFold) vs. experimental-template-seeded X-ray and cryo-EM structures (3/3 unanimous cross-lab refereed ACCEPT). | Zenodo [`10.5281/zenodo.25702404`](https://doi.org/10.5281/zenodo.25702404) |
 | [tick-trans-splicing-c297](https://github.com/rpinho/tick-trans-splicing-c297) | Colony-matched DNA vs. Iso-Seq RNA verification of inter-chromosomal BTB-ZF trans-splicing in *Ixodes scapularis* and 12-species chelicerate phylogeny. | Zenodo [`10.5281/zenodo.25672403`](https://doi.org/10.5281/zenodo.25672403) |
