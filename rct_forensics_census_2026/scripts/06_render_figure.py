@@ -77,7 +77,7 @@ def main():
     ax_a.set_yticklabels([r[0] for r in check_rows], fontsize=8.8, color="#1E293B")
     ax_a.set_xlim(0, 2.75)
     ax_a.set_xlabel("Unanimous 2/2 Verified Prevalence (%, 10,000-Resample Bootstrap 95% CI)", fontsize=8.8, color="#334155")
-    ax_a.set_title("A. Unanimous Bulletproof Prevalence Across All 4 Forensic Checks", fontsize=11.0, fontweight="bold", color="#0F172A", loc="left", pad=10)
+    ax_a.set_title("A. Prevalence of Exact-Cell Unanimous Findings", fontsize=11.0, fontweight="bold", color="#0F172A", loc="left", pad=10)
     ax_a.spines["top"].set_visible(False)
     ax_a.spines["right"].set_visible(False)
     ax_a.grid(axis="x", linestyle="--", alpha=0.35, color="#94A3B8")
@@ -94,9 +94,9 @@ def main():
     # Cross-Lab IRR Callout inside Panel A bottom-right
     ov = irr["overall_all_4_checks"]
     irr_txt = (
-        f"Cross-Lab Blue/Red Court (277 flags)\n"
+        f"Cross-lab review ({ov['n_candidates']} flags)\n"
         f"Exact agree: {ov['exact_agreement_pct']:.1f}% | κ = {ov['cohens_kappa']:.3f}\n"
-        f"Rejected as benign/nuance: {ov['unanimous_reject']}/277 (66.4%)\n"
+        f"Rejected as benign/nuance: {ov['unanimous_reject']}/{ov['n_candidates']}\n"
         f"Excluded 1/2 splits: {ov['opus_only'] + ov['gpt_only']} | Unanimous: {ov['unanimous_confirm']}"
     )
     ax_a.text(
@@ -198,7 +198,7 @@ def main():
             va="center", ha="left", fontsize=8.0, fontweight="bold", color="#0F172A",
         )
 
-    # Footer & Subtle @rpinho_sci Watermark (bottom-right)
+    # Footer
     fig.text(
         0.025, 0.022,
         "Sources: Europe PMC OA JATS XML + ClinicalTrials.gov v2 (2022-2026; fixed-seed N = 4,612 strictly new RCTs, 0 overlap with prior N = 293 pilot). Objective discrepancies only; no allegation of misconduct.",
@@ -206,12 +206,12 @@ def main():
     )
     fig.text(
         0.975, 0.022,
-        "@rpinho_sci",
+        "Corrected 2027-01-01",
         fontsize=9.5, fontweight="bold", color="#64748B", alpha=0.75, ha="right",
     )
 
     raw_png = FIG_DIR / "rct_forensics_census_summary_raw.png"
-    final_png = FIG_DIR / "rct_forensics_census_summary_v1.png"
+    final_png = FIG_DIR / "rct_forensics_census_summary_v2.png"
     pal_png = FIG_DIR / "_palette.png"
     jpg_cmp = FIG_DIR / "_cmp_q85.jpg"
 

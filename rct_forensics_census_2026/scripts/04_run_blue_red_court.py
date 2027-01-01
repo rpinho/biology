@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """
-Step 4: Independent, blind Cross-Lab Blue/Red Adversarial Court across all 277
-deterministic trial-check candidates (266 unique trials from N = 4,612 OA RCTs).
+Step 4: Independent, blind Cross-Lab Blue/Red Adversarial Court across frozen cell-level claims.
 
 Referees ($0.00 OpenRouter, native CLIs):
   - Lab A: Claude Opus 5.6 (`claude -p --model claude-opus-5-6`)
@@ -13,13 +12,13 @@ verify any borderline table footnote or methods sentence directly from primary s
 """
 
 import json
-import os
 import re
 import subprocess
-import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
+
+from court_claims import validate_batch
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
@@ -70,12 +69,12 @@ def build_prompt(brief_text, check_code, chunk_items):
     # Trim bulky paths/fields only slightly while keeping full verbatim context + paths
     return (
         f"{brief_text}\n\n"
-        f"## Assigned Dossier ({check_code}, N = {len(chunk_items)} candidate trials)\n"
-        f"You MUST adjudicate ALL {len(chunk_items)} candidate trials below. "
-        f"Return ONLY a valid JSON array of exactly {len(chunk_items)} objects, one per trial, "
-        f"with keys: `pmcid`, `nct_id`, `check` (\"{check_code}\"), `verdict` "
+        f"## Assigned Dossier ({check_code}, N = {len(chunk_items)} candidate claims)\n"
+        f"You MUST adjudicate ALL {len(chunk_items)} candidate claims below. "
+        f"Return ONLY a valid JSON array of exactly {len(chunk_items)} objects, one per claim, "
+        f"with keys: `claim_id`, `cell_anchor`, `incidental_findings`, `pmcid`, `nct_id`, `check` (\"{check_code}\"), `verdict` "
         f"(\"CONFIRMED_DISCREPANCY\" or \"REJECTED_BENIGN_OR_NUANCE\"), `category`, "
-        f"`verbatim_proof`, `rationale`. Do NOT omit any trial. Do NOT wrap in prose.\n\n"
+        f"`verbatim_proof`, `rationale`. Do NOT omit any claim. Do NOT wrap in prose.\n\n"
         f"If you need to inspect a table footnote or Methods section to decide a borderline "
         f"candidate, you may read the `xml_path` or `ctgov_path` directly.\n\n"
         f"```json\n{json.dumps(chunk_items, indent=2)}\n```\n"
@@ -153,12 +152,11 @@ def run_one_job(job):
     out_path = lab_dir / f"{check_key}_chunk_{chunk_idx:02d}.json"
     raw_log_path = lab_dir / f"{check_key}_chunk_{chunk_idx:02d}.log"
 
-    expected_pmcids = {x["pmcid"] for x in chunk_items}
     if out_path.exists():
         try:
             existing = json.loads(out_path.read_text(encoding="utf-8"))
-            if isinstance(existing, list) and {x.get("pmcid") for x in existing} >= expected_pmcids:
-                return lab, check_key, chunk_idx, "cached", len(existing)
+            validate_batch(check_code, chunk_items, existing)
+            return lab, check_key, chunk_idx, "cached", len(existing)
         except Exception:
             pass
 
@@ -171,13 +169,9 @@ def run_one_job(job):
             else:
                 arr, status = run_gpt63astra(prompt, out_path, raw_log_path)
             if arr is not None:
-                # Normalize check code and verify coverage
-                got_pmcids = {x.get("pmcid") for x in arr if isinstance(x, dict)}
-                if len(got_pmcids & expected_pmcids) >= len(expected_pmcids):
-                    out_path.write_text(json.dumps(arr, indent=2), encoding="utf-8")
-                    return lab, check_key, chunk_idx, f"ok({time.time()-t0:.1f}s)", len(arr)
-                else:
-                    status = f"incomplete({len(got_pmcids & expected_pmcids)}/{len(expected_pmcids)})"
+                validate_batch(check_code, chunk_items, arr)
+                out_path.write_text(json.dumps(arr, indent=2), encoding="utf-8")
+                return lab, check_key, chunk_idx, f"ok({time.time()-t0:.1f}s)", len(arr)
         except subprocess.TimeoutExpired:
             status = "timeout"
         except Exception as e:
@@ -194,6 +188,8 @@ def main():
 
     for check_key, check_code, chunk_size in CHECKS:
         dossier = json.loads((DATA_DIR / f"court_dossier_{check_key}.json").read_text(encoding="utf-8"))
+        if not all(item.get("claim_id") and item.get("cell_anchor") for item in dossier):
+            raise ValueError("Rebuild cell-level dossiers with step 3 before running referees")
         for ci in range(0, len(dossier), chunk_size):
             chunk = dossier[ci : ci + chunk_size]
             idx = ci // chunk_size
@@ -215,15 +211,18 @@ def main():
 
     print(f"\nAll court jobs finished in {time.time()-t0:.1f}s. Failures: {len(failures)}")
     if failures:
-        print("FAILURES:", failures)
+        raise SystemExit(f"Incomplete court, refusing to merge {failures}")
 
     # Merge per lab
     for lab in ("opus56", "gpt63astra"):
         merged = {"check_1": [], "check_2": [], "check_3": [], "check_4": []}
         lab_dir = CHUNKS_DIR / lab
-        for check_key, _, _ in CHECKS:
-            for p in sorted(lab_dir.glob(f"{check_key}_chunk_*.json")):
-                merged[check_key].extend(json.loads(p.read_text(encoding="utf-8")))
+        for job_lab, check_key, code, idx, items, _ in jobs:
+            if job_lab == lab:
+                chunk = lab_dir / f"{check_key}_chunk_{idx:02d}.json"
+                rows = json.loads(chunk.read_text(encoding="utf-8"))
+                validate_batch(code, items, rows)
+                merged[check_key].extend(rows)
         out_file = REF_DIR / f"referee_{lab}_adjudication.json"
         out_file.write_text(json.dumps(merged, indent=2), encoding="utf-8")
         counts = {

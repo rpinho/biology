@@ -16,6 +16,8 @@ import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+from court_claims import freeze_claims
+
 BASE_DIR = Path(__file__).resolve().parent.parent
 RAW_DIR = BASE_DIR / "raw_sources"
 XML_DIR = RAW_DIR / "pmc_xml"
@@ -121,74 +123,10 @@ def main():
             })
 
     for key, items in dossiers.items():
+        items = freeze_claims(items)
         out_path = DATA_DIR / f"court_dossier_{key}.json"
         out_path.write_text(json.dumps(items, indent=2), encoding="utf-8")
-        print(f"Wrote {out_path.name}: {len(items)} candidate trials")
-
-    # Write blind COURT_BRIEF.md
-    brief = """# Blind Cross-Lab Blue/Red Adversarial Court Brief
-
-You are serving as an independent forensic referee in a cross-lab Blue/Red Court
-for the 2022-2026 Large-Scale Open-Access Biomedical RCT Statistical Forensics Census.
-
-Your job is to adjudicate EVERY candidate trial in the assigned dossier with
-EXTREME conservatism and zero false positives.
-
-## Blue/Red Protocol (Apply to Every Candidate)
-1. **Blue Defense (Steelman):** Actively search for ANY benign explanation:
-   - **Check 1 (Estimate Outside 95% CI / Inverted CI):** Could the parentheses contain
-     a range, IQR, SD, or two separate estimates rather than a 95% CI? Could a minus
-     sign be a range hyphen? Could it be a 0.01 rounding boundary? If YES -> REJECT.
-     Confirm ONLY if a clearly labeled point estimate (HR/OR/RR/MD/RD) lies strictly
-     outside its own clearly labeled 95% CI, OR the 95% CI bounds are strictly inverted (lo > hi).
-   - **Check 2 (Fraction-Percentage / Table-Sum Impossibility):** Could the percentage
-     use a different denominator (e.g., total N, non-missing subset m < N, row percentage,
-     number of events vs patients, or weighted/imputed percentage)? Remember: missing data
-     can explain pct > 100*k/N, NOT pct < 100*k/N unless denominator > N (like total N or
-     events). Could the XML parser have misread a column header? If ANY plausible benign
-     denominator explains it -> REJECT. Confirm ONLY if `k/N (pct%)` or a table cell is
-     mathematically impossible under the explicitly stated denominator.
-   - **Check 3 (Recalculated Two-Sample p-Value Significance Flip):** Could the reported
-     p-value come from an adjusted model (ANCOVA, mixed model, logistic/Cox regression,
-     stratified Mantel-Haenszel, GEE), a longitudinal repeated-measures test, a non-parametric
-     test (Mann-Whitney/Wilcoxon on skewed data), a paired/within-group test, a multi-arm
-     omnibus test (ANOVA/Kruskal-Wallis across >2 groups), or SE instead of SD? Check the
-     table caption, footnote, and raw XML Methods if needed! If ANY plausible alternative
-     statistical test explains the reported p-value -> REJECT. Confirm ONLY when the table
-     explicitly reports an unadjusted 2-arm comparison (e.g., Fisher/chi-square or unadjusted
-     t-test on the exact displayed 2x2 counts or Mean +/- SD) AND the recalculated p-value
-     dramatically flips statistical significance (reported p < 0.05 vs recalculated p > 0.15,
-     or reported p > 0.20 vs recalculated p < 0.005).
-   - **Check 4 (Primary-Outcome Switching):** Could the published primary outcome simply be
-     a synonym, abbreviation, subscale, component, or clinical restatement of the registered
-     ClinicalTrials.gov primary outcome? Could it be a multi-regional regulatory endpoint or
-     a clearly labeled secondary/exploratory paper? If YES -> REJECT. Confirm ONLY when the
-     article explicitly declares a substantively DIFFERENT clinical endpoint as its primary
-     outcome than what is registered under ClinicalTrials.gov `primaryOutcomes` (especially
-     when a registered secondary outcome is upgraded to primary or the registered primary
-     outcome is replaced/demoted).
-
-2. **Strict Neutrality:** Never allege fraud, fabrication, or misconduct. Describe only
-   objective mathematical or registry-vs-publication discrepancies.
-
-## Output Format
-Return ONLY valid JSON: a list of objects, one per candidate in the input dossier, with:
-```json
-[
-  {
-    "pmcid": "PMC...",
-    "nct_id": "NCT...",
-    "check": "CHECK_1",
-    "verdict": "CONFIRMED_DISCREPANCY" | "REJECTED_BENIGN_OR_NUANCE",
-    "category": "short_code",
-    "verbatim_proof": "exact quote from XML/CT.gov if confirmed, else empty string",
-    "rationale": "concise 1-2 sentence Blue/Red justification"
-  }
-]
-```
-"""
-    (REF_DIR / "COURT_BRIEF.md").write_text(brief, encoding="utf-8")
-    print(f"Wrote {REF_DIR / 'COURT_BRIEF.md'}")
+        print(f"Wrote {out_path.name}: {len(items)} candidate claims")
 
 
 if __name__ == "__main__":

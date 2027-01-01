@@ -10,12 +10,16 @@ Journal Tier, Specialty, Phase, and Year.
 import csv
 import json
 import math
+import re
 import shutil
-from collections import Counter, defaultdict
+from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
 from scipy import stats
+
+from consensus_cell_gate import CONFIRM, MISMATCH, adjudicate, clean
+from court_claims import validate_batch
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
@@ -82,33 +86,57 @@ def main():
 
     for check_key in ("check_1", "check_2", "check_3", "check_4"):
         dossier = json.loads((DATA_DIR / f"court_dossier_{check_key}.json").read_text(encoding="utf-8"))
-        opus_map = {x["pmcid"]: x for x in opus_raw.get(check_key, []) if isinstance(x, dict) and x.get("pmcid")}
-        gpt_map = {x["pmcid"]: x for x in gpt_raw.get(check_key, []) if isinstance(x, dict) and x.get("pmcid")}
+        code = check_key.upper()
+        ballots = [lab[check_key] for lab in (opus_raw, gpt_raw)]
+        frozen = any("claim_id" in x for x in dossier)
+        if frozen:
+            for votes in ballots:
+                validate_batch(code, dossier, votes)
+        elif any("claim_id" in x or "cell_anchor" in x for votes in ballots for x in votes):
+            raise ValueError("Need the original frozen dossiers for cell-level adjudications")
+
+        # Legacy dossiers supply metadata only. The gate must identify the
+        # common cell from both proofs before a pair can enter unanimous.
+        metadata = {(x["pmcid"], x.get("claim_id")): x for x in dossier}
+        decisions = list(adjudicate(*({code: votes} for votes in ballots)))
+        if len(decisions) != len(dossier) or len(metadata) != len(dossier):
+            raise ValueError("Referee coverage differs from dossier")
 
         tp = fp = fn = tn = 0
         unanimous[check_key] = []
         splits[check_key] = []
-        missing_opus = []
-        missing_gpt = []
+        for decision in decisions:
+            pmcid = decision["doc_id"]
+            claim_id = decision["claim_id"]
+            item = metadata[pmcid, claim_id if frozen else None]
+            reasons = decision["reasons"]
+            pivots = decision["pivots"]
+            if reasons and (frozen or len(pivots) != 1 or not decision["raw_unanimous"]
+                            or set(reasons) - {"rationale_pivot", "proof_anchor_disagreement"}):
+                raise ValueError(f"{MISMATCH} {pmcid} {code} {reasons}")
+            o, g = decision["rows"]
+            if any(row["nct_id"] != item["nct_id"] for row in (o, g)):
+                raise ValueError(f"Conflicting registration for {pmcid}")
+            # A legacy pivot is a split only when the pivoting referee
+            # explicitly rejects a dossier cell quoted by the other referee.
+            if pivots:
+                rationale = clean(decision["rows"][pivots[0]]["rationale"])
+                proof = clean(decision["rows"][1 - pivots[0]]["verbatim_proof"])
+                targets = [clean(f["match"]) for f in item.get("flags", []) if f.get("match")]
+                matched = [t for t in targets if t in proof and t in rationale]
+                if len(matched) != 1 or not re.search(r"\breject(?:ed)?\b", rationale):
+                    raise ValueError(f"Unresolved {MISMATCH} {pmcid} {code}")
+            o_conf = o["verdict"] in CONFIRM and 0 not in pivots
+            g_conf = g["verdict"] in CONFIRM and 1 not in pivots
 
-        for item in dossier:
-            pmcid = item["pmcid"]
-            o = opus_map.get(pmcid)
-            g = gpt_map.get(pmcid)
-            if o is None:
-                missing_opus.append(pmcid)
-            if g is None:
-                missing_gpt.append(pmcid)
-            o_conf = bool(o and o.get("verdict") == "CONFIRMED_DISCREPANCY")
-            g_conf = bool(g and g.get("verdict") == "CONFIRMED_DISCREPANCY")
-
-            if o_conf and g_conf:
+            if decision["unanimous"]:
                 tp += 1
-                meta = cohort_by_pmc.get(pmcid, {})
+                meta = cohort_by_pmc[pmcid]
                 unanimous[check_key].append({
                     "pmcid": pmcid,
                     "nct_id": item["nct_id"],
-                    "check": check_key.upper(),
+                    "check": code,
+                    "claim_id": claim_id,
                     "pub_year": meta.get("pub_year", item.get("pub_year", "")),
                     "journal": meta.get("journal", item.get("journal", "")),
                     "journal_tier": meta.get("journal_tier", item.get("journal_tier", "")),
@@ -122,18 +150,28 @@ def main():
                     "opus_rationale": o.get("rationale", ""),
                     "gpt_rationale": g.get("rationale", ""),
                 })
-            elif o_conf and not g_conf:
-                fp += 1
-                splits[check_key].append({
-                    "pmcid": pmcid, "nct_id": item["nct_id"], "confirmed_by": "opus56",
-                    "opus_rationale": o.get("rationale", ""), "gpt_rationale": (g or {}).get("rationale", ""),
-                })
-            elif not o_conf and g_conf:
-                fn += 1
-                splits[check_key].append({
-                    "pmcid": pmcid, "nct_id": item["nct_id"], "confirmed_by": "gpt63astra",
-                    "opus_rationale": (o or {}).get("rationale", ""), "gpt_rationale": g.get("rationale", ""),
-                })
+            elif o_conf != g_conf:
+                fp += int(o_conf)
+                fn += int(g_conf)
+                split = {
+                    "pmcid": pmcid, "nct_id": item["nct_id"],
+                    "confirmed_by": "opus56" if o_conf else "gpt63astra",
+                    "opus_rationale": o.get("rationale", ""), "gpt_rationale": g.get("rationale", ""),
+                }
+                if frozen:
+                    split["claim_id"] = claim_id
+                if pivots:
+                    other = decision["rows"][pivots[0]]
+                    split.update({
+                        "reason": MISMATCH,
+                        "cell_anchor": matched[0],
+                        "flagged_proof": (o if o_conf else g)["verbatim_proof"],
+                        "incidental_findings": [{
+                            "referee": "opus56" if pivots == [0] else "gpt63astra",
+                            "verbatim_proof": other["verbatim_proof"],
+                        }],
+                    })
+                splits[check_key].append(split)
             else:
                 tn += 1
 
@@ -145,8 +183,8 @@ def main():
         kap, p_o = cohens_kappa(tp, fp, fn, tn)
         irr[check_key] = {
             "n_candidates": len(dossier),
-            "missing_opus": len(missing_opus),
-            "missing_gpt": len(missing_gpt),
+            "missing_opus": 0,
+            "missing_gpt": 0,
             "unanimous_confirm": tp,
             "opus_only": fp,
             "gpt_only": fn,
@@ -238,17 +276,18 @@ def main():
     all_rows = []
     for ck in ("check_1", "check_2", "check_3", "check_4"):
         all_rows.extend(unanimous[ck])
-    if all_rows:
-        with open(csv_path, "w", newline="", encoding="utf-8") as f:
-            w = csv.DictWriter(f, fieldnames=list(all_rows[0].keys()))
-            w.writeheader()
-            w.writerows(all_rows)
+    with open(csv_path, "w", newline="", encoding="utf-8") as f:
+        columns = list(all_rows[0]) if all_rows else ["pmcid", "nct_id", "check", "claim_id"]
+        w = csv.DictWriter(f, fieldnames=columns, lineterminator="\n")
+        w.writeheader()
+        w.writerows(all_rows)
 
     result = {
         "cohort_n": n_total,
         "check_4_evaluable_n": n_c4_eval,
         "unique_unanimous_trials": len(all_unanimous_pmcids),
-        "total_unanimous_trial_check_findings": len(all_rows),
+        "total_unanimous_trial_check_findings": sum(map(len, unanimous_pmcids_by_check.values())),
+        "total_unanimous_claims": len(all_rows),
         "archived_primary_xmls": archived_xml,
         "archived_primary_ctgovs": archived_ct,
         "inter_rater_reliability": irr,
@@ -274,7 +313,8 @@ def main():
         "cohort_n": n_total,
         "check_4_evaluable_n": n_c4_eval,
         "unique_unanimous_trials": len(all_unanimous_pmcids),
-        "total_unanimous_trial_check_findings": len(all_rows),
+        "total_unanimous_trial_check_findings": sum(map(len, unanimous_pmcids_by_check.values())),
+        "total_unanimous_claims": len(all_rows),
         "inter_rater_reliability": irr,
         "prevalence": prevalence,
         "homogeneity_tests": result["homogeneity_tests"],

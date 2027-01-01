@@ -164,7 +164,7 @@ def parse_pmc_xml(pmcid):
 
 
 def norm_num(s):
-    return float(s.replace("−", "-").replace("–", "-").replace("—", "-").replace(",", "").strip())
+    return float(s.replace("−", "-").replace("–", "-").replace("\u2014", "-").replace(",", "").strip())
 
 
 # ==============================================================================
@@ -174,7 +174,7 @@ RATIO_PROSE_RE = re.compile(
     r"\b(a?HR|a?OR|a?RR|IRR|PR|hazard ratio|odds ratio|risk ratio|relative risk|rate ratio)"
     r"\s*(?:[=:,]|of|was)?\s*(\d+\.\d{1,3})\s*"
     r"(?:\(|\[|,)?\s*(?:95%\s*(?:CI|confidence interval)\s*[:=,]?\s*)"
-    r"(\d+\.\d{1,3})\s*(?:–|—|-|to|,)\s*(\d+\.\d{1,3})\s*(?:\)|\])?",
+    r"(\d+\.\d{1,3})\s*(?:–|\u2014|-|to|,)\s*(\d+\.\d{1,3})\s*(?:\)|\])?",
     re.IGNORECASE,
 )
 
@@ -217,6 +217,7 @@ def run_check_1(parsed):
             "location": "prose_ratio",
             "metric": m.group(1),
             "est": est, "lo": lo, "hi": hi,
+            "source_offset": m.start(),
             "match": m.group(0),
             "context": full_text[s0:s1],
         })
@@ -243,12 +244,13 @@ def run_check_1(parsed):
             "location": "prose_diff",
             "metric": m.group(1),
             "est": est, "lo": lo, "hi": hi,
+            "source_offset": m.start(),
             "match": m.group(0),
             "context": full_text[s0:s1],
         })
 
     # 1C: Table cells with explicit HR/OR/RR + 95% CI column
-    for tbl in parsed["tables"]:
+    for table_no, tbl in enumerate(parsed["tables"], 1):
         rows = tbl["rows"]
         if len(rows) < 2:
             continue
@@ -266,7 +268,7 @@ def run_check_1(parsed):
         if not ci_cols:
             continue
 
-        for r in rows[1:]:
+        for row_no, r in enumerate(rows[1:], 2):
             row_label = r[0].lower() if r else ""
             if re.search(r"\b(median|iqr|range|min|max|age|mean|sd|n\s*\(%)\b", row_label):
                 continue
@@ -293,6 +295,7 @@ def run_check_1(parsed):
                     "location": f"table:{tbl['label']}",
                     "metric": col_headers[ci],
                     "est": est, "lo": lo, "hi": hi,
+                    "coordinates": [table_no, row_no, ci + 1],
                     "match": cell,
                     "context": f"{tbl['label']}: {tbl['caption'][:180]} | Row: {' | '.join(r[:6])}",
                 })
@@ -341,12 +344,13 @@ def run_check_2(parsed):
                 "subtype": "INLINE_FRACTION_PCT",
                 "k": k, "n": n, "reported_pct": pct, "calc_pct": round(calc, 2),
                 "abs_diff_pp": round(diff, 2),
+                "source_offset": m.start(),
                 "match": m.group(0),
                 "context": ctx,
             })
 
     # 2B: Table n (%) impossible even allowing missing-data denominator (pct strictly LOWER than 100*k/N_col, OR k > N_col)
-    for tbl in parsed["tables"]:
+    for table_no, tbl in enumerate(parsed["tables"], 1):
         rows = tbl["rows"]
         if len(rows) < 3:
             continue
@@ -370,7 +374,7 @@ def run_check_2(parsed):
         cap_low = (tbl["caption"] + " " + tbl["foot"]).lower()
         table_mixed_continuous = bool(re.search(r"\b(mean|sd|median|iqr|interquartile|standard deviation)\b", cap_low))
 
-        for r in rows[1:]:
+        for row_no, r in enumerate(rows[1:], 2):
             if not r or len(r) != expected_cols:
                 continue
             row_label = r[0].lower()
@@ -402,6 +406,7 @@ def run_check_2(parsed):
                         "location": f"table:{tbl['label']}",
                         "k": k, "n": n_col, "reported_pct": pct, "calc_pct": round(100.0 * k / n_col, 2),
                         "abs_diff_pp": round(abs(pct - 100.0 * k / n_col), 2),
+                        "coordinates": [table_no, row_no, ci + 1],
                         "match": cell,
                         "context": f"{tbl['label']}: {tbl['caption'][:160]} | Header: {rows[0][:6]} | Row: {r[:6]}",
                     })
@@ -428,6 +433,7 @@ def run_check_2(parsed):
                         "location": f"table:{tbl['label']}",
                         "k": k, "n": n_col, "reported_pct": pct, "calc_pct": round(calc_col, 2),
                         "abs_diff_pp": round(abs(pct - calc_col), 2),
+                        "coordinates": [table_no, row_no, ci + 1],
                         "match": cell,
                         "context": f"{tbl['label']}: {tbl['caption'][:160]} | Header: {rows[0][:6]} | Row: {r[:6]}",
                     })
@@ -462,7 +468,7 @@ def parse_pval(cell):
 
 def run_check_3(parsed):
     flags = []
-    for tbl in parsed["tables"]:
+    for table_no, tbl in enumerate(parsed["tables"], 1):
         rows = tbl["rows"]
         if len(rows) < 3:
             continue
@@ -490,7 +496,7 @@ def run_check_3(parsed):
         if re.search(r"\b(adjusted|ancova|mixed model|linear mixed|logistic regression|cox|multivariable|multivariate|gee|generalized estimating|stratified|mantel-haenszel|log-rank|wilcoxon|mann-whitney|kruskal)\b", cap_foot_low):
             continue
 
-        for r in rows[1:]:
+        for row_no, r in enumerate(rows[1:], 2):
             if len(r) <= max(c1, c2, p_col):
                 continue
             op, p_rep = parse_pval(r[p_col])
@@ -534,6 +540,8 @@ def run_check_3(parsed):
                             "subtype": flip,
                             "location": f"table:{tbl['label']}",
                             "k1": k1, "n1": n1, "k2": k2, "n2": n2,
+                            "coordinates": [table_no, row_no, p_col + 1],
+                            "match": r[p_col].strip(),
                             "reported_p": f"{op}{p_rep}",
                             "p_fisher": round(float(p_fisher), 5),
                             "p_chi2": round(float(p_chi2), 5),
@@ -575,6 +583,8 @@ def run_check_3(parsed):
                             "location": f"table:{tbl['label']}",
                             "mean1": mean1, "sd1": sd1, "n1": n1,
                             "mean2": mean2, "sd2": sd2, "n2": n2,
+                            "coordinates": [table_no, row_no, p_col + 1],
+                            "match": r[p_col].strip(),
                             "reported_p": f"{op}{p_rep}",
                             "p_welch": round(float(p_welch), 5),
                             "p_student": round(float(p_stud), 5),
