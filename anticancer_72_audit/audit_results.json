@@ -1,0 +1,234 @@
+{
+  "chem": {
+    "n_primary_sdfs": 72,
+    "sanitize_ok": 72,
+    "sanitize_fail": [],
+    "pains_count": 0,
+    "pains_hits": [],
+    "brenk_count": 0,
+    "brenk_hits": [],
+    "nih_count": 0,
+    "nih_hits": [],
+    "ro5_violations_count": 2,
+    "ro5_violations": [
+      [
+        "P02_06",
+        1,
+        408.5,
+        5.23,
+        0,
+        3
+      ],
+      [
+        "P03_05",
+        1,
+        504.5,
+        1.81,
+        3,
+        7
+      ]
+    ],
+    "undef_stereo_count": 0,
+    "undef_stereo_sample": [],
+    "weird_bond_lengths_count": 0,
+    "weird_bond_lengths_sample": [],
+    "qed_min_med_max": [
+      0.357,
+      0.713,
+      0.921
+    ],
+    "mw_min_med_max": [
+      343.4,
+      390.0,
+      504.5
+    ],
+    "logp_min_med_max": [
+      0.96,
+      2.79,
+      5.23
+    ],
+    "tpsa_min_med_max": [
+      22.3,
+      58.0,
+      131.2
+    ],
+    "fsp3_min_med_max": [
+      0.143,
+      0.333,
+      0.545
+    ],
+    "formal_charges": {
+      "N+1": 47
+    },
+    "elements": {
+      "N": 261,
+      "C": 1579,
+      "O": 129,
+      "F": 106,
+      "H": 1668,
+      "S": 2
+    },
+    "ring_sizes": {
+      "4": 13,
+      "6": 255,
+      "5": 45,
+      "3": 8
+    }
+  },
+  "clashes": {
+    "n_pdbs": 372,
+    "prot_lig_heavy_lt_1_5_count": 0,
+    "prot_lig_heavy_lt_2_0_count": 0,
+    "prot_lig_heavy_lt_2_5_count": 0,
+    "min_prot_lig_heavy_dist_overall": 2.5253,
+    "min_prot_lig_heavy_pair": [
+      "P03_06_7CN1.pdb",
+      "L:C061:F11(F)",
+      "C:K1101:K(K)"
+    ],
+    "prot_lig_heavy_lt_2_5_sample": [],
+    "coord_decimals": {
+      "3": 4296756
+    }
+  },
+  "md": {
+    "solvent_csv_rows": 444,
+    "traj_json_count": 444,
+    "dt_fs_sample": {
+      "0.5": 30
+    },
+    "nframes_sample": {
+      "33": 30
+    },
+    "nsamples_sample": {
+      "64": 30
+    },
+    "sample_trajs": [
+      [
+        "physical/trajectories/comparisons/P01_04_R68S.json",
+        {
+          "OH_k": 900.0,
+          "angle_k": 110.0,
+          "buffer_consumed": 7.2109840201150455,
+          "cut": 16.0,
+          "direct_pct": {
+            "A.ASP69": 100.0,
+            "A.GLU62": 100.0,
+            "A.HIS95": 100.0,
+            "A.TYR64": 100.0,
+            "HB.12": 0.0
+          },
+          "distinct_bridge_retention_pct": 60.9375,
+          "dof": 2571,
+          "dt_fs": 0.5,
+          "energy_change": 0.5882847566035707,
+          "energy_span": 1.3467416627228204,
+          "initial": "4a.11.57.dd.ab.28.e2.e4.59.ee.9d.b5.71.ba.47.5f.4d.91.2f.c3.30.84.5d.79.77.04.10.2b.0f.8e.ed.c1",
+          "max_HOH_error_deg": 22.843767561709313,
+          "max_OH_error_A": 0.12527359694544504,
+          "moving": 858,
+          "outer": 208,
+          "pairs": 607678,
+          "rmsd_final": 0.5275750392111171,
+          "rmsd_mean": 0.3937856496036098,
+          "salt_bridge_pct": 0.0,
+          "samples": 64,
+          "steps": 256,
+          "stride": 4,
+          "temperature_K": [
+            309.99999989915756,
+            318.5642410838993,
+            318.4632763144127
+          ],
+          "warmup_steps": 128,
+          "water_bridge_retention_pct": 60.9375,
+          "water_model": "flexible TIP3P variant",
+          "waters": 48
+        }
+      ],
+      [
+        "physical/trajectories/comparisons/P09_02_5VCC.json",
+        {
+          "OH_k": 900.0,
+          "angle_k": 110.0,
+          "buffer_consumed": 8.45755794044919,
+          "cut": 16.0,
+          "direct_pct": {
+            "A.ARG106": 100.0,
+            "A.ARG212": 100.0,
+            "A.LEU482": 100.0,
+            "A.SER119": 100.0
+          },
+          "distinct_bridge_retention_pct": 14.0625,
+          "dof": 3060,
+          "dt_fs": 0.5,
+          "energy_change": 0.12238168539374783,
+          "energy_span": 1.5359125236444697,
+          "initial": "3d.80.b6.ac.93.33.4d.f4.42.3b.64.61.06.df.4e.fc.64.c1.ae.44.7a.73.b4.02.8a.ec.8c.6d.7c.92.0a.f5",
+          "max_HOH_error_deg": 29.885764496987562,
+          "max_OH_error_A": 0.09838792958981957,
+          "moving": 1021,
+          "outer": 268,
+          "pairs": 1167366,
+          "rmsd_final": 0.871313027328967,
+          "rmsd_mean": 0.5983036257702086,
+          "salt_bridge_pct": 0.0,
+          "samples": 64,
+          "steps": 256,
+          "stride": 4,
+          "temperature_K": [
+            310.0000005639564,
+            311.0796618245857,
+            314.62476109814133
+          ],
+          "warmup_steps": 128,
+          "water_bridge_retention_pct": 14.0625,
+          "water_model": "flexible TIP3P variant",
+          "waters": 48
+        }
+      ],
+      [
+        "physical/trajectories/comparisons/P02_04_1UOL.json",
+        {
+          "OH_k": 900.0,
+          "angle_k": 110.0,
+          "buffer_consumed": 6.661091463353612,
+          "cut": 16.0,
+          "direct_pct": {
+            "A.ASP228": 100.0,
+            "A.LEU145": 100.0,
+            "A.THR150": 100.0,
+            "A.VAL147": 100.0,
+            "OH.220": 100.0
+          },
+          "distinct_bridge_retention_pct": 39.0625,
+          "dof": 1788,
+          "dt_fs": 0.5,
+          "energy_change": 0.16601255302765594,
+          "energy_span": 0.9540621886729923,
+          "initial": "46.7f.d4.f4.1b.42.be.87.d0.41.c7.61.4e.ed.71.46.be.67.3d.7a.18.f8.f0.fb.53.f1.89.da.ff.cf.ac.fc",
+          "max_HOH_error_deg": 27.4735259375161,
+          "max_OH_error_A": 0.10471358763895999,
+          "moving": 597,
+          "outer": 85,
+          "pairs": 338941,
+          "rmsd_final": 0.3217811254283281,
+          "rmsd_mean": 0.25372657555580214,
+          "salt_bridge_pct": 0.0,
+          "samples": 64,
+          "steps": 256,
+          "stride": 4,
+          "temperature_K": [
+            309.9999985149146,
+            300.45529445999637,
+            301.1956607341176
+          ],
+          "warmup_steps": 128,
+          "water_bridge_retention_pct": 39.0625,
+          "water_model": "flexible TIP3P variant",
+          "waters": 48
+        }
+      ]
+    ]
+  }
+}
