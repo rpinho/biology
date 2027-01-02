@@ -1,0 +1,957 @@
+{
+  "arithmetic": {
+    "alternatives": {
+      "drop_triplet": 0,
+      "et_as_baseline": 0,
+      "et_as_followup": 0,
+      "median": 0,
+      "paired": 0,
+      "unpaired": 0,
+      "zero_change_for_missing_post": 0,
+      "zero_change_for_triplet": 0
+    },
+    "arrays": 172,
+    "dfc": {
+      "matches": 187,
+      "max_abs": 0.004933273248599712
+    },
+    "different_from_rounded": 47,
+    "drug": {
+      "matches": 197,
+      "max_abs": 0.004984476999999932
+    },
+    "et": {
+      "matches": 187,
+      "max_abs": 0.004975608710525936
+    },
+    "et_scan_order": [
+      0,
+      1,
+      2
+    ],
+    "fe_max_error": 1.865174681370263e-14,
+    "paired": {
+      "matches": 0,
+      "max_abs": 7.29887740368421
+    },
+    "paired_dfc": {
+      "matches": 0,
+      "max_abs": 7.301887086726764
+    },
+    "pairs": [
+      47,
+      19
+    ],
+    "post_only": 15,
+    "reassignments": [
+      1,
+      187,
+      0,
+      4,
+      1,
+      2,
+      0,
+      3,
+      2,
+      1,
+      0,
+      3,
+      1,
+      2,
+      0,
+      1,
+      0,
+      5,
+      2
+    ],
+    "subjects": 104
+  },
+  "contrast": {
+    "dfc": {
+      "W": 114.0,
+      "absolute_after": {
+        "median": 0.6347448675251959,
+        "q1": 0.27728634070212776,
+        "q3": 1.1577926332469206
+      },
+      "absolute_before": {
+        "median": 2.53,
+        "q1": 1.475,
+        "q3": 3.875
+      },
+      "absolute_shift": {
+        "median": -1.765255132474804,
+        "q1": -3.0722319044720043,
+        "q3": -1.0675141814036953
+      },
+      "p": 1.206058168892868e-31,
+      "paired": {
+        "median": -0.041389065796192614,
+        "q1": -0.8380299450963047,
+        "q3": 0.5484890645727882
+      },
+      "published": {
+        "median": -0.57,
+        "q1": -3.215,
+        "q3": 2.09
+      },
+      "shift": {
+        "median": 0.2452170270011198,
+        "q1": -1.4722717515397536,
+        "q3": 2.23124879924804
+      },
+      "sign_changes": 26,
+      "smaller": 177
+    },
+    "fixed_print_shift_ci": [
+      -2.00901864538911,
+      -1.491891402333595
+    ],
+    "median_abs_ci": [
+      0.4515656736937293,
+      1.0186238579782751
+    ],
+    "rounded_arms": {
+      "W": 114.0,
+      "absolute_after": {
+        "median": 0.6347448675251959,
+        "q1": 0.27728634070212776,
+        "q3": 1.1577926332469206
+      },
+      "absolute_before": {
+        "median": 2.5300000000000002,
+        "q1": 1.475,
+        "q3": 3.875
+      },
+      "absolute_shift": {
+        "median": -1.765255132474804,
+        "q1": -3.0672319044720044,
+        "q3": -1.0675141814036953
+      },
+      "p": 1.206058168892868e-31,
+      "paired": {
+        "median": -0.041389065796192614,
+        "q1": -0.8380299450963047,
+        "q3": 0.5484890645727882
+      },
+      "published": {
+        "median": -0.56,
+        "q1": -3.215,
+        "q3": 2.095
+      },
+      "shift": {
+        "median": 0.2452170270011199,
+        "q1": -1.4772717515397535,
+        "q3": 2.2292839325615903
+      },
+      "sign_changes": 26,
+      "smaller": 177
+    },
+    "unrounded": {
+      "W": 114.0,
+      "absolute_after": {
+        "median": 0.6347448675251959,
+        "q1": 0.27728634070212776,
+        "q3": 1.1577926332469206
+      },
+      "absolute_before": {
+        "median": 2.5341731683829787,
+        "q1": 1.4723308192326425,
+        "q3": 3.8749183409140535
+      },
+      "absolute_shift": {
+        "median": -1.7670705808421057,
+        "q1": -3.069239875065789,
+        "q3": -1.0672235617763164
+      },
+      "p": 1.206058168892868e-31,
+      "paired": {
+        "median": -0.041389065796192614,
+        "q1": -0.8380299450963047,
+        "q3": 0.5484890645727882
+      },
+      "published": {
+        "median": -0.5652191534703228,
+        "q1": -3.2182697890209973,
+        "q3": 2.0924529031198205
+      },
+      "shift": {
+        "median": 0.24954253094737133,
+        "q1": -1.4750284561315796,
+        "q3": 2.228154976842106
+      },
+      "sign_changes": 26,
+      "smaller": 177
+    }
+  },
+  "control": {
+    "assert_nodes": 0,
+    "false_hits": 0,
+    "injected": 20,
+    "paired_max_error": 8.881784197001252e-15,
+    "placebo_shift": -2.9999999999999996,
+    "recovered": 20
+  },
+  "design": {
+    "discordant_by_arm": [
+      1,
+      0
+    ],
+    "et_and_paired_all_q_on_panel": 3,
+    "et_and_paired_genome_overlap": 3,
+    "et_and_paired_panel_overlap": 29,
+    "et_floor_hits": 8,
+    "et_variance_factor": 1.5688689809630445,
+    "fe_df": 64,
+    "floor_probes": 3056,
+    "moderated_df": 64.52926839536617,
+    "paired_and_printed_panel_overlap": 48,
+    "paired_variance_factor": 0.14781634938409846,
+    "panel_genes": 102,
+    "panel_rule_overlap": 23,
+    "permutation_control_hits": 1,
+    "scan_days": 13
+  },
+  "genome_sha256": "97062e9b048fada0cbbab1b4d82728ab4b71feb7d4156708967794630511ce54",
+  "identity": {
+    "ambiguous": 3,
+    "autosomal_probes": 30105,
+    "et_baseline_similarity": -0.1080143681530296,
+    "et_rank": 55,
+    "inconsistent": 1,
+    "marker_calls": [
+      -1,
+      -1,
+      1
+    ],
+    "nearest": 15,
+    "post_baseline_similarity": 0.1810305388326395,
+    "post_rank": 6,
+    "rank_median": 5.0,
+    "x_scores": [
+      -0.7000156598789975,
+      -0.7009458057593632,
+      1.3108498713884027
+    ],
+    "y_scores": [
+      0.5495725560121989,
+      0.45552784115039,
+      -1.1789175871917432
+    ]
+  },
+  "inputs": {
+    "annotation": {
+      "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz"
+    },
+    "e4": {
+      "sha256": "91f8c043cef88fe870d42c197659bee0505e00e6523eb149e2240864f3cc50ff",
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0091674924006067-mmc5.xlsx"
+    },
+    "nasal": {
+      "sha256": "9b91b0bc773f5435e3e1e003528331d43661a97f651a27738c462dc08897d9b9",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE267nnn/GSE267331/matrix/GSE267331_series_matrix.txt.gz"
+    },
+    "raw": {
+      "sha256": "8047fdcd0bc6d07a4859504c8efd6da8a587109233c2e8a717d32137f4fcdc3f",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE267nnn/GSE267331/suppl/GSE267331_RAW.tar"
+    },
+    "skin": {
+      "sha256": "a701025aa98264ce264fa1e909f1d6a47969ef9b94df65a38ac3973cba24b2d9",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE130nnn/GSE130588/matrix/GSE130588_series_matrix.txt.gz"
+    }
+  },
+  "models": {
+    "baseline": {
+      "constant_baseline": 3109,
+      "df": 63,
+      "genome": 35,
+      "genome_large_q": 7,
+      "median_abs_panel": 0.5860069540328139,
+      "min_q": 6.972218086654769e-05,
+      "named_q": [
+        "CDH26",
+        "CST1",
+        "CST2",
+        "CST4",
+        "FETUB",
+        "ITLN1",
+        "TFF3"
+      ],
+      "named_rule": [
+        "CST1",
+        "CST2",
+        "CST4",
+        "DPYSL3",
+        "FETUB",
+        "ITLN1",
+        "POSTN",
+        "SERPINB10",
+        "TFF3"
+      ],
+      "nominal_panel": 82,
+      "pairs": [
+        47,
+        19
+      ],
+      "panel_genome": 10,
+      "panel_only": 47,
+      "panel_rule": 11,
+      "rule": 11,
+      "rule_genes": [
+        "CST1",
+        "CST2",
+        "CST4",
+        "DPYSL3",
+        "FETUB",
+        "ITLN1",
+        "POSTN",
+        "SERPINB10",
+        "TFF3"
+      ]
+    },
+    "both": {
+      "constant_baseline": 3225,
+      "df": 51,
+      "genome": 14,
+      "genome_large_q": 4,
+      "median_abs_panel": 0.4579795626833284,
+      "min_q": 0.00676437576635985,
+      "named_q": [
+        "CST1",
+        "CST2",
+        "CST4",
+        "FETUB"
+      ],
+      "named_rule": [
+        "CST1",
+        "CST2",
+        "CST4",
+        "FETUB",
+        "ITLN1",
+        "POSTN"
+      ],
+      "nominal_panel": 61,
+      "pairs": [
+        47,
+        19
+      ],
+      "panel_genome": 5,
+      "panel_only": 29,
+      "panel_rule": 8,
+      "rule": 8,
+      "rule_genes": [
+        "CST1",
+        "CST2",
+        "CST4",
+        "FETUB",
+        "FN1",
+        "ITLN1",
+        "POSTN"
+      ]
+    },
+    "omit_discordant": {
+      "constant_baseline": 0,
+      "df": 62,
+      "genome": 22,
+      "genome_large_q": 9,
+      "median_abs_panel": 0.6612036061014499,
+      "min_q": 0.026752887122156364,
+      "named_q": [
+        "CDH26",
+        "CST1",
+        "CST2",
+        "CST4",
+        "FETUB",
+        "SERPINB10"
+      ],
+      "named_rule": [
+        "CDH26",
+        "CST1",
+        "CST2",
+        "CST4",
+        "CYP1B1",
+        "DPYSL3",
+        "FETUB",
+        "ITLN1",
+        "NTRK2",
+        "POSTN",
+        "PTHLH",
+        "SEC14L3",
+        "SERPINB10",
+        "TFF3",
+        "TNC"
+      ],
+      "nominal_panel": 70,
+      "pairs": [
+        46,
+        18
+      ],
+      "panel_genome": 10,
+      "panel_only": 48,
+      "panel_rule": 27,
+      "rule": 32,
+      "rule_genes": [
+        "APOD",
+        "CDH26",
+        "CST1",
+        "CST2",
+        "CST4",
+        "CYP1B1",
+        "DPYSL3",
+        "FETUB",
+        "ITLN1",
+        "KLHDC8A",
+        "NTRK2",
+        "POSTN",
+        "PRKAR2B",
+        "PTHLH",
+        "PXDN",
+        "SCGB3A1",
+        "SEC14L3",
+        "SERPINB10",
+        "SERPINB4",
+        "TFF3",
+        "TNC"
+      ]
+    },
+    "paired": {
+      "genome": 16,
+      "genome_large_q": 9,
+      "median_abs_panel": 0.6347448675251959,
+      "min_q": 0.019207195407369905,
+      "named_q": [
+        "CDH26",
+        "CST1",
+        "CST2",
+        "CST4",
+        "FETUB",
+        "SERPINB10"
+      ],
+      "named_rule": [
+        "CDH26",
+        "CST1",
+        "CST2",
+        "CST4",
+        "DPYSL3",
+        "FETUB",
+        "ITLN1",
+        "NTRK2",
+        "POSTN",
+        "PTHLH",
+        "SEC14L3",
+        "SERPINB10",
+        "TFF3",
+        "TNC"
+      ],
+      "nominal_panel": 68,
+      "panel_genome": 10,
+      "panel_only": 49,
+      "panel_rule": 23,
+      "rule": 28,
+      "rule_genes": [
+        "APOD",
+        "CDH26",
+        "CST1",
+        "CST2",
+        "CST4",
+        "DPYSL3",
+        "FETUB",
+        "ITLN1",
+        "KLHDC8A",
+        "NTRK2",
+        "POSTN",
+        "PTHLH",
+        "PXDN",
+        "SEC14L3",
+        "SERPINB10",
+        "SERPINB4",
+        "TFF3",
+        "TNC"
+      ]
+    },
+    "permutation": {
+      "genome": 0,
+      "genome_large_q": 0,
+      "median_abs_panel": 0.6347448675251959,
+      "min_q": 0.12148785121487853,
+      "named_q": [],
+      "named_rule": [
+        "CDH26",
+        "CST1",
+        "CST2",
+        "CST4",
+        "DPYSL3",
+        "FETUB",
+        "ITLN1",
+        "NTRK2",
+        "POSTN",
+        "PTHLH",
+        "SEC14L3",
+        "SERPINB10",
+        "TFF3",
+        "TNC"
+      ],
+      "nominal_panel": 66,
+      "panel_genome": 0,
+      "panel_only": 49,
+      "panel_rule": 23,
+      "rule": 28,
+      "rule_genes": [
+        "APOD",
+        "CDH26",
+        "CST1",
+        "CST2",
+        "CST4",
+        "DPYSL3",
+        "FETUB",
+        "ITLN1",
+        "KLHDC8A",
+        "NTRK2",
+        "POSTN",
+        "PTHLH",
+        "PXDN",
+        "SEC14L3",
+        "SERPINB10",
+        "SERPINB4",
+        "TFF3",
+        "TNC"
+      ]
+    },
+    "rank_half": {
+      "constant_baseline": 0,
+      "df": 57,
+      "genome": 10,
+      "genome_large_q": 6,
+      "median_abs_panel": 0.6557381020671058,
+      "min_q": 0.018812468804010704,
+      "named_q": [
+        "CDH26",
+        "CST1",
+        "CST2",
+        "CST4",
+        "FETUB",
+        "SERPINB10"
+      ],
+      "named_rule": [
+        "CDH26",
+        "CST1",
+        "CST2",
+        "CST4",
+        "DPYSL3",
+        "FETUB",
+        "IGFBP5",
+        "ITLN1",
+        "NOS2",
+        "NTRK2",
+        "POSTN",
+        "SERPINB10",
+        "TFF3"
+      ],
+      "nominal_panel": 67,
+      "pairs": [
+        40,
+        19
+      ],
+      "panel_genome": 7,
+      "panel_only": 49,
+      "panel_rule": 20,
+      "rule": 23,
+      "rule_genes": [
+        "CDH26",
+        "CST1",
+        "CST2",
+        "CST4",
+        "DPYSL3",
+        "FETUB",
+        "IGFBP5",
+        "ITLN1",
+        "NOS2",
+        "NTRK2",
+        "POSTN",
+        "PXDN",
+        "SERPINB10",
+        "SHISA2",
+        "TFF3"
+      ]
+    },
+    "reconstructed_et": {
+      "genome": 490,
+      "genome_large_q": 187,
+      "median_abs_panel": 2.5341731683829787,
+      "min_q": 3.843585735788154e-108,
+      "named_q": [
+        "DPYSL3",
+        "PTHLH",
+        "SERPINB10",
+        "TFF3"
+      ],
+      "named_rule": [
+        "CDH26",
+        "CST1",
+        "CST2",
+        "CST4",
+        "CYP1B1",
+        "DPYSL3",
+        "EGLN3",
+        "FETUB",
+        "HHLA2",
+        "IGFBP5",
+        "ITLN1",
+        "KCNJ16",
+        "ME1",
+        "NTRK2",
+        "POSTN",
+        "PP7080",
+        "PTHLH",
+        "SEC14L3",
+        "SERPINB10",
+        "SPRR3",
+        "TFF3",
+        "TNC",
+        "TPSAB1"
+      ],
+      "nominal_panel": 86,
+      "panel_genome": 9,
+      "panel_only": 50,
+      "panel_rule": 85,
+      "rule": 1281,
+      "rule_genes": [
+        "ADH7",
+        "CCDC80",
+        "CDH26",
+        "CELF2",
+        "CLC",
+        "CMYA5",
+        "CST1",
+        "CST2",
+        "CST4",
+        "CYBB",
+        "CYP1B1",
+        "DIAPH2",
+        "DPYSL3",
+        "EFCAB2",
+        "EGLN3",
+        "FETUB",
+        "FRY",
+        "HHLA2",
+        "IGFBP5",
+        "IL1RL1",
+        "ITLN1",
+        "KCNJ16",
+        "KDR",
+        "KLHDC8A",
+        "KLK13",
+        "ME1",
+        "NPL",
+        "NTRK2",
+        "POSTN",
+        "PP7080",
+        "PRKAR2B",
+        "PTHLH",
+        "PXDN",
+        "RESF1",
+        "SEC14L3",
+        "SELL",
+        "SERPINB10",
+        "SERPINB4",
+        "SHISA2",
+        "SLC25A37",
+        "SLC9A3",
+        "SPRR3",
+        "TFF3",
+        "TNC",
+        "TNS1",
+        "TPSAB1",
+        "VCAN"
+      ]
+    },
+    "scan_day": {
+      "constant_baseline": 0,
+      "df": 52,
+      "genome": 0,
+      "genome_large_q": 0,
+      "median_abs_panel": 0.5357516028282343,
+      "min_q": 0.11765527478730278,
+      "named_q": [],
+      "named_rule": [
+        "CST1",
+        "CST2",
+        "CST4",
+        "FETUB",
+        "ITLN1",
+        "NTRK2",
+        "POSTN",
+        "SEC14L3",
+        "SERPINB10",
+        "TFF3"
+      ],
+      "nominal_panel": 52,
+      "pairs": [
+        47,
+        19
+      ],
+      "panel_genome": 0,
+      "panel_only": 23,
+      "panel_rule": 18,
+      "rule": 23,
+      "rule_genes": [
+        "APOD",
+        "CST1",
+        "CST2",
+        "CST4",
+        "FETUB",
+        "ITLN1",
+        "KLHDC8A",
+        "NTRK2",
+        "POSTN",
+        "PXDN",
+        "SEC14L3",
+        "SERPINB10",
+        "SERPINB4",
+        "TFF3"
+      ]
+    }
+  },
+  "probe_table_sha256": "f62ef26fedd4bc36defb52d23469509d83819ccfebdbe74b6e1f92efa361157f",
+  "published": {
+    "lower": 174,
+    "named_in_panel": [
+      "AKR1B10",
+      "CDH26",
+      "CPA3",
+      "CST1",
+      "CST2",
+      "CST4",
+      "CYP1B1",
+      "DPYSL3",
+      "EGLN3",
+      "FETUB",
+      "GCNT4",
+      "HHLA2",
+      "IGFBP5",
+      "ITLN1",
+      "KCNJ16",
+      "ME1",
+      "NOS2",
+      "NTRK2",
+      "POSTN",
+      "PP7080",
+      "PTHLH",
+      "SEC14L3",
+      "SERPINB10",
+      "SPRR3",
+      "TFF3",
+      "TNC",
+      "TPSAB1",
+      "TPSB2"
+    ],
+    "named_in_table": [
+      "AKR1B10",
+      "CDH26",
+      "CPA3",
+      "CST1",
+      "CST2",
+      "CST4",
+      "CYP1B1",
+      "DPYSL3",
+      "EGLN3",
+      "FETUB",
+      "GCNT4",
+      "HHLA2",
+      "IGFBP5",
+      "ITLN1",
+      "KCNJ16",
+      "ME1",
+      "NOS2",
+      "NTRK2",
+      "POSTN",
+      "PP7080",
+      "PTHLH",
+      "SEC14L3",
+      "SERPINB10",
+      "SPRR3",
+      "TFF3",
+      "TNC",
+      "TPSAB1",
+      "TPSB2"
+    ],
+    "named_rule": [
+      "CDH26",
+      "CPA3",
+      "CST1",
+      "CST2",
+      "CST4",
+      "CYP1B1",
+      "DPYSL3",
+      "EGLN3",
+      "FETUB",
+      "GCNT4",
+      "HHLA2",
+      "IGFBP5",
+      "ITLN1",
+      "KCNJ16",
+      "ME1",
+      "NOS2",
+      "NTRK2",
+      "POSTN",
+      "PP7080",
+      "PTHLH",
+      "SEC14L3",
+      "SERPINB10",
+      "SPRR3",
+      "TFF3",
+      "TNC",
+      "TPSAB1",
+      "TPSB2"
+    ],
+    "nominal_panel": 174,
+    "panel_only": 174,
+    "panel_rule": 140,
+    "rule_genes": [
+      "ABCD3",
+      "ACSL1",
+      "ADH7",
+      "APOD",
+      "CCDC80",
+      "CCL20",
+      "CDH26",
+      "CELF2",
+      "CLC",
+      "CMYA5",
+      "CPA3",
+      "CST1",
+      "CST2",
+      "CST4",
+      "CYBB",
+      "CYP1B1",
+      "DIAPH2",
+      "DPYSL3",
+      "EFCAB2",
+      "EGLN3",
+      "EMP1",
+      "FETUB",
+      "FOLR1",
+      "FRY",
+      "GCNT4",
+      "GLIPR1",
+      "GSTA4",
+      "HHLA2",
+      "ICAM3",
+      "IFI44L",
+      "IFIT3",
+      "IGFBP5",
+      "IL1RL1",
+      "IL1RN",
+      "ITLN1",
+      "KCNJ16",
+      "KCNK2",
+      "KDR",
+      "KLHDC8A",
+      "KLK13",
+      "MAL",
+      "ME1",
+      "MPDZ",
+      "NAMPT",
+      "NEK11",
+      "NOS2",
+      "NPL",
+      "NTRK2",
+      "PIK3AP1",
+      "POSTN",
+      "PP7080",
+      "PRKAR2B",
+      "PTHLH",
+      "PXDN",
+      "QPCT",
+      "RESF1",
+      "RNFT2",
+      "SAMD9L",
+      "SCGB3A1",
+      "SEC14L3",
+      "SELL",
+      "SEMA5A",
+      "SERPINA1",
+      "SERPINB10",
+      "SERPINB4",
+      "SHISA2",
+      "SLC25A37",
+      "SLC9A3",
+      "SPRR1B",
+      "SPRR3",
+      "TFF3",
+      "TNC",
+      "TNS1",
+      "TP63",
+      "TPSAB1",
+      "TPSB2",
+      "VCAN"
+    ],
+    "survive": 48,
+    "upper": 174,
+    "zeros": 153
+  },
+  "skin": {
+    "arrays": 208,
+    "delta_ci": [
+      -0.08691420159330146,
+      0.0402357589644789
+    ],
+    "delta_null_p": 0.6792320767923208,
+    "delta_rho": -0.02782555079297437,
+    "duplicate_arrays": 0,
+    "ordinary_median": 0.2448431788235291,
+    "paired": {
+      "mae": 0.8945991031869426,
+      "p_rank": 0.34596540345965404,
+      "pearson": 0.041602514940438345,
+      "rho": 0.11727753883453261,
+      "rho_ci": [
+        -0.08135586418207504,
+        0.22682898739448945
+      ],
+      "same_sign": 107
+    },
+    "pairs": [
+      17,
+      11
+    ],
+    "permuted_ordinary": 0.18193509836898386,
+    "permuted_stress": 0.3518285281056149,
+    "printed": {
+      "mae": 2.905278918060254,
+      "p_rank": 0.19338066193380662,
+      "pearson": 0.09224794969069904,
+      "rho": 0.14510308962750698,
+      "rho_ci": [
+        -0.04138830509961867,
+        0.22497223046038833
+      ],
+      "same_sign": 109
+    },
+    "rounded_arms": {
+      "mae": 2.905011538381109,
+      "p_rank": 0.1934806519348065,
+      "pearson": 0.09229259808518363,
+      "rho": 0.14518455582464085,
+      "rho_ci": [
+        -0.04104739375297931,
+        0.2250729530257151
+      ],
+      "same_sign": 109
+    },
+    "stress_medians": [
+      0.3951941893315496,
+      0.30602078274866223,
+      0.37510260105347615,
+      0.40862357830748647,
+      0.468626459641711,
+      0.37398649336631073,
+      0.326142456096255,
+      0.317853773048129,
+      0.3646247393422461,
+      0.3342814811417113
+    ],
+    "zero_predictor_mae": 0.370805177855901
+  }
+}

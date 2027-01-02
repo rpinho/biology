@@ -1,0 +1,2 @@
+# Preserve exact bytes of the hash-locked R console transcript, including table padding.
+referee/results.txt -text -whitespace

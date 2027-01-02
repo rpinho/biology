@@ -1,0 +1,209 @@
+           
+arm         Early Termination Post-Treatment Pre-Treatment
+  Dupilumab                 1             57            58
+  Placebo                   1             24            31
+, ,  = Early Termination
+
+           
+arm         other paired
+  Dupilumab     1      0
+  Placebo       0      1
+
+, ,  = Post-Treatment
+
+           
+arm         other paired
+  Dupilumab    10     47
+  Placebo       5     19
+
+, ,  = Pre-Treatment
+
+           
+arm         other paired
+  Dupilumab    11     47
+  Placebo      12     19
+
+D
+FALSE  TRUE 
+   19    47 
+Warning message:
+Zero sample variances detected, have been offset away from zero 
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max. 
+0.000e+00 1.696e-10 3.112e-10 2.217e-09 4.757e-10 4.844e-08 
+[1] -4.389183  1.649614
+[1] -1.108055  1.263159
+                        n match      maximum      median signs
+dup                   197   197  0.004984477 0.002636231     0
+paired                187     0  7.298877404 1.800551597    73
+reversed              187     0  9.781122596 2.101193878   114
+post_level            187     0 11.881358112 5.718799599    91
+all_available         187     0  8.365761074 1.984578811    92
+single_post_minus_ET  187     1  1.771058521 0.317637831    11
+single_pre_minus_ET   187     3  2.621806847 0.379521057     7
+single_post_minus_pre 187     0 10.481901817 2.185091542   112
+midpoint_minus_ET     187     2  0.630238294 0.117306814     1
+fitted_post_minus_ET  187   187  0.004975609 0.002462045     0
+paired_dFC            187     0  7.301887087 1.805487645    26
+ET_dFC                187   187  0.004933273 0.002758789     0
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+ 0.0000  0.0000  0.0000  0.0155  0.0002  0.4694 
+Warning message:
+Zero sample variances detected, have been offset away from zero 
+character(0)
+probes  genes  named 
+   140     77     27 
+ [1] "CDH26"     "CPA3"      "CST1"      "CST2"      "CST4"      "CYP1B1"   
+ [7] "DPYSL3"    "EGLN3"     "FETUB"     "GCNT4"     "HHLA2"     "IGFBP5"   
+[13] "ITLN1"     "KCNJ16"    "ME1"       "NOS2"      "NTRK2"     "POSTN"    
+[19] "PP7080"    "PTHLH"     "SEC14L3"   "SERPINB10" "SPRR3"     "TFF3"     
+[25] "TNC"       "TPSAB1"    "TPSB2"    
+probes  genes  named 
+    23     18     14 
+ [1] "CDH26"     "CST1"      "CST2"      "CST4"      "DPYSL3"    "FETUB"    
+ [7] "ITLN1"     "NTRK2"     "POSTN"     "PTHLH"     "SEC14L3"   "SERPINB10"
+[13] "TFF3"      "TNC"      
+probes  genes  named 
+    23     18     14 
+ [1] "CDH26"     "CST1"      "CST2"      "CST4"      "DPYSL3"    "FETUB"    
+ [7] "ITLN1"     "NTRK2"     "POSTN"     "PTHLH"     "SEC14L3"   "SERPINB10"
+[13] "TFF3"      "TNC"      
+probes  genes  named 
+     0      0      0 
+character(0)
+probes  genes  named 
+     9      7      6 
+[1] "CDH26"     "CST1"      "CST2"      "CST4"      "FETUB"     "SERPINB10"
+probes  genes  named 
+    18     14     14 
+ [1] "CDH26"     "CST1"      "CST2"      "CST4"      "DPYSL3"    "FETUB"    
+ [7] "ITLN1"     "NTRK2"     "POSTN"     "PTHLH"     "SEC14L3"   "SERPINB10"
+[13] "TFF3"      "TNC"      
+       
+pub     FALSE TRUE
+  FALSE    57    0
+  TRUE    117   23
+   missingPass   changed_sign     attenuated median_abs_pub   median_abs_d 
+     0.0000000     26.0000000    177.0000000      2.5300000      0.6347449 
+          abs_d nominal pass perm_BH limma_BH limma_both welch anc omitETperson
+all          28    5061   28       0       16          9    28  11           33
+table        23      70   23       0       10          9    23  11           27
+published    23      60   23       0       10          9    23  11           27
+          fold15 fold15lim
+all          833        15
+table         67        10
+published     60        10
+[1] 0.00009999 0.01349865
+          204614_at           204623_at           206224_at           206994_at 
+         0.00009999          0.00009999          0.00009999          0.00009999 
+        208555_x_at         210521_s_at           212012_at           212013_at 
+         0.00009999          0.00009999          0.00009999          0.00009999 
+        214417_s_at           222871_at           232306_at        1555778_a_at 
+         0.00009999          0.00009999          0.00009999          0.00019998 
+          214539_at           215817_at           223597_at         210809_s_at 
+         0.00019998          0.00029997          0.00029997          0.00039996 
+        216258_s_at         211906_s_at           201525_at         211362_s_at 
+         0.00039996          0.00069993          0.00079992          0.00079992 
+          201645_at           221795_at         201430_s_at           221796_at 
+         0.00089991          0.00089991          0.00159984          0.00189981 
+AFFX-r2-Bs-lys-3_at           241221_at           210355_at           214680_at 
+         0.00199980          0.00309969          0.00629937          0.01349865 
+published_D_only     table_D_only 
+             110               80 
+missing_ET  missing_D  missing_d 
+ 0.7791223  0.8840803  1.0795951 
+R version 4.6.2 (2026-10-29)
+Platform: aarch64-apple-darwin27.0.0
+Running under: macOS Golden Gate 27.3.1
+
+Matrix products: default
+BLAS:   /opt/homebrew/Cellar/openblas/0.3.34/lib/libopenblasp-r0.3.34.dylib 
+LAPACK: /opt/homebrew/Cellar/r/4.6.2/lib/R/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8
+
+time zone: America/New_York
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] limma_3.66.0
+
+loaded via a namespace (and not attached):
+[1] compiler_4.6.2 statmod_1.5.3 
+ array_controls pass_noncontrol   BH_noncontrol 
+             62              27               9 
+rounded    pubp    zero    pboq 
+     23     174     153     197 
+       
+pub     down  no  up
+  FALSE    2  49   6
+  TRUE    30 104   6
+       
+        down  no  up
+  FALSE   23 139  12
+  TRUE     9  14   0
+       
+        -1  1
+  FALSE 82 92
+  TRUE  20  3
+full_log2_1.5 E4_alt_before 
+          833           174 
+allmissing_D_q  missing_logFC    pbo_dFC_max 
+    0.03573992     0.88408031     0.96250480 
+    min_BH_q           nu   genes_28_q 
+   0.1051337 7365.0000000    6.0000000 
+     mean_abs       max_abs n_class_match             r 
+   0.27615192    0.99070093   76.00000000    0.06115375 
+     mean_abs       max_abs n_class_match             r 
+    0.0155016     0.4694000   186.0000000     0.9981306 
+     mean_abs       max_abs n_class_match             r 
+ 1.232086e-03  2.870000e-02  1.870000e+02  9.979834e-01 
+              always   ever 
+    19     34     14     40 
+    BOCF BOCF_all 
+      12       12 
+n_P_single_inside 
+              138 
+      paired_BH197 paired_BH197_large 
+                49                 22 
+  qD_nonfinite qLim_nonfinite 
+             0              0 
+                  Gene         D         P  post_ET         d pPermutation
+206224_at         CST1 -4.389183 1.2280155 7.237893 -5.617199   0.00009999
+206994_at         CST4 -4.376990 1.2411226 8.543349 -5.618113   0.00009999
+1555778_a_at     POSTN -2.668416 0.8316722 7.443012 -3.500089   0.00019998
+210809_s_at      POSTN -2.362425 0.9361144 7.696661 -3.298539   0.00039996
+201430_s_at     DPYSL3 -1.836688 0.1225314 5.958579 -1.959219   0.00159984
+214539_at    SERPINB10 -1.777124 0.6526237 5.387366 -2.429748   0.00019998
+                 qLimma
+206224_at    0.02264261
+206994_at    0.03387263
+1555778_a_at 0.11363261
+210809_s_at  0.16306097
+201430_s_at  0.26210640
+214539_at    0.02264261
+             genes      diagnostic_NA P_nonmissing_genes 
+               102                 10                102 
+       
+pub     -1  1
+  FALSE 23 24
+  TRUE  74 66
+      alsoDpub alsoDcorrected        ancSame       omitSame 
+            63             23             11             23 
+ [1] "APOD"      "CDH26"     "CST1"      "CST2"      "CST4"      "DPYSL3"   
+ [7] "FETUB"     "ITLN1"     "KLHDC8A"   "NTRK2"     "POSTN"     "PTHLH"    
+[13] "PXDN"      "SEC14L3"   "SERPINB10" "SERPINB4"  "TFF3"      "TNC"      
+[1] "AKR1B10"
+[1] "CDH26"     "CST1"      "CST2"      "CST4"      "FETUB"     "PXDN"     
+[7] "SERPINB10"
+nominalAvailable   nominalMissing 
+              67                3 
+missing1 missing2   shown1   shown2 
+    6842    46663      232    48904 
+missing1 missing2   shown1   shown2 
+    5710    32877        1    35550 
+missing1 missing2   shown1   shown2 
+   26902    54666    22867    54131 
